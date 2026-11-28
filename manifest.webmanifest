@@ -1,0 +1,88 @@
+{
+  "id": "./",
+  "name": "Endócrino Fácil — pedidos de exames",
+  "short_name": "Endo Fácil",
+  "description": "Pedidos de exames por doença endócrino-metabólica: rastreio, retorno e rotina, com encaminhamentos.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#26235F",
+  "theme_color": "#26235F",
+  "categories": [
+    "medical",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "#01 Obesidade",
+      "short_name": "Obesidade",
+      "url": "./#s01",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "#02 Pós-GLP-1",
+      "short_name": "Pós-GLP-1",
+      "url": "./#s02",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "#04 Diabetes tipo 2",
+      "short_name": "DM2",
+      "url": "./#s04",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "#00 Base / check-up",
+      "short_name": "Base",
+      "url": "./#s00",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2166 @@
+╔══════════════════════════════════════╗
+  🧪 ENDÓCRINO FÁCIL · PEDIDOS DE EXAMES
+     Endócrino / Metabólico — copiar e colar
+╚══════════════════════════════════════╝
+
+📖 COMO USAR
+1️⃣ RASTREIO / DIAGNÓSTICO — 1ª consulta (inclui os de "uma vez na vida")
+2️⃣ RETORNO — após iniciar/mudar dose (ou 2ª etapa diagnóstica)
+3️⃣ ROTINA — controlado, sem queixas (6/6 m ou anual)
+
+•  pedir sempre nessa etapa
+➕ só se indicado — o motivo vem depois do "—" (apagar a linha ou só o motivo)
+🔂 uma vez na vida / se nunca fez
+📅 só na rotina ANUAL (na semestral, apagar)
+💰 caro ou pouco disponível (SUS/convênio)
+🩺 fazer no consultório (não vai no pedido)
+⚠️ preparo / armadilha
+📨 encaminhamentos
+
+💡 Busca rápida: Ctrl+F + código (ex.: #04).
+💡 Várias doenças: cole os blocos e apague os repetidos (o app junta e tira repetidos sozinho).
+
+⚠️ PREPARO GERAL (vale para todos)
+⚠️ Biotina (cabelo/unha, polivitamínicos): suspender 2–3 dias antes — interfere em TSH, T4L, T3, PTH, Tg, cortisol, testosterona, estradiol, troponina.
+⚠️ Treino intenso nas 48–72 h antes eleva CPK, TGO/TGP e creatinina. Creatina e dieta hiperproteica elevam creatinina → usar cistatina C.
+⚠️ Lipidograma sem jejum é válido (repetir em jejum se TG >440). Glicemia/insulina: jejum de 8 h.
+⚠️ Testosterona: 7–10 h, em jejum, 2 dosagens. Prolactina: sem estresse/punção difícil. Cortisol basal: 8 h.
+⚠️ PSA: evitar ejaculação/ciclismo nas 48 h antes.
+
+📑 ÍNDICE
+#00 BASE — check-up metabólico + prevenção por idade
+#01 OBESIDADE / SOBREPESO (+ antes de GLP-1/tirzepatida)
+#02 PÓS-GLP-1 / TIRZEPATIDA sem acompanhamento
+#03 PRÉ-DIABETES / RESISTÊNCIA INSULÍNICA
+#04 DM2
+#05 DM1 / LADA
+#06 DISLIPIDEMIA
+#07 HIPOTIREOIDISMO
+#08 HIPERTIREOIDISMO / TIREOTOXICOSE
+#09 NÓDULO DE TIREOIDE / BÓCIO
+#10 CÂNCER DIFERENCIADO DE TIREOIDE (seguimento)
+#11 OSTEOPOROSE / OSTEOPENIA
+#12 HIPOVITAMINOSE D
+#13 HIPERPARATIREOIDISMO / HIPERCALCEMIA
+#14 MASLD (esteatose hepática metabólica)
+#15 HIPERURICEMIA / GOTA
+#16 SOP / HIPERANDROGENISMO
+#17 HIPOGONADISMO MASCULINO / TRT
+#18 EAA — REDUÇÃO DE DANOS (uso por conta própria)
+#19 CLIMATÉRIO / MENOPAUSA
+#20 HIPÓFISE — HIPERPROLACTINEMIA / INCIDENTALOMA DE SELA
+#21 HAS SECUNDÁRIA / HIPERALDOSTERONISMO PRIMÁRIO
+#22 INCIDENTALOMA ADRENAL
+#23 CUSHING (suspeita)
+#24 INSUFICIÊNCIA ADRENAL
+#25 PÓS-BARIÁTRICA
+#26 HIPOGLICEMIA (não diabético)
+#27 IDOSO / SARCOPENIA
+📚 FONTES — no final
+
+
+════════════════════════════════════════
+#00 · BASE — CHECK-UP METABÓLICO (qualquer 1ª consulta)
+🏷️ CID-10: Z00.0 | outros: Z13.1 (rastreio de DM) · Z13.6 (rastreio CV)
+════════════════════════════════════════
+
+1️⃣ RASTREIO / 1ª CONSULTA
+📝 Indicação: Avaliação clínico-metabólica inicial
+🧪 LABORATÓRIO
+• Hemograma completo
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Insulina de jejum — HOMA-IR é apoio, não critério diagnóstico
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Fosfatase alcalina
+• Bilirrubinas totais e frações
+• Ureia
+• Creatinina — eTFG CKD-EPI 2021
+• Sódio
+• Potássio
+• Cálcio total
+• Fósforo
+• Magnésio
+• Ácido úrico
+• PCR ultrassensível — ≥2 mg/L = agravante de risco CV (SBC 2025)
+• TSH
+• T4 livre
+• 25-OH vitamina D — ES 2024: não é rotina no adulto saudável sem fator de risco
+• Vitamina B12
+• Ácido fólico
+• Ferritina
+• Ferro sérico
+• Saturação de transferrina
+• Urina tipo 1 (EAS)
+🔂 Lipoproteína(a) – Lp(a) — todo adulto 1x na vida (SBC 2025); ≥50 mg/dL ou ≥125 nmol/L = risco
+🔂 HBsAg
+🔂 Anti-HCV
+🔂 Anti-HIV 1/2
+🔂 Sorologia para sífilis
+➕ Apolipoproteína B (ApoB) — TG alto, DM, obesidade, síndrome metabólica 💰
+➕ Relação albumina/creatinina urinária — HAS, DM, DRC
+➕ Teste oral de tolerância à glicose 75 g (0, 60 e 120 min) — GJ/HbA1c normais com fatores de risco
+➕ Testosterona total — homem com sintomas ou obesidade
+➕ SHBG — junto da testosterona
+➕ FSH — mulher, conforme fase reprodutiva
+➕ Estradiol — mulher, conforme fase reprodutiva
+➕ CPK — treino intenso, estatina, mialgia
+➕ Cistatina C — muita massa muscular, creatina, sarcopenia
+➕ Beta-hCG — mulher em idade fértil antes de iniciar medicação
+🩻 IMAGEM / COMPLEMENTARES
+• Eletrocardiograma de repouso
+➕ Ultrassonografia de abdome total — esteatose, vesícula
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — basal de composição corporal 💰
+➕ Escore de cálcio coronariano — PREVENT intermediário (5–20%) para reclassificar 💰
+➕ Teste ergométrico — sintomas ou alto risco antes de treino vigoroso
+🛡️ PREVENÇÃO POR IDADE (conferir se está em dia)
+➕ Mamografia bilateral — 40–49 a: decisão compartilhada · 50–74 a: a cada 2 a (MS 2025)
+➕ Teste de DNA-HPV oncogênico — 25–64 a; negativo → repetir em 5 a (MS/INCA 2025)
+➕ Pesquisa de sangue oculto nas fezes (imunoquímico) — 45–75 a, anual (alternativa à colonoscopia)
+➕ Colonoscopia — 45–75 a, a cada 10 a; mais cedo se história familiar
+➕ PSA total — homem 50–69 a (45 a se negro ou HF), decisão compartilhada
+➕ Tomografia de tórax de baixa dose — 50–80 a, ≥20 maços-ano, fuma ou parou há <15 a
+➕ Ultrassonografia de aorta abdominal — homem 65–75 a que já fumou
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — ♀ ≥65 a · ♂ ≥70 a · antes se fator de risco
+📨 ENCAMINHAR
+• Nutrição
+• Educação física — frequência e intensidade definidas na consulta; exercícios pelo educador
+➕ Psicologia — compulsão, ansiedade, sono
+➕ Odontologia — revisão anual
+➕ Ginecologia — rastreios femininos
+🩺 PA · peso/altura/IMC · cintura e cintura/estatura · BIA · preensão · sentar-levantar 30 s · PREVENT (30–79 a) · FINDRISC · FIB-4 · STOP-BANG · PHQ-9/GAD-7 · AUDIT-C · vacinas
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL — check-up sem doença conhecida
+📝 Indicação: Check-up anual
+🧪 LABORATÓRIO
+• Hemograma completo
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• Creatinina
+• Urina tipo 1 (EAS)
+➕ TSH — sintomas, dislipidemia, amiodarona/lítio
+➕ 25-OH vitamina D — grupo de risco (idoso, obeso, osteoporose, má absorção)
+➕ Vitamina B12 — metformina, IBP, vegetariano, idoso
+➕ Ferritina — mulher que menstrua, vegetariano, doador de sangue
+➕ Ácido úrico — HAS, síndrome metabólica
+➕ Relação albumina/creatinina urinária — HAS
+🩻 IMAGEM / COMPLEMENTARES
+➕ Eletrocardiograma de repouso — ≥40 a, fatores de risco, sintomas
+
+
+════════════════════════════════════════
+#01 · OBESIDADE / SOBREPESO (+ antes de GLP-1/tirzepatida)
+🏷️ CID-10: E66.0 | outros: E66.9 (não especificada) · E66.8 (grave/mórbida)
+════════════════════════════════════════
+
+1️⃣ RASTREIO / 1ª CONSULTA — painel basal (mês 1 do protocolo)
+📝 Indicação: Obesidade — avaliação metabólica inicial, complicações e pré-tratamento
+🧪 LABORATÓRIO
+• Hemograma completo
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Insulina de jejum — HOMA-IR (apoio)
+• Colesterol total e frações
+• Triglicerídeos
+• Apolipoproteína B (ApoB) — obesidade/TG alto (SBC 2025) 💰
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Fosfatase alcalina
+• Bilirrubinas totais e frações
+• Ureia
+• Creatinina
+• Sódio
+• Potássio
+• Cálcio total
+• Fósforo
+• Magnésio
+• Ácido úrico
+• PCR ultrassensível
+• TSH
+• T4 livre
+• 25-OH vitamina D — obesidade = grupo de risco (SBEM/SBPC)
+• Vitamina B12
+• Ácido fólico
+• Ferritina
+• Ferro sérico
+• Saturação de transferrina
+• Urina tipo 1 (EAS)
+🔂 Lipoproteína(a) – Lp(a)
+➕ Relação albumina/creatinina urinária — DM, HAS ou DRC
+➕ Teste oral de tolerância à glicose 75 g (0, 60 e 120 min) — GJ/HbA1c normais; 1 h ≥155 = pré-DM (SBD 2025)
+➕ Testosterona total — homem (7–10 h, jejum)
+➕ SHBG — homem, para testosterona livre calculada
+➕ LH — homem com testosterona baixa
+➕ FSH — mulher, conforme fase reprodutiva/menopausa
+➕ Estradiol — mulher, conforme fase reprodutiva/menopausa
+➕ Prolactina — disfunção sexual, galactorreia, amenorreia
+➕ Cortisol após 1 mg de dexametasona — estigmas de Cushing, HAS/DM difíceis (cortisol matinal NÃO rastreia Cushing)
+➕ Anti-TPO — TSH alterado
+➕ Zinco — queda de cabelo, disgeusia
+➕ CPK — treino intenso, estatina, mialgia
+➕ Cistatina C — muita massa muscular ou uso de creatina
+➕ Beta-hCG — idade fértil, antes de GLP-1/tirzepatida
+➕ Lipase — basal antes de GLP-1 (opcional; diretrizes não exigem)
+➕ NT-proBNP — dispneia/edema, suspeita de IC
+🩻 IMAGEM / COMPLEMENTARES
+• Eletrocardiograma de repouso
+• Ultrassonografia de abdome total — esteatose e vesícula (basal antes de perda rápida)
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — basal do programa 💰
+➕ Elastografia hepática (FibroScan/ARFI) — FIB-4 ≥1,3 (≥2,0 se ≥65 a)
+➕ Polissonografia (ou poligrafia domiciliar) — STOP-BANG ≥3, apneia testemunhada, HAS resistente
+➕ Ecocardiograma transtorácico — HAS de longa data, dispneia, obesidade grau III
+➕ Escore de cálcio coronariano — PREVENT intermediário para reclassificar 💰
+➕ Teste ergométrico — sintomas ou alto risco antes de treino vigoroso
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — ≥65 a, pós-menopausa, grande perda planejada
+📨 ENCAMINHAR
+• Nutrição
+• Educação física
+➕ Psicologia/Psiquiatria — compulsão alimentar, depressão, ansiedade
+➕ Medicina do sono — SAOS
+➕ Cardiologia — alto risco CV, ECG alterado, sintomas
+➕ Ginecologia — SOP, ciclo irregular, contracepção (tirzepatida reduz a eficácia do ACO oral)
+➕ Cirurgia bariátrica/metabólica — conforme critérios CFM vigentes (IMC + comorbidades)
+🩺 Peso, IMC, cintura, cintura/estatura · BIA · preensão · sentar-levantar 30 s · PA · PREVENT · FIB-4 · STOP-BANG · PHQ-9/GAD-7 · fotos padronizadas
+⚠️ Antes de GLP-1/tirzepatida: CMT/NEM2 pessoal ou familiar, pancreatite prévia, gestação/amamentação, colelitíase, DM com retinopatia (fundo de olho antes).
+
+────────────────────────────────────────
+2️⃣ REAVALIAÇÃO — fim do 4º–5º mês (protocolo)
+📝 Indicação: Obesidade em tratamento — reavaliação metabólica
+🧪 LABORATÓRIO
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Insulina de jejum
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Ureia
+• Creatinina
+• Sódio
+• Potássio
+• Ácido úrico
+• TSH
+➕ T4 livre — TSH alterado ou em levotiroxina
+➕ Colesterol total e frações — preferir fim do 5º mês, peso estável (LDL sobe transitoriamente na perda ativa)
+➕ Triglicerídeos — idem; TG muito alto no basal → repetir antes (pancreatite)
+➕ Hemograma completo — anemia no basal
+➕ Ferritina — baixa no basal, queda de cabelo
+➕ Vitamina B12 — baixa no basal, metformina
+➕ 25-OH vitamina D — em reposição
+➕ Testosterona total — alterada no basal (homem)
+➕ SHBG — junto da testosterona
+➕ LH — junto da testosterona
+➕ Lipase — dor abdominal persistente
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — perda >10% ou queda de força 💰
+➕ Ultrassonografia de abdome total — dor em hipocôndrio direito/cólica biliar
+🩺 Peso, cintura, BIA, preensão, sentar-levantar 30 s, PA — rever anti-hipertensivo/hipoglicemiante após perda ≥5%
+
+────────────────────────────────────────
+3️⃣ ROTINA — manutenção 6/6 m · 📅 = anual
+📝 Indicação: Obesidade — acompanhamento de manutenção
+🧪 LABORATÓRIO
+• Hemograma completo
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Creatinina
+• TGO (AST)
+• TGP (ALT)
+• Ferritina
+• Vitamina B12
+📅 Colesterol total e frações
+📅 Triglicerídeos
+📅 Apolipoproteína B (ApoB)
+📅 GGT
+📅 Ureia
+📅 Ácido úrico
+📅 TSH
+📅 25-OH vitamina D
+📅 Ácido fólico
+📅 Urina tipo 1 (EAS)
+➕ Insulina de jejum — resistência insulínica no basal
+➕ Relação albumina/creatinina urinária — DM, HAS ou DRC (anual)
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — anual, acompanhar massa magra 💰
+➕ Elastografia hepática (FibroScan/ARFI) — FIB-4 intermediário/alto
+➕ Ultrassonografia de abdome total — esteatose/colelitíase prévias
+📨 ENCAMINHAR
+• Nutrição
+• Educação física
+⚠️ Reganho >25% do peso perdido = rever plano (fase, medicação, adesão).
+
+
+════════════════════════════════════════
+#02 · PÓS-GLP-1 / TIRZEPATIDA sem acompanhamento
+🏷️ CID-10: E66.0 | outros: E66.9 · + achados (D50.9 ferropenia · E55.9 vit D · E53.8 B12 · M62.5 perda de massa muscular)
+════════════════════════════════════════
+
+1️⃣ RASTREIO / 1ª CONSULTA — consequências da perda rápida
+📝 Indicação: Pós-uso de agonista GLP-1/tirzepatida sem acompanhamento — rastreio de déficits nutricionais, massa magra e complicações
+🧪 LABORATÓRIO
+• Hemograma completo
+• Ferritina
+• Ferro sérico
+• Saturação de transferrina
+• Vitamina B12
+• Ácido fólico
+• 25-OH vitamina D
+• Cálcio total
+• PTH intacto
+• Magnésio
+• Zinco
+• Tiamina (vitamina B1) — prioridade se vômitos/ingesta pobre 💰
+• Albumina
+• Pré-albumina
+• Creatinina — baixa com eTFG normal = pista de sarcopenia
+• Ureia
+• Sódio
+• Potássio
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Insulina de jejum — HOMA-IR
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Colesterol total e frações
+• Triglicerídeos
+• Ácido úrico
+• TSH
+• T4 livre
+🔂 Lipoproteína(a) – Lp(a)
+➕ Testosterona total — homem (só mensurar nesta fase)
+➕ SHBG — homem
+➕ LH — homem
+➕ FSH — mulher com ciclo irregular novo (amenorreia hipotalâmica?)
+➕ Estradiol — idem
+➕ Prolactina — amenorreia nova
+➕ Beta-hCG — idade fértil
+➕ Fosfatase alcalina — dor biliar, colestase
+➕ Bilirrubinas totais e frações — dor biliar, colestase
+➕ Lipase — dor abdominal ou vômitos persistentes
+➕ Cobre sérico — anemia/neutropenia ou neuropatia sem causa (excesso de zinco)
+🩻 IMAGEM / COMPLEMENTARES
+• Ultrassonografia de abdome total — vesícula (litíase/barro biliar) e esteatose
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — perda >10–15%, idoso ou pós-menopausa 💰
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — perda >10–15%, idoso ou pós-menopausa
+➕ Eletrocardiograma de repouso — ≥40 a, fatores de risco, antes de treino intenso
+📨 ENCAMINHAR
+• Nutrição — recomposição/hipertrofia (proteína 1,2–1,6 g/kg/dia)
+• Educação física — resistido 2–3x/semana
+➕ Psicologia — relação com a comida, medo de reganho
+➕ Dermatologia — eflúvio telógeno persistente
+🩺 Perda total e velocidade (kg/sem) · reganho · preensão · sentar-levantar 30 s · BIA · cintura · PA · sinais de déficit (queilite, glossite, unhas, cabelo) · procedência e rota do medicamento
+⚠️ Hormônios nesta fase: só mensurar. Testosterona baixa por déficit energético → comida e força; reavaliar após 8–12 sem de normocalórica.
+
+────────────────────────────────────────
+2️⃣ RETORNO — 8–12 semanas após correção/reposição (repetir só o que veio alterado)
+📝 Indicação: Controle de reposição nutricional pós-GLP-1
+🧪 LABORATÓRIO
+➕ Hemograma completo — anemia
+➕ Ferritina — reposição de ferro
+➕ Saturação de transferrina — reposição de ferro
+➕ Vitamina B12 — reposição
+➕ 25-OH vitamina D — reposição
+➕ Zinco — reposição
+➕ Magnésio — reposição
+➕ Albumina — estava baixa
+➕ Testosterona total — reavaliar após 8–12 sem de normocalórica (antes de pensar em reposição)
+➕ SHBG — junto da testosterona
+➕ LH — junto da testosterona
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — 6–12 meses após a basal 💰
+
+────────────────────────────────────────
+3️⃣ ROTINA — 6/6 m · 📅 = anual
+📝 Indicação: Acompanhamento pós-GLP-1 — recomposição corporal
+🧪 LABORATÓRIO
+• Hemograma completo
+• Ferritina
+• Vitamina B12
+• 25-OH vitamina D
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Creatinina
+• TGO (AST)
+• TGP (ALT)
+📅 Colesterol total e frações
+📅 Triglicerídeos
+📅 TSH
+📅 Albumina
+➕ Zinco — queda de cabelo
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — anual 💰
+
+
+════════════════════════════════════════
+#03 · PRÉ-DIABETES / RESISTÊNCIA INSULÍNICA
+🏷️ CID-10: R73.0 | outros: R73.9 (hiperglicemia não especificada)
+════════════════════════════════════════
+
+1️⃣ RASTREIO / DIAGNÓSTICO
+📝 Indicação: Pré-diabetes / risco de DM2 — confirmação e estratificação metabólica
+🧪 LABORATÓRIO
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Teste oral de tolerância à glicose 75 g (0, 60 e 120 min) — 1 h: 155–208 = pré-DM · ≥209 = DM (SBD 2025)
+• Insulina de jejum — HOMA-IR (apoio)
+• Hemograma completo — anemia/hemoglobinopatia alteram a HbA1c
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Creatinina
+• Ácido úrico
+• TSH
+• Urina tipo 1 (EAS)
+🔂 Lipoproteína(a) – Lp(a)
+➕ Apolipoproteína B (ApoB) — TG alto 💰
+➕ Relação albumina/creatinina urinária — HAS
+➕ Ferritina — HbA1c discordante (ferropenia eleva HbA1c)
+➕ 25-OH vitamina D — obesidade/grupo de risco
+➕ Vitamina B12 — antes/em uso de metformina
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ultrassonografia de abdome total — esteatose (calcular FIB-4 antes)
+➕ Eletrocardiograma de repouso — ≥40 a ou HAS
+📨 ENCAMINHAR
+• Nutrição
+• Educação física
+🩺 FINDRISC · IMC/cintura · PA · FIB-4 · acantose · rastreio universal a partir de 35 a (SBD 2025)
+
+────────────────────────────────────────
+2️⃣ RETORNO — 3–6 meses após MEV/metformina
+📝 Indicação: Pré-diabetes em tratamento — reavaliação glicêmica
+🧪 LABORATÓRIO
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+➕ Insulina de jejum — acompanhar HOMA-IR
+➕ Teste oral de tolerância à glicose 75 g (0, 60 e 120 min) — pré-DM só pela curva
+➕ Colesterol total e frações — alterado no basal (peso estável)
+➕ Triglicerídeos — alterado no basal
+➕ TGO (AST) — alterada no basal
+➕ TGP (ALT) — alterada no basal
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL
+📝 Indicação: Pré-diabetes — rastreio anual de progressão para DM2
+🧪 LABORATÓRIO
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• Creatinina
+➕ Teste oral de tolerância à glicose 75 g (0, 60 e 120 min) — GJ/HbA1c normais com alto risco
+➕ Vitamina B12 — em metformina
+➕ Relação albumina/creatinina urinária — HAS
+
+
+════════════════════════════════════════
+#04 · DM2 — DIABETES MELLITUS TIPO 2
+🏷️ CID-10: E11.9 | outros: E11.2 rim · E11.3 olho · E11.4 neuro · E11.5 vascular periférica · E11.7 múltiplas
+════════════════════════════════════════
+
+1️⃣ RASTREIO / DIAGNÓSTICO — 1ª consulta
+📝 Indicação: DM2 — avaliação inicial e rastreio de complicações crônicas
+🧪 LABORATÓRIO
+• Hemograma completo
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• Apolipoproteína B (ApoB) — DM/TG alto (SBC 2025) 💰
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Fosfatase alcalina
+• Ureia
+• Creatinina — eTFG CKD-EPI 2021
+• Sódio
+• Potássio
+• Ácido úrico
+• TSH
+• Vitamina B12 — basal antes/em uso de metformina
+• Urina tipo 1 (EAS)
+• Relação albumina/creatinina urinária
+🔂 Lipoproteína(a) – Lp(a)
+➕ Peptídeo C — classificação incerta, magro, antes de insulinizar
+➕ Anti-GAD — magro, <35 a, perda de peso rápida, cetose, autoimunidade (LADA)
+➕ Anti-IA2 — anti-GAD negativo com suspeita mantida 💰
+➕ NT-proBNP — rastreio de IC estágio B (ADA); ≥125 pg/mL → ecocardiograma 💰
+➕ 25-OH vitamina D — idoso, obesidade, osteoporose, DRC
+➕ Ferritina — HbA1c discordante, anemia
+➕ Anti-TPO — TSH alterado
+➕ CPK — antes de estatina se mialgia prévia ou hipotireoidismo
+➕ Cistatina C — creatinina pouco confiável (massa muscular, creatina) ou eTFG 45–59 sem albuminúria
+🩻 IMAGEM / COMPLEMENTARES
+• Eletrocardiograma de repouso
+➕ Elastografia hepática (FibroScan/ARFI) — FIB-4 ≥1,3 (≥2,0 se ≥65 a) (ADA)
+➕ Ultrassonografia de abdome total — esteatose (o rastreio de fibrose é pelo FIB-4)
+➕ Índice tornozelo-braquial (ITB) — ≥50 a, DM ≥10 a, doença microvascular ou pé de risco (ADA)
+➕ Ecocardiograma transtorácico — NT-proBNP ≥125 pg/mL, sintomas, HAS de longa data
+➕ Escore de cálcio coronariano — sem DCV, risco incerto para reclassificar 💰
+➕ Teste ergométrico — sintomas, ECG alterado ou antes de exercício vigoroso
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — ≥65 a, ou ≥50 a com fator de risco; repetir a cada 2–3 a (ADA)
+➕ Polissonografia (ou poligrafia domiciliar) — STOP-BANG ≥3
+📨 ENCAMINHAR
+• Oftalmologia — mapeamento de retina/retinografia já no diagnóstico
+• Nutrição
+• Educação física
+• Odontologia — doença periodontal (anual)
+➕ Podologia / ambulatório do pé diabético — pé de risco (perda de sensibilidade, deformidade, DAP, úlcera prévia)
+➕ Cardiologia — DCV, ECG alterado, sintomas
+➕ Nefrologia — eTFG <30, RAC ≥300 mg/g persistente, queda rápida da eTFG, hematúria/causa duvidosa
+➕ Hepatologia/Gastroenterologia — elastografia ≥12 kPa (8–12: considerar) ou FIB-4 >2,67
+➕ Psicologia — sofrimento com o diabetes, depressão, transtorno alimentar
+🩺 Pés: monofilamento 10 g + diapasão 128 Hz (ou temperatura/picada) + pulsos — no diagnóstico e anual · PA · IMC/cintura · FIB-4 · PHQ-9/GAD-7 · ≥65 a: cognição e quedas · sono · vacinas (influenza, pneumo, hepatite B, zóster)
+⚠️ HbA1c pouco confiável: anemia, hemoglobinopatia, DRC 4–5, gestação, transfusão recente → glicemias/CGM/frutosamina.
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 3 meses (segurança em 2–4 semanas)
+📝 Indicação: DM2 — controle após ajuste terapêutico
+🧪 LABORATÓRIO
+• Hemoglobina glicada (HbA1c)
+• Glicemia de jejum
+➕ Creatinina — 2–4 sem após IECA/BRA/espironolactona/finerenona (aceitar ↑ até 30%); iSGLT2: queda inicial esperada
+➕ Potássio — idem
+➕ Sódio — tiazídico/diurético
+➕ Colesterol total e frações — 4–12 sem após iniciar/mudar estatina
+➕ Triglicerídeos — idem
+➕ TGO (AST) — pioglitazona/estatina com sintomas
+➕ TGP (ALT) — idem
+➕ CPK — mialgia com estatina
+➕ Relação albumina/creatinina urinária — 3–6 meses após otimizar iSGLT2/IECA/BRA na albuminúria
+➕ Lipase — dor abdominal com GLP-1
+🩺 Glicemias capilares/CGM (TIR >70%, TBR <4%), hipoglicemias, peso, PA
+
+────────────────────────────────────────
+3️⃣ ROTINA — HbA1c 6/6 m na meta · 3/3 m fora da meta · 📅 = anual
+📝 Indicação: DM2 — acompanhamento e rastreio anual de complicações
+🧪 LABORATÓRIO
+• Hemoglobina glicada (HbA1c)
+• Glicemia de jejum
+• Creatinina — eTFG (mais vezes se DRC)
+📅 Relação albumina/creatinina urinária
+📅 Colesterol total e frações
+📅 Triglicerídeos
+📅 Hemograma completo
+📅 TGO (AST)
+📅 TGP (ALT)
+📅 Ureia
+📅 Sódio
+📅 Potássio — toda consulta se IECA/BRA/espironolactona/finerenona
+📅 Ácido úrico
+📅 Urina tipo 1 (EAS)
+📅 Vitamina B12 — metformina (ADA: dosagem periódica)
+➕ Apolipoproteína B (ApoB) — TG alto, meta não atingida 💰
+➕ NT-proBNP — anual (ADA); ≥125 pg/mL → ecocardiograma 💰
+➕ TSH — sintomas, dislipidemia, amiodarona/lítio
+➕ 25-OH vitamina D — grupo de risco ou em reposição
+➕ Cistatina C — creatinina pouco confiável
+🩻 IMAGEM / COMPLEMENTARES
+➕ Eletrocardiograma de repouso — anual se fatores de risco, sintomas ou DCV
+➕ Índice tornozelo-braquial (ITB) — ≥50 a, DM ≥10 a, pé de risco
+➕ Elastografia hepática (FibroScan/ARFI) — FIB-4 intermediário/alto (repetir FIB-4 a cada 1–2 a)
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — a cada 2–3 a (≥65 a ou fator de risco)
+📨 ENCAMINHAR
+📅 Oftalmologia — mapeamento de retina (anual; a cada 1–2 a se sem retinopatia e controlado)
+📅 Odontologia — anual
+➕ Podologia / ambulatório do pé diabético — pé de risco
+➕ Nefrologia — critérios acima
+➕ Cardiologia — critérios acima
+🩺 📅 Exame completo dos pés anual (toda consulta se pé de risco)
+
+
+════════════════════════════════════════
+#05 · DM1 / LADA (adulto)
+🏷️ CID-10: E10.9 | outros: E13.9 (LADA, conforme serviço) · E10.2–E10.7 complicações
+════════════════════════════════════════
+
+1️⃣ RASTREIO / DIAGNÓSTICO
+📝 Indicação: DM1/LADA — classificação, autoimunidade associada e rastreio de complicações
+🧪 LABORATÓRIO
+• Hemograma completo
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Peptídeo C — com glicemia simultânea >70: <0,6 ng/mL sugere DM1 · >1,8 sugere DM2
+• Anti-GAD
+• Anti-IA2 — 💰
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• Ureia
+• Creatinina
+• Sódio
+• Potássio
+• TSH
+• T4 livre
+• Anti-TPO
+• Antitransglutaminase IgA — doença celíaca
+• IgA total — validar a antitransglutaminase
+• Vitamina B12 — anemia perniciosa associada
+• Urina tipo 1 (EAS)
+🔂 Lipoproteína(a) – Lp(a)
+➕ Anti-ZnT8 — anti-GAD e anti-IA2 negativos 💰
+➕ Anticorpo anti-insulina — só antes de insulinizar (até ~2 sem de insulina)
+➕ Relação albumina/creatinina urinária — a partir de 5 a do diagnóstico (antes se DM antigo/dúvida)
+➕ Anticorpo anticélula parietal — B12 baixa ou anemia (gastrite autoimune)
+➕ Cortisol sérico 8 h — hipoglicemias inexplicadas, queda da necessidade de insulina, hiperpigmentação
+➕ ACTH — idem
+➕ 25-OH vitamina D — grupo de risco
+➕ Beta-hCG — idade fértil (planejamento gestacional com HbA1c <6,5%)
+🩻 IMAGEM / COMPLEMENTARES
+➕ Eletrocardiograma de repouso — ≥40 a, DM >10 a, fatores de risco
+➕ Ultrassonografia de abdome total — obesidade/esteatose
+📨 ENCAMINHAR
+• Oftalmologia — fundo de olho em até 5 a do diagnóstico (já no início se DM antigo)
+• Nutrição — contagem de carboidratos
+• Educação física
+➕ Centro de tecnologia em diabetes — CGM e sistema de alça fechada (AID preferencial no DM1 — ADA 2026)
+➕ Psicologia — sofrimento com o diabetes, transtorno alimentar (omissão de insulina)
+🩺 CGM/glicemias (TIR, TBR, CV) · hipoglicemias graves/assintomáticas · pés · PA · fita de cetona disponível · glucagon em casa
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 3 meses
+📝 Indicação: DM1 — controle após ajuste terapêutico
+🧪 LABORATÓRIO
+• Hemoglobina glicada (HbA1c)
+➕ Glicemia de jejum — sem CGM
+➕ Creatinina — 2–4 sem após IECA/BRA
+➕ Potássio — 2–4 sem após IECA/BRA
+➕ Colesterol total e frações — 4–12 sem após estatina
+➕ Triglicerídeos — 4–12 sem após estatina
+🩺 Relatório de CGM 14 dias: TIR >70%, TBR <4%, CV ≤36%
+
+────────────────────────────────────────
+3️⃣ ROTINA — HbA1c 3/3 a 6/6 m · 📅 = anual
+📝 Indicação: DM1 — acompanhamento e rastreio anual de complicações e autoimunidade
+🧪 LABORATÓRIO
+• Hemoglobina glicada (HbA1c)
+• Creatinina
+📅 Relação albumina/creatinina urinária — a partir de 5 a do diagnóstico
+📅 Colesterol total e frações
+📅 Triglicerídeos
+📅 TSH — a cada 1–2 a (ADA)
+📅 Hemograma completo
+📅 Vitamina B12
+📅 TGO (AST)
+📅 TGP (ALT)
+📅 Potássio
+📅 Urina tipo 1 (EAS)
+➕ Antitransglutaminase IgA — diarreia, anemia ferropriva, osteoporose, perda de peso, hipoglicemias inexplicadas
+➕ IgA total — junto da antitransglutaminase
+➕ Anti-TPO — era negativo e o TSH mudou
+➕ Cortisol sérico 8 h — hipoglicemias inexplicadas
+➕ NT-proBNP — DM longa duração com fatores de risco 💰
+🩻 IMAGEM / COMPLEMENTARES
+➕ Eletrocardiograma de repouso — anual se ≥40 a ou DM >10 a
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — DM1 de longa duração (risco de fratura)
+📨 ENCAMINHAR
+📅 Oftalmologia — a cada 1–2 a (anual se retinopatia)
+📅 Odontologia — anual
+➕ Podologia / ambulatório do pé diabético — pé de risco
+
+
+════════════════════════════════════════
+#06 · DISLIPIDEMIA
+🏷️ CID-10: E78.5 | outros: E78.0 hipercolesterolemia (HF) · E78.1 hipertrigliceridemia · E78.2 mista · E78.4 Lp(a)/outras
+════════════════════════════════════════
+
+1️⃣ RASTREIO / DIAGNÓSTICO — risco CV, causas secundárias e basal pré-estatina
+📝 Indicação: Dislipidemia — estratificação de risco cardiovascular e causas secundárias
+🧪 LABORATÓRIO
+• Colesterol total e frações — sem jejum; repetir em jejum se TG >440 (SBC 2025)
+• Triglicerídeos
+• Apolipoproteína B (ApoB) — diagnóstico e meta (SBC 2025) 💰
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• TSH — causa secundária
+• TGO (AST)
+• TGP (ALT) — basal pré-estatina
+• GGT — álcool/esteatose
+• Creatinina
+• Urina tipo 1 (EAS) — proteinúria (síndrome nefrótica)
+• PCR ultrassensível — ≥2 mg/L = agravante (SBC 2025)
+🔂 Lipoproteína(a) – Lp(a) — ≥50 mg/dL ou ≥125 nmol/L = agravante
+➕ CPK — basal se alto risco de miopatia (hipotireoidismo, DRC, idoso, polifarmácia, treino intenso)
+➕ Albumina — proteinúria no EAS
+➕ Relação albumina/creatinina urinária — DM, HAS
+➕ Fosfatase alcalina — colestase como causa secundária
+➕ Bilirrubinas totais e frações — colestase como causa secundária
+➕ Ácido úrico — síndrome metabólica
+➕ Teste genético para hipercolesterolemia familiar — LDL ≥190 + critérios de HF (DLCN provável/definido) 💰
+🩻 IMAGEM / COMPLEMENTARES
+➕ Escore de cálcio coronariano — risco intermediário/incerto para reclassificar (SBC 2025) 💰
+➕ Ultrassonografia de abdome total — TG alto, esteatose
+➕ Ultrassonografia Doppler de carótidas — sopro, AVC/AIT, DAP (não é rastreio de rotina)
+➕ Eletrocardiograma de repouso — ≥40 a ou fatores de risco
+📨 ENCAMINHAR
+• Nutrição
+• Educação física
+➕ Cardiologia — DCV estabelecida, risco extremo, HF, intolerância a estatina (iPCSK9/inclisirana)
+➕ Ambulatório de lípides/Genética — HF, TG >1.000 (síndrome de quilomicronemia)
+➕ Familiares de 1º grau — lipidograma em cascata (HF ou Lp(a) alta)
+🩺 Risco SBC 2025 (PREVENT + agravantes) → metas LDL / não-HDL / ApoB: baixo <115 / <145 / <100 · intermediário <100 / <130 / <90 · alto <70 / <100 / <70 · muito alto <50 / <80 / <55 · extremo <40 / <70 / <45
+⚠️ Estatina: TGO/TGP basal; CPK só se sintomas ou alto risco de miopatia.
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 4–12 semanas após iniciar/mudar dose
+📝 Indicação: Dislipidemia — controle após início/ajuste de hipolipemiante
+🧪 LABORATÓRIO
+• Colesterol total e frações
+• Triglicerídeos
+➕ Apolipoproteína B (ApoB) — meta por ApoB/TG alto 💰
+➕ TGO (AST) — sintomas ou hepatopatia
+➕ TGP (ALT) — sintomas ou hepatopatia
+➕ CPK — mialgia/fraqueza
+➕ Glicemia de jejum — estatina de alta potência em pré-DM
+➕ Hemoglobina glicada (HbA1c) — idem
+➕ Creatinina — fibrato (eleva creatinina, reversível)
+
+────────────────────────────────────────
+3️⃣ ROTINA — na meta: 6–12 meses · 📅 = anual
+📝 Indicação: Dislipidemia — acompanhamento
+🧪 LABORATÓRIO
+• Colesterol total e frações
+• Triglicerídeos
+📅 Glicemia de jejum
+📅 Hemoglobina glicada (HbA1c) — estatina ↑ risco de DM em predispostos
+📅 TGO (AST)
+📅 TGP (ALT)
+📅 Creatinina
+➕ Apolipoproteína B (ApoB) — meta por ApoB 💰
+➕ CPK — sintomas
+➕ TSH — LDL subiu sem explicação
+
+
+════════════════════════════════════════
+#07 · HIPOTIREOIDISMO (inclui subclínico e Hashimoto)
+🏷️ CID-10: E03.9 | outros: E06.3 (Hashimoto) · E89.0 (pós-tireoidectomia/radioiodo)
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO
+📝 Indicação: Hipotireoidismo — confirmação, etiologia e repercussões metabólicas
+🧪 LABORATÓRIO
+• TSH — subclínico (TSH 4,5–10): repetir em 6–12 sem antes de tratar
+• T4 livre
+• Colesterol total e frações
+• Triglicerídeos
+• Hemograma completo
+• Glicemia de jejum
+• Creatinina
+🔂 Anti-TPO — 1x (risco de progressão)
+➕ Anti-tireoglobulina (anti-Tg) — anti-TPO negativo com suspeita de autoimunidade/bócio
+➕ CPK — mialgia, cãibras
+➕ Sódio — hipotireoidismo grave/idoso
+➕ Vitamina B12 — anemia, neuropatia (gastrite autoimune associada)
+➕ Ferritina — queda de cabelo, sangramento, má resposta à levotiroxina
+➕ 25-OH vitamina D — grupo de risco
+➕ Prolactina — amenorreia/galactorreia (hipotireoidismo primário eleva PRL)
+➕ Beta-hCG — idade fértil (meta de TSH muda na gestação)
+➕ Antitransglutaminase IgA — dose alta de levotiroxina, diarreia, anemia (má absorção)
+➕ IgA total — junto da antitransglutaminase
+➕ Cortisol sérico 8 h — suspeita de insuficiência adrenal associada (corrigir antes da levotiroxina) ou hipotireoidismo central
+➕ IGF-1 — hipotireoidismo central (TSH normal/baixo com T4L baixo)
+➕ LH — hipotireoidismo central
+➕ FSH — hipotireoidismo central
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ultrassonografia de tireoide e cervical com Doppler (ACR TI-RADS) — só se nódulo palpável, bócio ou assimetria (não é rotina no Hashimoto)
+➕ Ressonância magnética de sela túrcica com gadolínio — hipotireoidismo central
+➕ Eletrocardiograma de repouso — idoso/coronariopata antes de iniciar (começar com dose baixa)
+📨 ENCAMINHAR
+➕ Ginecologia/Obstetrícia — gestação ou planejamento (pré-concepção: TSH entre o limite inferior e 2,5 em quem usa LT4 — ATA 2017)
+➕ Cardiologia — DAC com necessidade de reposição
+🩺 Levotiroxina em jejum, 30–60 min antes do café · 4 h de cálcio/ferro · IBP, GLP-1/tirzepatida e perda de peso mudam a necessidade · subclínico: tratar se TSH >10, ou 4,5–10 individualizando (sintomas, anti-TPO+, gestação planejada); idoso >70 a tolera TSH até ~6–7
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 6–8 semanas após iniciar/mudar dose ou marca
+📝 Indicação: Hipotireoidismo — controle após ajuste de levotiroxina
+🧪 LABORATÓRIO
+• TSH
+• T4 livre — colher antes da dose do dia
+➕ Colesterol total e frações — estava alto no basal
+➕ CPK — estava alta no basal
+⚠️ Mesma marca de levotiroxina sempre que possível; troca de marca = novo TSH em 6–8 sem.
+
+────────────────────────────────────────
+3️⃣ ROTINA — estável: 6–12 meses · 📅 = anual
+📝 Indicação: Hipotireoidismo — acompanhamento
+🧪 LABORATÓRIO
+• TSH
+➕ T4 livre — hipotireoidismo central (monitorar pelo T4L, não pelo TSH)
+📅 Colesterol total e frações
+📅 Hemograma completo
+➕ Vitamina B12 — sintomas
+➕ Ferritina — sintomas
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — TSH suprimido por muito tempo em pós-menopausa/idoso
+⚠️ Novo TSH em 6–8 sem se: mudança de peso >10%, novo estrógeno/IBP/ferro/cálcio, início de GLP-1, troca de marca. Gestante → encaminhar (TSH 4/4 sem até 20 sem).
+
+
+════════════════════════════════════════
+#08 · HIPERTIREOIDISMO / TIREOTOXICOSE
+🏷️ CID-10: E05.9 | outros: E05.0 Graves · E05.1 nódulo tóxico · E05.2 BMN tóxico · E06.1 tireoidite subaguda
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO — etiologia e basal pré-antitireoidiano
+📝 Indicação: Tireotoxicose — confirmação, etiologia e avaliação basal antes de tionamida
+🧪 LABORATÓRIO
+• TSH
+• T4 livre
+• T3 total
+• TRAb (anticorpo antirreceptor de TSH)
+• Anti-TPO
+• Hemograma completo — basal antes de tionamida (leucócitos com diferencial)
+• TGO (AST)
+• TGP (ALT)
+• Bilirrubinas totais e frações
+• Fosfatase alcalina
+• Glicemia de jejum
+• Creatinina
+➕ Cálcio total — tireotoxicose pode elevar o cálcio
+➕ Beta-hCG — idade fértil (metimazol × PTU no 1º trimestre)
+➕ VHS — dor cervical (tireoidite subaguda)
+➕ PCR ultrassensível — dor cervical (tireoidite subaguda)
+➕ Tireoglobulina — suspeita de uso exógeno de hormônio (Tg baixa)
+🩻 IMAGEM / COMPLEMENTARES
+• Ultrassonografia de tireoide e cervical com Doppler (ACR TI-RADS) — volume, nódulos, fluxo (Graves × tireoidite)
+• Eletrocardiograma de repouso — FA/taquicardia
+➕ Cintilografia de tireoide com captação — TRAb negativo, nódulo(s), antes de radioiodo
+➕ Ecocardiograma transtorácico — FA, IC
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — pós-menopausa/idosa com tireotoxicose prolongada
+📨 ENCAMINHAR
+➕ Oftalmologia — orbitopatia (CAS), tabagismo
+➕ Medicina nuclear — radioiodo
+➕ Cirurgia de cabeça e pescoço — bócio volumoso/compressivo, nódulo suspeito, orbitopatia moderada a grave, preferência
+➕ Cardiologia — FA, IC
+🩺 Orientar: febre/dor de garganta → hemograma URGENTE e suspender a droga; icterícia, colúria, acolia → hepatograma · parar de fumar · betabloqueador se sintomas
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 4–6 semanas após iniciar/mudar tionamida
+📝 Indicação: Tireotoxicose — controle após início/ajuste de antitireoidiano
+🧪 LABORATÓRIO
+• T4 livre
+• T3 total
+• TSH — pode ficar suprimido por meses: guiar-se por T4L e T3 no início
+➕ Hemograma completo — febre/odinofagia
+➕ TGO (AST) — sintomas ou PTU
+➕ TGP (ALT) — sintomas ou PTU
+➕ Bilirrubinas totais e frações — sintomas ou PTU
+
+────────────────────────────────────────
+3️⃣ ROTINA — em tionamida: 2–3 meses · remissão: 6/6 m no 1º ano, depois anual
+📝 Indicação: Hipertireoidismo — acompanhamento
+🧪 LABORATÓRIO
+• TSH
+• T4 livre
+➕ T3 total — T3-toxicose
+➕ TRAb (anticorpo antirreceptor de TSH) — antes de suspender a tionamida (12–18 meses) (ETA/ATA)
+➕ Hemograma completo — sintomas
+➕ TGO (AST) — sintomas ou PTU
+➕ TGP (ALT) — sintomas ou PTU
+➕ Cálcio total — pós-tireoidectomia
+➕ PTH intacto — pós-tireoidectomia (hipoparatireoidismo)
+⚠️ Após radioiodo/cirurgia: TSH e T4L em 4–6 sem e a cada 4–6 sem até estabilizar → hipotireoidismo = seguir #07.
+
+
+════════════════════════════════════════
+#09 · NÓDULO DE TIREOIDE / BÓCIO
+🏷️ CID-10: E04.1 | outros: E04.2 bócio multinodular · E04.9 bócio não especificado
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO — função e estratificação ultrassonográfica
+📝 Indicação: Nódulo tireoidiano — avaliação funcional e estratificação de risco (ACR TI-RADS)
+🧪 LABORATÓRIO
+• TSH — baixo → cintilografia (nódulo quente dispensa PAAF)
+• T4 livre
+• Anti-TPO
+➕ T3 total — TSH baixo
+➕ Calcitonina — HF de CMT/NEM2, pré-operatório, citologia suspeita de medular (sem consenso para rotina) 💰
+🩻 IMAGEM / COMPLEMENTARES
+• Ultrassonografia de tireoide e cervical com Doppler (ACR TI-RADS) — laudo com TI-RADS, 3 medidas e linfonodos
+➕ Cintilografia de tireoide com captação — TSH baixo
+➕ Punção aspirativa por agulha fina (PAAF) guiada por USG — TR3 ≥2,5 cm · TR4 ≥1,5 cm · TR5 ≥1,0 cm · linfonodo suspeito
+➕ Tomografia de pescoço e tórax sem contraste iodado — bócio mergulhante/compressivo (contraste iodado atrapalha radioiodo)
+📨 ENCAMINHAR
+➕ Cirurgia de cabeça e pescoço — Bethesda IV–VI, compressão, bócio mergulhante, crescimento
+➕ Medicina nuclear — nódulo tóxico (radioiodo)
+🩺 Risco: radiação cervical na infância, HF de CA de tireoide/NEM2, crescimento rápido, rouquidão, disfagia, nódulo endurecido/fixo, linfonodo
+
+────────────────────────────────────────
+2️⃣ RETORNO — conduta pós-PAAF (Bethesda)
+📝 Indicação: Nódulo tireoidiano — conduta após citologia (Bethesda)
+🧪 LABORATÓRIO
+➕ Teste molecular do nódulo tireoidiano — Bethesda III–IV 💰
+➕ Calcitonina — pré-operatório 💰
+➕ TSH — pré-operatório
+🩻 IMAGEM / COMPLEMENTARES
+➕ Punção aspirativa por agulha fina (PAAF) guiada por USG — Bethesda I (repetir) ou III (repetir ou teste molecular)
+📨 ENCAMINHAR
+➕ Cirurgia de cabeça e pescoço — Bethesda IV, V, VI (microcarcinoma de baixo risco: vigilância ativa é opção — ATA 2025)
+🩺 Bethesda II (benigno) → seguimento ultrassonográfico (rotina)
+
+────────────────────────────────────────
+3️⃣ ROTINA — seguimento ultrassonográfico
+📝 Indicação: Nódulo tireoidiano — seguimento
+🧪 LABORATÓRIO
+• TSH — anual (autonomia no bócio multinodular)
+➕ T4 livre — TSH alterado
+🩻 IMAGEM / COMPLEMENTARES
+• Ultrassonografia de tireoide e cervical com Doppler (ACR TI-RADS) — TR3 ≥1,5 cm: 1, 3 e 5 a · TR4 ≥1,0 cm: 1, 2, 3 e 5 a · TR5 ≥0,5 cm: anual por 5 a · benigno: 12–24 meses e espaçar
+⚠️ Crescimento significativo (↑ ≥20% em 2 dimensões, mínimo 2 mm, ou ↑ ≥50% do volume) → nova PAAF.
+
+
+════════════════════════════════════════
+#10 · CÂNCER DIFERENCIADO DE TIREOIDE — seguimento (ATA 2025)
+🏷️ CID-10: C73 | outros: Z85.8 (história de neoplasia, fora de tratamento) · E89.0 hipotireoidismo pós-procedimento · E89.2 hipoparatireoidismo pós-procedimento
+════════════════════════════════════════
+
+1️⃣ AVALIAÇÃO INICIAL / ESTRATIFICAÇÃO — pós-cirurgia (≥4–6 sem)
+📝 Indicação: Carcinoma diferenciado de tireoide — estratificação e avaliação de resposta à terapia
+🧪 LABORATÓRIO
+• TSH
+• T4 livre
+• Tireoglobulina — ensaio sensível; sempre o mesmo laboratório e método
+• Anti-tireoglobulina (anti-Tg) — sempre junto da Tg (mesmo laboratório)
+• Cálcio total — pós-tireoidectomia total
+• PTH intacto
+• 25-OH vitamina D
+• Creatinina
+➕ Fósforo — hipoparatireoidismo
+➕ Magnésio — hipocalcemia
+➕ Calcitonina — se carcinoma MEDULAR (seguimento próprio, com CEA) 💰
+➕ CEA — idem
+➕ Beta-hCG — antes de radioiodo
+🩻 IMAGEM / COMPLEMENTARES
+• Ultrassonografia cervical (leito tireoidiano e linfonodos) — 6–12 meses após a cirurgia
+➕ Pesquisa de corpo inteiro (PCI) com iodo — pós-radioiodo/conforme medicina nuclear
+➕ PET-CT com FDG — Tg alta ou subindo com PCI negativa 💰
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — TSH suprimido em pós-menopausa
+📨 ENCAMINHAR
+• Cirurgia de cabeça e pescoço — anatomopatológico completo (risco ATA)
+➕ Medicina nuclear — indicação de radioiodo (ATA 2025 restringe no baixo risco)
+➕ Oncologia — doença avançada ou refratária a radioiodo
+➕ Otorrinolaringologia — rouquidão (laringoscopia: laríngeo recorrente)
+🩺 Anotar: histologia, tamanho, extensão extratireoidiana, linfonodos (nº/tamanho), invasão vascular, margens, BRAF/TERT → risco ATA + resposta à terapia (excelente / indeterminada / bioquímica incompleta / estrutural incompleta)
+⚠️ ATA 2025: supressão de TSH só se suspeita de doença persistente; resposta excelente → TSH dentro da referência; não buscar TSH indetectável.
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 6–8 semanas após mudar levotiroxina
+📝 Indicação: CDT — controle após ajuste de levotiroxina/cálcio
+🧪 LABORATÓRIO
+• TSH
+• T4 livre
+➕ Cálcio total — hipoparatireoidismo em ajuste (1–2 sem)
+➕ PTH intacto — hipoparatireoidismo
+➕ Fósforo — hipoparatireoidismo
+➕ Magnésio — hipocalcemia
+➕ Creatinina — calcitriol
+➕ Cálcio urinário de 24 h + creatinina urinária de 24 h — hipoparatireoidismo em calcitriol (hipercalciúria)
+
+────────────────────────────────────────
+3️⃣ ROTINA — 6–12 meses no início; espaçar conforme resposta
+📝 Indicação: CDT — seguimento de resposta à terapia
+🧪 LABORATÓRIO
+• TSH
+• T4 livre
+• Tireoglobulina
+• Anti-tireoglobulina (anti-Tg)
+➕ Cálcio total — hipoparatireoidismo
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ultrassonografia cervical (leito tireoidiano e linfonodos) — baixo risco com resposta excelente: a cada 1–3 a; pode parar após 5–8 a (ATA 2025)
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — TSH suprimido prolongado
+⚠️ Lobectomia: Tg não serve para rotina (uma dosagem isolada pode ajudar). Total sem radioiodo: Tg pode parar após 10–15 a de resposta excelente. Anti-Tg: vale a tendência (queda × subida).
+
+
+════════════════════════════════════════
+#11 · OSTEOPOROSE / OSTEOPENIA
+🏷️ CID-10: M81.0 | outros: M80.0 com fratura · M81.4 por drogas (corticoide) · M81.9 não especificada · M85.8 osteopenia
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO / CAUSAS SECUNDÁRIAS — antes de tratar
+📝 Indicação: Osteoporose — investigação de causas secundárias e avaliação basal
+🧪 LABORATÓRIO
+• Hemograma completo
+• Cálcio total
+• Albumina — corrigir o cálcio
+• Fósforo
+• Magnésio
+• Fosfatase alcalina
+• PTH intacto
+• 25-OH vitamina D
+• Creatinina — eTFG (bisfosfonato/zoledronato)
+• TSH
+• TGO (AST)
+• TGP (ALT)
+• Cálcio urinário de 24 h + creatinina urinária de 24 h — hipercalciúria
+• Eletroforese de proteínas séricas — ≥50 a, anemia, fratura vertebral (mieloma)
+🔂 CTX sérico (telopeptídeo C) — basal; coleta 8 h em jejum
+🔂 P1NP — basal
+➕ VHS — junto da eletroforese
+➕ Testosterona total — homem
+➕ LH — homem com testosterona baixa
+➕ Antitransglutaminase IgA — anemia, diarreia, perda de peso, osteoporose desproporcional
+➕ IgA total — junto da antitransglutaminase
+➕ Cortisol após 1 mg de dexametasona — fraturas vertebrais inexplicadas, sinais de Cushing
+➕ Prolactina — amenorreia na pré-menopausa
+➕ FSH — amenorreia na pré-menopausa
+➕ Estradiol — amenorreia na pré-menopausa
+➕ Ferritina — homem (hemocromatose)
+➕ Saturação de transferrina — homem (hemocromatose)
+➕ Cadeias leves livres kappa/lambda (soro) — eletroforese duvidosa 💰
+➕ Triptase sérica — fraturas sem causa, flushing (mastocitose) 💰
+🩻 IMAGEM / COMPLEMENTARES
+• Densitometria óssea (DXA) de coluna lombar e fêmur
+• Radiografia de coluna torácica e lombar (AP e perfil) — fratura vertebral (ou VFA na densitometria)
+➕ Densitometria do antebraço (rádio 33%) — hiperparatireoidismo, obesidade grave, coluna/fêmur não avaliáveis
+➕ TBS (trabecular bone score) — DM2, corticoide 💰
+📨 ENCAMINHAR
+• Odontologia — ANTES de bisfosfonato/denosumabe (osteonecrose de mandíbula)
+• Educação física — força + equilíbrio + impacto progressivo
+• Nutrição — cálcio da dieta 1.000–1.200 mg/dia + proteína
+➕ Fisioterapia — quedas, dor por fratura
+➕ Oftalmologia — quedas por baixa visão
+➕ Ortopedia — fratura
+🩺 FRAX Brasil (ABRASSO) · quedas (TUG, velocidade de marcha) · altura medida (perda ≥4 cm) · medicações (corticoide, IBP, anticonvulsivante, inibidor de aromatase, bloqueio androgênico, LT4 supressiva, pioglitazona)
+⚠️ Antes de zoledronato/denosumabe: corrigir 25-OH-D e cálcio.
+
+────────────────────────────────────────
+2️⃣ RETORNO — 3–6 meses após iniciar tratamento
+📝 Indicação: Osteoporose em tratamento — avaliação de resposta e segurança
+🧪 LABORATÓRIO
+• Cálcio total
+• Creatinina
+➕ CTX sérico (telopeptídeo C) — 3–6 meses de antirreabsortivo (queda >30% = adesão/resposta)
+➕ P1NP — 3 meses de teriparatida/abaloparatida/romosozumabe (alta esperada)
+➕ 25-OH vitamina D — 8–12 sem após reposição
+➕ Fósforo — teriparatida/denosumabe
+➕ Magnésio — hipocalcemia
+➕ Cálcio urinário de 24 h + creatinina urinária de 24 h — hipercalciúria prévia ou litíase
+⚠️ Zoledronato: cálcio + creatinina antes de CADA infusão. Denosumabe: cálcio antes de cada dose (sobretudo eTFG <30); nunca atrasar >7 meses (rebote de fraturas).
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL — DXA a cada 1–2 a, no mesmo aparelho
+📝 Indicação: Osteoporose — acompanhamento
+🧪 LABORATÓRIO
+• Cálcio total
+• Creatinina
+• 25-OH vitamina D
+➕ PTH intacto — alterado antes ou DRC
+➕ Fosfatase alcalina — alterada antes
+➕ CTX sérico (telopeptídeo C) — adesão; decisão de pausa do bisfosfonato
+🩻 IMAGEM / COMPLEMENTARES
+• Densitometria óssea (DXA) de coluna lombar e fêmur — 1–2 a após iniciar, depois a cada 2 a
+➕ Radiografia de coluna torácica e lombar (AP e perfil) — perda de altura ≥4 cm ou dor dorsal
+🩺 Pausa do bisfosfonato (risco não alto): após 5 a oral ou 3 a de zoledronato → reavaliar
+
+
+════════════════════════════════════════
+#12 · HIPOVITAMINOSE D
+🏷️ CID-10: E55.9 | outros: E83.5 distúrbio do metabolismo do cálcio
+════════════════════════════════════════
+
+1️⃣ AVALIAÇÃO — só em grupo de risco
+📝 Indicação: Hipovitaminose D em grupo de risco — avaliação e metabolismo do cálcio
+🧪 LABORATÓRIO
+• 25-OH vitamina D — SBEM/SBPC: >20 ng/mL geral · 30–60 no grupo de risco · >100 risco de toxicidade
+• Cálcio total
+• Albumina
+• Fósforo
+• PTH intacto
+• Creatinina
+• Fosfatase alcalina
+➕ Magnésio — deficiência refratária, hipocalcemia
+➕ Cálcio urinário de 24 h + creatinina urinária de 24 h — litíase, antes de doses altas
+➕ Antitransglutaminase IgA — deficiência refratária (má absorção)
+➕ IgA total — junto da antitransglutaminase
+🩺 Grupo de risco: idoso, gestante, osteoporose/fratura/quedas, DRC, má absorção/bariátrica, obesidade, hiperparatireoidismo, drogas (anticonvulsivante, corticoide, antirretroviral)
+⚠️ Endocrine Society 2024: não dosar de rotina em adulto saudável sem fator de risco.
+
+────────────────────────────────────────
+2️⃣ RETORNO — 8–12 semanas após reposição
+📝 Indicação: Controle de reposição de vitamina D
+🧪 LABORATÓRIO
+• 25-OH vitamina D
+• Cálcio total
+➕ PTH intacto — estava elevado (PTH alto normocalcêmico)
+➕ Cálcio urinário de 24 h + creatinina urinária de 24 h — doses altas ou litíase
+
+────────────────────────────────────────
+3️⃣ ROTINA — 6–12 meses na manutenção (anual no grupo de risco)
+📝 Indicação: Hipovitaminose D — acompanhamento
+🧪 LABORATÓRIO
+• 25-OH vitamina D
+• Cálcio total
+➕ PTH intacto — estava alterado
+
+
+════════════════════════════════════════
+#13 · HIPERPARATIREOIDISMO / HIPERCALCEMIA
+🏷️ CID-10: E21.0 | outros: E21.3 não especificado · E83.5 hipercalcemia · N25.8 secundário renal
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO — confirmar, excluir HHF e avaliar órgão-alvo
+📝 Indicação: Hipercalcemia/hiperparatireoidismo — confirmação diagnóstica e avaliação de órgãos-alvo
+🧪 LABORATÓRIO
+• Cálcio total
+• Albumina — cálcio corrigido
+• Cálcio iônico
+• PTH intacto
+• Fósforo
+• Magnésio
+• 25-OH vitamina D
+• Creatinina — eTFG <60 = critério cirúrgico
+• Fosfatase alcalina
+• Cálcio urinário de 24 h + creatinina urinária de 24 h — HHF: clearance Ca/Cr <0,01 · cirúrgico: ♀ >250 · ♂ >300 mg/24 h
+• Urina tipo 1 (EAS)
+➕ PTHrP — PTH suprimido (malignidade)
+➕ 1,25-(OH)₂ vitamina D — PTH suprimido (granulomatosas, linfoma) 💰
+➕ Eletroforese de proteínas séricas — PTH suprimido (mieloma)
+➕ TSH — tireotoxicose
+➕ Lítio sérico — usuário de lítio
+➕ Calcitonina — suspeita de NEM2 (jovem, multiglandular, HF)
+➕ Metanefrinas plasmáticas livres (ou fracionadas urinárias 24 h) — suspeita de NEM2
+➕ Prolactina — suspeita de NEM1
+➕ IGF-1 — suspeita de NEM1
+🩻 IMAGEM / COMPLEMENTARES
+• Densitometria óssea (DXA) de coluna lombar e fêmur
+• Densitometria do antebraço (rádio 33%) — sítio mais afetado no HPT
+• Ultrassonografia de rins e vias urinárias — litíase/nefrocalcinose (ou TC sem contraste)
+➕ Radiografia de coluna torácica e lombar (AP e perfil) — fratura vertebral (ou VFA)
+➕ Ultrassonografia cervical para paratireoides — só se cirurgia indicada (localização)
+➕ Cintilografia de paratireoides com sestamibi (SPECT/CT) — só pré-operatório
+➕ Tomografia 4D de paratireoides ou PET-colina — localização negativa/reoperação 💰
+📨 ENCAMINHAR
+➕ Cirurgia de cabeça e pescoço — Ca >1 mg/dL acima do limite, eTFG <60, litíase/nefrocalcinose, hipercalciúria, T ≤ −2,5 ou fratura vertebral, <50 a (5º Workshop 2022)
+➕ Genética — <30 a, multiglandular, HF (NEM1/NEM2A, CASR)
+🩺 Antes de repetir: suspender tiazídico e rever lítio, cálcio e vitamina D em uso
+
+────────────────────────────────────────
+2️⃣ RETORNO — pós-paratireoidectomia (1–2 sem e 6 meses) · clínico: 3–6 meses
+📝 Indicação: Hiperparatireoidismo — controle pós-operatório/clínico
+🧪 LABORATÓRIO
+• Cálcio total
+• PTH intacto
+• Albumina
+➕ Cálcio iônico — hipocalcemia sintomática
+➕ Fósforo — fome óssea
+➕ Magnésio — fome óssea
+➕ 25-OH vitamina D — repor até ≥30 com cautela
+➕ Creatinina — clínico
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL — observação sem cirurgia
+📝 Indicação: Hiperparatireoidismo primário — vigilância
+🧪 LABORATÓRIO
+• Cálcio total
+• Albumina
+• Creatinina
+• 25-OH vitamina D
+➕ PTH intacto — tendência
+➕ Cálcio urinário de 24 h + creatinina urinária de 24 h — litíase/suspeita
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — a cada 1–2 a
+➕ Densitometria do antebraço (rádio 33%) — junto da DXA
+➕ Ultrassonografia de rins e vias urinárias — suspeita de litíase
+
+
+════════════════════════════════════════
+#14 · MASLD — ESTEATOSE HEPÁTICA METABÓLICA
+🏷️ CID-10: K76.0 | outros: K75.8 (MASH) · K74.6 (cirrose)
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO / ESTRATIFICAÇÃO DE FIBROSE
+📝 Indicação: Esteatose hepática metabólica (MASLD) — estratificação de fibrose e exclusão de outras causas
+🧪 LABORATÓRIO
+• Hemograma completo — plaquetas (FIB-4)
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Fosfatase alcalina
+• Bilirrubinas totais e frações
+• Albumina
+• Tempo de protrombina (TAP/INR)
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Insulina de jejum — HOMA-IR
+• Colesterol total e frações
+• Triglicerídeos
+• Ferritina
+• Ferro sérico
+• Saturação de transferrina — ferritina alta: sobrecarga × dismetabólica
+• HBsAg
+• Anti-HCV
+• TSH
+• Creatinina
+• Ácido úrico
+➕ Anti-HBc total — antes de imunossupressão
+➕ FAN — ALT >2–3x, mulher, outra autoimunidade (hepatite autoimune)
+➕ Anticorpo antimúsculo liso — idem
+➕ Imunoglobulina G (IgG) — idem
+➕ Ceruloplasmina — <40 a com ALT alta (Wilson)
+➕ Alfa-1-antitripsina — enfisema/hepatopatia sem causa
+➕ Antitransglutaminase IgA — esteatose em magro, ALT alta inexplicada
+➕ IgA total — junto da antitransglutaminase
+➕ Alfafetoproteína — cirrose (com USG semestral)
+➕ ELF (Enhanced Liver Fibrosis) — alternativa à elastografia 💰
+🩻 IMAGEM / COMPLEMENTARES
+• Ultrassonografia de abdome total
+➕ Elastografia hepática (FibroScan/ARFI) — FIB-4 ≥1,3 (≥2,0 se ≥65 a) ou DM2/≥2 fatores metabólicos (EASL 2024/ADA)
+➕ Ressonância magnética de fígado com PDFF/elastografia — dúvida diagnóstica 💰
+📨 ENCAMINHAR
+• Nutrição — perda de 7–10% do peso
+• Educação física
+➕ Hepatologia/Gastroenterologia — elastografia ≥12 kPa (8–12: considerar), FIB-4 >2,67, cirrose, dúvida etiológica
+🩺 FIB-4 = (idade × AST) ÷ (plaquetas ×10⁹/L × √ALT) · <1,3 baixo · 1,3–2,67 intermediário → elastografia · >2,67 alto · AUDIT-C (MetALD: ♀ 140–350 g/sem · ♂ 210–420 g/sem de álcool)
+
+────────────────────────────────────────
+2️⃣ RETORNO — 3–6 meses após MEV/GLP-1/pioglitazona
+📝 Indicação: MASLD em tratamento — controle
+🧪 LABORATÓRIO
+• TGO (AST)
+• TGP (ALT)
+• GGT
+➕ Hemograma completo — recalcular FIB-4
+➕ Hemoglobina glicada (HbA1c) — DM/pré-DM
+➕ Colesterol total e frações — dislipidemia
+➕ Triglicerídeos — dislipidemia
+
+────────────────────────────────────────
+3️⃣ ROTINA — FIB-4/elastografia a cada 1–3 a conforme risco · 📅 = anual
+📝 Indicação: MASLD — vigilância de fibrose
+🧪 LABORATÓRIO
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Hemograma completo — FIB-4
+📅 Albumina
+📅 Bilirrubinas totais e frações
+📅 Glicemia de jejum
+📅 Hemoglobina glicada (HbA1c)
+📅 Colesterol total e frações
+📅 Triglicerídeos
+➕ Alfafetoproteína — cirrose: a cada 6 meses
+🩻 IMAGEM / COMPLEMENTARES
+➕ Elastografia hepática (FibroScan/ARFI) — risco intermediário: 1–2 a · FIB-4 baixo: repetir FIB-4 a cada 2–3 a
+➕ Ultrassonografia de abdome total — cirrose: a cada 6 meses (rastreio de CHC)
+
+
+════════════════════════════════════════
+#15 · HIPERURICEMIA / GOTA
+🏷️ CID-10: E79.0 | outros: M10.0 gota idiopática · M10.9 não especificada
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO — metabólico, renal e basal pré-hipouricemiante
+📝 Indicação: Hiperuricemia/gota — avaliação metabólica e renal
+🧪 LABORATÓRIO
+• Ácido úrico — fora da crise (pode normalizar na crise)
+• Creatinina
+• Ureia
+• Hemograma completo — basal pré-alopurinol
+• TGO (AST)
+• TGP (ALT)
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• Urina tipo 1 (EAS)
+➕ Ácido úrico urinário de 24 h — litíase, <25 a ou HF (hiperprodução × hipoexcreção)
+➕ HLA-B*58:01 — antes de alopurinol em ascendência asiática (chinesa Han, coreana, tailandesa) ou africana, sobretudo com DRC 💰
+➕ TSH — hiperuricemia sem causa
+➕ Relação albumina/creatinina urinária — DRC/HAS
+➕ PCR ultrassensível — na crise (diferencial)
+➕ VHS — na crise (diferencial)
+🩻 IMAGEM / COMPLEMENTARES
+➕ Radiografia das articulações acometidas — erosões, tofos
+➕ Ultrassonografia articular — duplo contorno, tofos
+➕ Ultrassonografia de rins e vias urinárias — litíase
+📨 ENCAMINHAR
+➕ Reumatologia — dúvida diagnóstica (punção com pesquisa de cristais), gota tofácea/refratária
+➕ Nutrição
+➕ Nefrologia — DRC, litíase de repetição
+🩺 Meta: ácido úrico <6 mg/dL (<5 se tofos) — ACR 2020/EULAR · profilaxia de crise (colchicina/AINE) por 3–6 meses ao iniciar hipouricemiante
+
+────────────────────────────────────────
+2️⃣ RETORNO — titulação: a cada 2–5 semanas até a meta
+📝 Indicação: Gota — titulação de hipouricemiante
+🧪 LABORATÓRIO
+• Ácido úrico
+• Creatinina
+➕ TGO (AST) — alopurinol/febuxostate
+➕ TGP (ALT) — alopurinol/febuxostate
+➕ Hemograma completo — alopurinol
+
+────────────────────────────────────────
+3️⃣ ROTINA — na meta: 6/6 m · 📅 = anual
+📝 Indicação: Gota — acompanhamento
+🧪 LABORATÓRIO
+• Ácido úrico
+• Creatinina
+📅 TGO (AST)
+📅 TGP (ALT)
+📅 Hemograma completo
+📅 Glicemia de jejum
+📅 Hemoglobina glicada (HbA1c)
+📅 Colesterol total e frações
+📅 Triglicerídeos
+
+
+════════════════════════════════════════
+#16 · SOP / HIPERANDROGENISMO
+🏷️ CID-10: E28.2 | outros: L68.0 hirsutismo · E28.1 excesso de androgênios
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO — coleta no 2º–5º dia do ciclo (ou qualquer dia se amenorreia), ≥3 meses sem ACO
+📝 Indicação: SOP — confirmação diagnóstica, exclusão de diferenciais e rastreio metabólico
+🧪 LABORATÓRIO
+• Testosterona total — preferir LC-MS/MS
+• SHBG — para testosterona livre calculada/índice de androgênio livre
+• Testosterona livre (calculada)
+• 17-OH-progesterona — manhã, fase folicular; >200 ng/dL → teste de ACTH (HAC não clássica)
+• Prolactina
+• TSH
+• FSH
+• LH
+• Estradiol
+• Beta-hCG
+• Teste oral de tolerância à glicose 75 g (0, 60 e 120 min) — recomendado na SOP (diretriz 2023); se inviável: GJ + HbA1c
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Insulina de jejum — HOMA-IR (apoio)
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+➕ DHEA-S — testosterona normal com clínica, ou virilização rápida (tumor)
+➕ Androstenediona — testosterona normal com clínica
+➕ Hormônio antimülleriano (AMH) — adulta ≥8 a pós-menarca: alternativa à USG para morfologia policística 💰
+➕ Cortisol após 1 mg de dexametasona — estigmas de Cushing
+➕ IGF-1 — sinais de acromegalia
+➕ 25-OH vitamina D — grupo de risco
+➕ Ferritina — sangramento aumentado
+🩻 IMAGEM / COMPLEMENTARES
+• Ultrassonografia transvaginal — morfologia ovariana: ≥20 folículos/ovário ou volume ≥10 mL (pélvica se sem vida sexual; não usar <8 a da menarca)
+➕ Ultrassonografia de abdome total — esteatose
+➕ Tomografia de abdome sem contraste (adrenais, densidade em HU) — DHEA-S muito alto ou virilização rápida (tumor adrenal)
+➕ Ressonância magnética de pelve — testosterona >2–3x o limite ou virilização rápida (tumor ovariano)
+📨 ENCAMINHAR
+• Ginecologia — ciclo, contracepção, fertilidade, endométrio (amenorreia prolongada)
+• Nutrição
+• Educação física
+➕ Dermatologia — hirsutismo, acne, alopecia
+➕ Psicologia — depressão, ansiedade, transtorno alimentar (rastrear em toda SOP)
+➕ Reprodução humana — desejo de gestar
+🩺 Ferriman-Gallwey modificado · acne · alopecia · acantose · IMC/cintura · PA · PHQ-9/GAD-7 · STOP-BANG
+
+────────────────────────────────────────
+2️⃣ RETORNO — 3–6 meses após ACO/metformina/espironolactona
+📝 Indicação: SOP em tratamento — controle
+🧪 LABORATÓRIO
+➕ Potássio — espironolactona (sobretudo com DRC/IECA/BRA)
+➕ Creatinina — espironolactona
+➕ Testosterona total — avaliar resposta (sob ACO a SHBG sobe)
+➕ SHBG — junto da testosterona
+➕ Vitamina B12 — metformina
+➕ Glicemia de jejum — alterada no basal
+➕ Hemoglobina glicada (HbA1c) — alterada no basal
+➕ Colesterol total e frações — alterado no basal
+➕ Triglicerídeos — alterado no basal
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL
+📝 Indicação: SOP — rastreio metabólico anual
+🧪 LABORATÓRIO
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+➕ Teste oral de tolerância à glicose 75 g (0, 60 e 120 min) — a cada 1–3 a conforme risco (IMC alto, HF de DM, DMG prévio)
+➕ TGO (AST) — esteatose
+➕ TGP (ALT) — esteatose
+➕ Potássio — espironolactona
+➕ Vitamina B12 — metformina
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ultrassonografia transvaginal — espessura endometrial se amenorreia/sangramento anormal
+
+
+════════════════════════════════════════
+#17 · HIPOGONADISMO MASCULINO / TRT
+🏷️ CID-10: E29.1 | outros: E23.0 hipogonadotrófico (hipopituitarismo) · Q98.4 Klinefelter
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO — 2 coletas em dias diferentes, 7–10 h, jejum, fora de doença aguda
+📝 Indicação: Hipogonadismo masculino — confirmação, classificação e avaliação basal pré-reposição
+🧪 LABORATÓRIO
+• Testosterona total — 2 dosagens (ES 2018)
+• SHBG
+• Albumina — testosterona livre calculada (Vermeulen)
+• Testosterona livre (calculada)
+• LH
+• FSH
+• Prolactina
+• Estradiol
+• Hemograma completo — hematócrito basal
+• PSA total — 40–69 a (discutir 55–69 a; ≥40 se risco)
+• Colesterol total e frações
+• Triglicerídeos
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• TGO (AST)
+• TGP (ALT)
+• TSH
+➕ Ferritina — hipogonadismo secundário (hemocromatose)
+➕ Saturação de transferrina — hipogonadismo secundário (hemocromatose)
+➕ Cortisol sérico 8 h — hipogonadismo secundário com suspeita de hipopituitarismo ou T <150 ng/dL
+➕ IGF-1 — idem
+➕ T4 livre — idem
+➕ Espermograma — deseja fertilidade (TRT suprime espermatogênese)
+➕ Cariótipo — testículos pequenos + LH/FSH altos (Klinefelter) 💰
+➕ 25-OH vitamina D — grupo de risco
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ressonância magnética de sela túrcica com gadolínio — secundário com T <150 ng/dL, PRL alta, outros déficits ou cefaleia/alteração visual
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — hipogonadismo grave ou fratura por fragilidade
+➕ Ultrassonografia de bolsa testicular — nódulo, assimetria, varicocele
+➕ Polissonografia (ou poligrafia domiciliar) — ronco/sonolência (SAOS grave não tratada: cautela com TRT)
+📨 ENCAMINHAR
+➕ Urologia — PSA alterado/nódulo, fertilidade, LUTS graves
+➕ Medicina do sono — SAOS
+🩺 Libido, ereção matinal, fadiga · volume testicular · ginecomastia · IMC/cintura · PA · IPSS · toque retal se indicado
+⚠️ Excluir: EAA, opioide, corticoide, doença aguda, déficit energético (pós-GLP-1). Hipogonadismo funcional da obesidade: perda de peso primeiro (Endocrine Society 2026).
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 3–6 meses após iniciar/ajustar
+📝 Indicação: Hipogonadismo em reposição de testosterona — monitorização
+🧪 LABORATÓRIO
+• Testosterona total — cipionato/enantato: no meio do intervalo · undecilato: antes da próxima dose · gel: 2–8 h após aplicar
+• Hemograma completo — Ht >54% → suspender/reduzir dose
+• PSA total — ↑ >1,4 ng/mL em 12 meses ou >4 → urologia
+➕ Estradiol — ginecomastia/dor mamária
+➕ Colesterol total e frações — dislipidemia
+➕ LH — em clomifeno/hCG
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL — após o 1º ano (Ht 6/6 m se ≥52%)
+📝 Indicação: Hipogonadismo em reposição de testosterona — monitorização anual
+🧪 LABORATÓRIO
+• Testosterona total
+• Hemograma completo
+• PSA total — conforme rastreio para a idade
+• Colesterol total e frações
+• Triglicerídeos
+• Glicemia de jejum
+• TGO (AST)
+• TGP (ALT)
+➕ Estradiol — sintomas
+➕ Ferritina — flebotomias
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — 1–2 a após iniciar se osteoporose
+
+
+════════════════════════════════════════
+#18 · EAA — REDUÇÃO DE DANOS (uso por conta própria)
+🏷️ CID-10: F55 | outros: só a indicação clínica, se preferir (CID é opcional)
+════════════════════════════════════════
+⚠️ Res. CFM 2.333/2023 veda PRESCREVER EAA para estética, massa muscular ou desempenho. Aqui: monitorizar, orientar riscos e tratar complicações — sem prescrever EAA.
+
+1️⃣ AVALIAÇÃO — 1º contato ou durante o ciclo
+📝 Indicação: Uso de esteroides anabolizantes — monitorização clínica e laboratorial (redução de danos)
+🧪 LABORATÓRIO
+• Hemograma completo — Ht ≥52% atenção · ≥54% crítico
+• Colesterol total e frações — HDL <35 = alerta
+• Triglicerídeos
+• Apolipoproteína B (ApoB) — 💰
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• TGO (AST) — treino também eleva; comparar com GGT
+• TGP (ALT)
+• GGT — hepatotoxicidade (orais 17-α-alquilados)
+• Fosfatase alcalina
+• Bilirrubinas totais e frações — colestase (orais)
+• Ureia
+• Creatinina — superestima disfunção se muita massa muscular
+• Cistatina C — eTFG real (massa muscular, creatina)
+• Sódio
+• Potássio
+• CPK — treino eleva; interpretar no contexto
+• Urina tipo 1 (EAS)
+• Relação albumina/creatinina urinária — glomerulopatia em fisiculturistas
+• Testosterona total
+• Estradiol — ginecomastia (aromatizáveis)
+• LH
+• FSH
+• Prolactina — 19-nor (nandrolona/trembolona), sintomas sexuais
+• SHBG
+• TSH
+• T4 livre
+• PSA total — ≥40 a ou HF
+➕ IGF-1 — uso de GH/peptídeos
+➕ Ferritina — flebotomias/doação
+➕ HBsAg — compartilhamento de agulhas/frascos
+➕ Anti-HCV — idem
+➕ Anti-HIV 1/2 — idem
+➕ Espermograma — deseja fertilidade (azoospermia é frequente)
+🩻 IMAGEM / COMPLEMENTARES
+• Eletrocardiograma de repouso — HVE, arritmia
+• Ecocardiograma transtorácico — HVE, função sistólica/diastólica
+➕ MAPA 24 h — PA limítrofe/elevada
+➕ Ultrassonografia de abdome total — orais (adenoma, peliose), esteatose
+➕ Ultrassonografia de mamas — nódulo retroareolar (ginecomastia)
+➕ Ultrassonografia de bolsa testicular — atrofia, nódulo
+➕ Escore de cálcio coronariano — uso prolongado (>5–10 a), ≥35–40 a 💰
+➕ Teste ergométrico — sintomas ou fatores de risco antes de treino de alta intensidade
+📨 ENCAMINHAR
+➕ Cardiologia — HVE/disfunção, arritmia, HAS
+➕ Hematologia — Ht persistente >54% (flebotomia)
+➕ Urologia/Reprodução humana — fertilidade, pós-ciclo
+➕ Psicologia/Psiquiatria — dismorfia muscular, humor, dependência
+➕ Dermatologia — acne grave, alopecia
+🩺 Registrar: substâncias, doses, via, origem, ciclos, TPC · orientação de riscos (com data) · PA · acne, ginecomastia, atrofia testicular, humor, libido
+
+────────────────────────────────────────
+2️⃣ RETORNO — pós-ciclo/TPC: 6–12 sem após parar · uso contínuo: 3 meses
+📝 Indicação: Pós-ciclo de esteroides anabolizantes — recuperação do eixo e parâmetros de risco
+🧪 LABORATÓRIO
+• Testosterona total
+• LH
+• FSH
+• Estradiol
+• Hemograma completo
+• Colesterol total e frações
+• TGO (AST)
+• TGP (ALT)
+➕ GGT — orais
+➕ Bilirrubinas totais e frações — orais
+➕ Prolactina — estava alta
+➕ Creatinina — estava alterada
+➕ Cistatina C — estava alterada
+➕ Espermograma — 3–6 meses após parar (fertilidade)
+⚠️ Eixo pode levar 6–12+ meses para recuperar; LH/FSH baixos persistentes → investigar hipogonadismo.
+
+────────────────────────────────────────
+3️⃣ ROTINA — uso contínuo: 3–6 meses (oral: TGO/TGP a cada 90 dias) · 📅 = anual
+📝 Indicação: Uso de esteroides anabolizantes — monitorização periódica (redução de danos)
+🧪 LABORATÓRIO
+• Hemograma completo
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• GGT
+• Creatinina
+• Cistatina C
+📅 PSA total — ≥40 a
+📅 Glicemia de jejum
+📅 Hemoglobina glicada (HbA1c)
+📅 Relação albumina/creatinina urinária
+📅 TSH
+➕ Estradiol — ginecomastia
+➕ Testosterona total — ajuste de redução de danos
+🩻 IMAGEM / COMPLEMENTARES
+📅 Eletrocardiograma de repouso
+➕ Ecocardiograma transtorácico — a cada 1–2 a se uso continuado ou HVE
+
+
+════════════════════════════════════════
+#19 · CLIMATÉRIO / MENOPAUSA
+🏷️ CID-10: N95.1 | outros: E28.3 insuficiência ovariana prematura
+════════════════════════════════════════
+
+1️⃣ AVALIAÇÃO — antes de terapia hormonal
+📝 Indicação: Climatério — avaliação de risco antes de terapia hormonal e rastreios
+🧪 LABORATÓRIO
+• Hemograma completo
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• TSH
+• Creatinina
+• 25-OH vitamina D
+🔂 Lipoproteína(a) – Lp(a)
+➕ FSH — só se <45 a, histerectomizada ou dúvida (>45 a com quadro típico dispensa)
+➕ Estradiol — idem
+➕ Beta-hCG — perimenopausa com atraso menstrual
+➕ Prolactina — amenorreia <45 a
+➕ Hormônio antimülleriano (AMH) — suspeita de insuficiência ovariana prematura (<40 a) 💰
+🩻 IMAGEM / COMPLEMENTARES
+• Mamografia bilateral — rastreio em dia antes da TH
+• Densitometria óssea (DXA) de coluna lombar e fêmur — ≥65 a, ou pós-menopausa com fator de risco
+➕ Ultrassonografia transvaginal — sangramento pós-menopausa/irregular (endométrio)
+➕ Teste de DNA-HPV oncogênico — 25–64 a, rastreio em dia
+➕ Eletrocardiograma de repouso — fatores de risco
+📨 ENCAMINHAR
+• Ginecologia — TH, sangramento, rastreios
+➕ Mastologia — risco aumentado de CA de mama
+🩺 Sintomas vasomotores · janela (<60 a ou <10 a de menopausa) · contraindicações (CA de mama, TEV/AVC, DAC, hepatopatia, sangramento não esclarecido) · PREVENT · preferir via transdérmica se TG alto, obesidade ou risco de TEV
+
+────────────────────────────────────────
+2️⃣ RETORNO — 3 meses após iniciar TH (clínico)
+📝 Indicação: Terapia hormonal da menopausa — controle
+🧪 LABORATÓRIO
+➕ Triglicerídeos — estrógeno oral com TG alto
+➕ TSH — em levotiroxina (estrógeno oral aumenta a necessidade)
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ultrassonografia transvaginal — sangramento persistente após 6 meses de TH combinada
+⚠️ Estradiol sérico não é usado para titular TH (exceção: insuficiência ovariana prematura/implantes).
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL
+📝 Indicação: Climatério — acompanhamento anual
+🧪 LABORATÓRIO
+• Glicemia de jejum
+• Colesterol total e frações
+• Triglicerídeos
+➕ Hemoglobina glicada (HbA1c) — pré-DM/obesidade
+➕ 25-OH vitamina D — grupo de risco
+🩻 IMAGEM / COMPLEMENTARES
+• Mamografia bilateral — conforme faixa etária
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — a cada 2 a se osteopenia
+➕ Teste de DNA-HPV oncogênico — a cada 5 a (25–64 a)
+
+
+════════════════════════════════════════
+#20 · HIPÓFISE — HIPERPROLACTINEMIA / INCIDENTALOMA DE SELA
+🏷️ CID-10: E22.1 | outros: D35.2 adenoma hipofisário · E23.0 hipopituitarismo
+════════════════════════════════════════
+
+1️⃣ DIAGNÓSTICO
+📝 Indicação: Hiperprolactinemia/lesão selar — confirmação, causas secundárias e avaliação hipofisária
+🧪 LABORATÓRIO
+• Prolactina — coleta sem estresse; repetir se discretamente alta
+• Macroprolactina — PRL alta com poucos sintomas
+• TSH
+• T4 livre
+• Creatinina
+• TGO (AST)
+• TGP (ALT)
+• Beta-hCG — mulher
+• LH
+• FSH
+• Estradiol — mulher
+• Testosterona total — homem
+• IGF-1 — macroadenoma/incidentaloma (cossecreção de GH)
+➕ Cortisol sérico 8 h — macroadenoma ou incidentaloma (hipopituitarismo)
+➕ ACTH — idem
+➕ Cortisol após 1 mg de dexametasona — incidentaloma com clínica de Cushing
+➕ Prolactina com diluição seriada — macroadenoma grande com PRL só moderada (efeito gancho)
+➕ Sódio — poliúria/polidipsia (deficiência de AVP)
+🩻 IMAGEM / COMPLEMENTARES
+• Ressonância magnética de sela túrcica com gadolínio — após excluir fármaco, macroprolactina, hipotireoidismo, gestação e DRC
+➕ Campimetria visual computadorizada — macroadenoma ou contato com o quiasma
+➕ Ecocardiograma transtorácico — cabergolina em dose alta (>2 mg/sem) ou uso prolongado (valvopatia)
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — hipogonadismo prolongado
+📨 ENCAMINHAR
+➕ Oftalmologia — campimetria e acuidade (macroadenoma)
+➕ Neurocirurgia — efeito de massa, resistência/intolerância à cabergolina, apoplexia, opção cirúrgica
+➕ Ginecologia — infertilidade/gestação
+🩺 Fármacos (antipsicóticos, metoclopramida, domperidona, antidepressivos, opioides, verapamil, estrógeno) · hipotireoidismo primário · DRC · cirrose · gestação · galactorreia, amenorreia, libido, cefaleia, campo visual
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 4 semanas após iniciar/mudar cabergolina
+📝 Indicação: Hiperprolactinemia em tratamento — controle
+🧪 LABORATÓRIO
+• Prolactina
+➕ Beta-hCG — ciclos voltando (orientar contracepção ou planejar gestação)
+➕ Testosterona total — recuperação do eixo (homem)
+➕ Estradiol — recuperação do eixo (mulher)
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ressonância magnética de sela túrcica com gadolínio — macroadenoma: 3 meses após iniciar
+
+────────────────────────────────────────
+3️⃣ ROTINA — prolactina 6–12 meses · RM conforme o tumor
+📝 Indicação: Hiperprolactinemia/adenoma hipofisário — seguimento
+🧪 LABORATÓRIO
+• Prolactina
+➕ IGF-1 — macroadenoma: reavaliar hipopituitarismo anual
+➕ Cortisol sérico 8 h — idem
+➕ T4 livre — idem
+➕ Testosterona total — idem (homem)
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ressonância magnética de sela túrcica com gadolínio — micro: 12 meses e se PRL subir · macro: 3–6 m, 12 m e depois espaçar · incidentaloma não funcionante: macro 6 m e anual por 3 a; micro 1 a e depois a cada 1–2 a por 3 a
+➕ Ecocardiograma transtorácico — periódico se cabergolina em dose alta/uso prolongado
+➕ Campimetria visual computadorizada — macro próximo ao quiasma
+⚠️ Retirada da cabergolina: após ≥2 a com PRL normal e tumor ausente/reduzido → PRL a cada 3 meses no 1º ano.
+
+
+════════════════════════════════════════
+#21 · HAS SECUNDÁRIA / HIPERALDOSTERONISMO PRIMÁRIO
+🏷️ CID-10: I10 | outros: E26.0 hiperaldosteronismo primário · I15.2 HAS secundária endócrina
+════════════════════════════════════════
+
+1️⃣ RASTREIO — Endocrine Society 2025: rastrear HAP em TODO hipertenso
+📝 Indicação: Hipertensão arterial — rastreio de hiperaldosteronismo primário e de causas secundárias
+🧪 LABORATÓRIO
+• Aldosterona sérica — manhã, sentado 5–15 min, ≥2 h após levantar, sem restringir sal
+• Atividade de renina plasmática (ou renina direta)
+• Potássio — corrigir hipocalemia antes (falso-negativo)
+• Sódio
+• Creatinina
+• Urina tipo 1 (EAS)
+• Relação albumina/creatinina urinária — lesão de órgão-alvo
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• TSH
+• Ácido úrico
+• Hemograma completo
+➕ Metanefrinas plasmáticas livres (ou fracionadas urinárias 24 h) — paroxismos (cefaleia, sudorese, palpitação), HAS resistente/lábil, nódulo adrenal >10 HU
+➕ Cortisol após 1 mg de dexametasona — fenótipo de Cushing ou nódulo adrenal
+➕ Cálcio total — hipercalcemia associada
+🩻 IMAGEM / COMPLEMENTARES
+• Eletrocardiograma de repouso — HVE
+➕ Ecocardiograma transtorácico — HVE, HAS estágio 2/resistente
+➕ MAPA 24 h — confirmar HAS/controle (avental branco, mascarada)
+➕ Polissonografia (ou poligrafia domiciliar) — ronco/sonolência (SAOS: causa comum de HAS resistente)
+➕ Ultrassonografia Doppler de artérias renais — início <30 a ou >55 a, piora da creatinina com IECA/BRA, assimetria renal, sopro abdominal, EAP súbito
+➕ Tomografia de abdome sem contraste (adrenais, densidade em HU) — só após confirmar bioquímica
+📨 ENCAMINHAR
+➕ Cardiologia — HAS resistente, lesão de órgão-alvo
+➕ Nefrologia — DRC, estenose de artéria renal
+➕ Endocrinologia de referência — HAP confirmado candidato a cirurgia (cateterismo de veias adrenais)
+🩺 Rastreio positivo (ES 2025): renina suprimida (ARP ≤1 ng/mL/h ou renina direta ≤8,2 mU/L) + aldosterona ≥10 ng/dL (imunoensaio) — ou RAR >20 (ng/dL ÷ ng/mL/h) / >70 (pmol/L ÷ mU/L)
+⚠️ ES 2025: não precisa suspender tudo. Se negativo com suspeita: repetir após corrigir K e, se seguro, sem ARM/diuréticos por 4 sem e IECA/BRA por 2 sem. Betabloqueador/agonista α2 podem dar falso-positivo.
+
+────────────────────────────────────────
+2️⃣ RETORNO — 2ª ETAPA (rastreio positivo) · ou 2–4 sem após iniciar ARM
+📝 Indicação: Suspeita de hiperaldosteronismo primário — confirmação e localização
+🧪 LABORATÓRIO
+➕ Aldosterona sérica — repetir sem drogas interferentes, se seguro
+➕ Atividade de renina plasmática (ou renina direta) — idem
+➕ Teste de infusão salina — candidato a cirurgia (dispensável se renina muito suprimida + aldosterona >20 ng/dL + hipocalemia)
+➕ Cortisol após 1 mg de dexametasona — se adenoma na TC (ES 2025)
+➕ Potássio — 2–4 sem após espironolactona/eplerenona
+➕ Creatinina — idem
+🩻 IMAGEM / COMPLEMENTARES
+➕ Tomografia de abdome sem contraste (adrenais, densidade em HU) — HAP confirmado
+➕ Cateterismo de veias adrenais — candidato a adrenalectomia (centro especializado)
+
+────────────────────────────────────────
+3️⃣ ROTINA — em ARM: K/creatinina a cada 3–6 meses · 📅 = anual
+📝 Indicação: Hipertensão/hiperaldosteronismo — acompanhamento
+🧪 LABORATÓRIO
+• Potássio
+• Creatinina
+• Sódio
+➕ Atividade de renina plasmática (ou renina direta) — titular ARM buscando renina não suprimida
+📅 Relação albumina/creatinina urinária
+📅 Glicemia de jejum
+📅 Hemoglobina glicada (HbA1c)
+📅 Colesterol total e frações
+📅 Triglicerídeos
+📅 Urina tipo 1 (EAS)
+🩻 IMAGEM / COMPLEMENTARES
+📅 Eletrocardiograma de repouso
+
+
+════════════════════════════════════════
+#22 · INCIDENTALOMA ADRENAL (ESE 2023)
+🏷️ CID-10: D35.0 | outros: E27.8 outros transtornos da suprarrenal
+════════════════════════════════════════
+
+1️⃣ AVALIAÇÃO — funcional + risco de malignidade
+📝 Indicação: Incidentaloma adrenal — avaliação funcional e de malignidade
+🧪 LABORATÓRIO
+• Cortisol após 1 mg de dexametasona — ≤1,8 µg/dL exclui autonomia · >1,8 = MACS (sem Cushing clínico)
+• Metanefrinas plasmáticas livres (ou fracionadas urinárias 24 h) — dispensável se ≤10 HU na TC sem contraste (ESE 2023)
+• Potássio
+➕ Aldosterona sérica — HAS ou hipocalemia (ES 2025: todo hipertenso)
+➕ Atividade de renina plasmática (ou renina direta) — idem
+➕ ACTH — cortisol pós-dexa >1,8 (confirmar ACTH-independência)
+➕ DHEA-S — baixo reforça autonomia; alto/virilização → carcinoma?
+➕ Testosterona total — virilização, suspeita de carcinoma
+➕ Estradiol — feminização (homem), suspeita de carcinoma
+➕ 17-OH-progesterona — massas bilaterais (hiperplasia adrenal congênita)
+➕ Dexametasona sérica — junto do cortisol pós-dexa (confirma absorção) 💰
+➕ Glicemia de jejum — MACS
+➕ Hemoglobina glicada (HbA1c) — MACS
+➕ Colesterol total e frações — MACS
+🩻 IMAGEM / COMPLEMENTARES
+• Tomografia de abdome sem contraste (adrenais, densidade em HU) — se a TC original não tiver fase sem contraste
+➕ Tomografia de adrenais com washout (ou RM com chemical shift) — >10 HU (indeterminado)
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — MACS
+📨 ENCAMINHAR
+➕ Endocrinologia de referência / cirurgia — funcionante, ≥4 cm indeterminado, crescimento, suspeita de carcinoma, bilateral
+🩺 ESE 2023: homogêneo e ≤10 HU = benigno, sem nova imagem (qualquer tamanho) · 11–20 HU e <4 cm: imagem adicional já ou nova TC/RM em 12 meses · >20 HU, heterogêneo ou ≥4 cm: discutir cirurgia
+
+────────────────────────────────────────
+2️⃣ RETORNO — 2ª ETAPA (rastreio alterado)
+📝 Indicação: Incidentaloma adrenal — confirmação de hipersecreção
+🧪 LABORATÓRIO
+➕ ACTH — cortisol pós-dexa >1,8
+➕ Cortisol após 1 mg de dexametasona — repetir para confirmar
+➕ Cortisol salivar 23 h (2 amostras) — graduar hipercortisolismo
+➕ Cortisol livre urinário de 24 h (2 amostras) — graduar hipercortisolismo
+➕ Metanefrinas plasmáticas livres (ou fracionadas urinárias 24 h) — limítrofe: repetir (plasma em decúbito por 30 min)
+➕ Teste de infusão salina — aldosteronismo
+🩻 IMAGEM / COMPLEMENTARES
+➕ Tomografia de abdome sem contraste (adrenais, densidade em HU) — indeterminado 11–20 HU: em 12 meses
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL — MACS (comorbidades) · benigno não funcionante: alta da imagem
+📝 Indicação: Autonomia leve de cortisol (MACS) — rastreio anual de comorbidades
+🧪 LABORATÓRIO
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• Potássio
+➕ Cortisol após 1 mg de dexametasona — piora de comorbidades
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — MACS, a cada 2 a
+
+
+════════════════════════════════════════
+#23 · CUSHING (suspeita)
+🏷️ CID-10: E24.9 | outros: E24.2 induzido por drogas · E24.0 doença de Cushing
+════════════════════════════════════════
+⚠️ ANTES: excluir corticoide exógeno (oral, injetável, inalatório, tópico, intra-articular, manipulados/"fórmulas").
+
+1️⃣ RASTREIO — 2 testes diferentes (Consenso Pituitary Society 2021)
+📝 Indicação: Suspeita de hipercortisolismo — rastreio
+🧪 LABORATÓRIO
+• Cortisol após 1 mg de dexametasona — dexa 1 mg às 23 h, cortisol às 8 h; ≤1,8 µg/dL normal
+• Cortisol salivar 23 h (2 amostras) — 2 noites; sem comer/escovar/fumar 30–60 min antes · não serve para quem trabalha à noite
+• Cortisol livre urinário de 24 h (2 amostras) — com creatinina e volume urinário
+• Potássio
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+➕ Dexametasona sérica — junto do cortisol pós-dexa (falso-positivo por metabolização rápida) 💰
+➕ ACTH — só após confirmar hipercortisolismo
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — fraturas/osteoporose
+📨 ENCAMINHAR
+➕ Endocrinologia de referência — rastreio positivo (centro com cateterismo de seios petrosos)
+🩺 Mais específicos: pletora facial, estrias violáceas >1 cm, fraqueza proximal, equimoses fáceis · HAS/DM/osteoporose em jovem · incidentaloma
+⚠️ Falso-positivo: ACO/estrógeno (pós-dexa), carbamazepina/fenitoína/rifampicina, etilismo, depressão grave, obesidade grave, DM descompensado, SAOS (pseudo-Cushing), trabalho noturno (salivar).
+
+────────────────────────────────────────
+2️⃣ RETORNO — 2ª ETAPA (rastreio positivo)
+📝 Indicação: Hipercortisolismo — confirmação e diagnóstico etiológico
+🧪 LABORATÓRIO
+• ACTH — <10 pg/mL: ACTH-independente (adrenal) · >20: ACTH-dependente
+➕ Cortisol salivar 23 h (2 amostras) — repetir/teste diferente
+➕ Cortisol livre urinário de 24 h (2 amostras) — repetir/teste diferente
+➕ DHEA-S — baixo na causa adrenal
+➕ Potássio — hipocalemia (ACTH ectópico)
+🩻 IMAGEM / COMPLEMENTARES
+➕ Ressonância magnética de sela túrcica com gadolínio — ACTH-dependente
+➕ Tomografia de abdome sem contraste (adrenais, densidade em HU) — ACTH-independente
+📨 ENCAMINHAR
+• Endocrinologia de referência
+➕ Neurocirurgia — Cushing hipofisário
+
+
+════════════════════════════════════════
+#24 · INSUFICIÊNCIA ADRENAL
+🏷️ CID-10: E27.4 | outros: E27.1 primária (Addison) · E27.3 induzida por drogas (corticoide)
+════════════════════════════════════════
+⚠️ Em corticoide: suspender hidrocortisona 18–24 h antes do cortisol 8 h (prednisolona/dexametasona: mais tempo), sob orientação.
+
+1️⃣ DIAGNÓSTICO
+📝 Indicação: Suspeita de insuficiência adrenal — confirmação e etiologia
+🧪 LABORATÓRIO
+• Cortisol sérico 8 h — <3–5 µg/dL muito sugestivo · >14–15 (ensaios atuais) improvável
+• ACTH — alto na primária; baixo/normal na secundária
+• Sódio
+• Potássio
+• Glicemia de jejum
+• Hemograma completo — eosinofilia/linfocitose
+• Ureia
+• Creatinina
+• TSH
+• T4 livre
+➕ Teste de estímulo com ACTH 250 µg (cortisol 0, 30 e 60 min) — corte depende do ensaio (~14–18 µg/dL)
+➕ Atividade de renina plasmática (ou renina direta) — primária (déficit mineralocorticoide)
+➕ Aldosterona sérica — primária
+➕ DHEA-S — baixo na insuficiência adrenal
+➕ Anticorpo anti-21-hidroxilase — primária (adrenalite autoimune) 💰
+➕ Cálcio total — hipercalcemia
+➕ Ácidos graxos de cadeia muito longa — homem jovem com primária e anticorpo negativo (adrenoleucodistrofia) 💰
+➕ Vitamina B12 — poliglandular autoimune
+➕ Anti-TPO — poliglandular autoimune
+➕ Antitransglutaminase IgA — poliglandular autoimune
+➕ IgA total — junto da antitransglutaminase
+🩻 IMAGEM / COMPLEMENTARES
+➕ Tomografia de abdome sem contraste (adrenais, densidade em HU) — primária com anticorpo negativo (TB, hemorragia, metástase)
+➕ Ressonância magnética de sela túrcica com gadolínio — secundária sem corticoide exógeno
+📨 ENCAMINHAR
+➕ Endocrinologia de referência — diagnóstico difícil, crise adrenal
+🩺 Cartão de alerta · regra dos dias de doença (dobrar/triplicar a dose) · kit de hidrocortisona injetável · PA ortostática · hiperpigmentação · peso
+
+────────────────────────────────────────
+2️⃣ RETORNO PÓS-AJUSTE — 4–8 semanas
+📝 Indicação: Insuficiência adrenal em reposição — controle
+🧪 LABORATÓRIO
+• Sódio
+• Potássio
+➕ Atividade de renina plasmática (ou renina direta) — fludrocortisona (alvo: limite superior do normal)
+➕ Glicemia de jejum — hipoglicemia/hiperglicemia
+⚠️ Não usar cortisol/ACTH para titular o glicocorticoide (ES 2016): ajuste clínico.
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL
+📝 Indicação: Insuficiência adrenal — acompanhamento anual
+🧪 LABORATÓRIO
+• Sódio
+• Potássio
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• TSH
+• Vitamina B12
+• Hemograma completo
+➕ Atividade de renina plasmática (ou renina direta) — fludrocortisona
+➕ Antitransglutaminase IgA — autoimunidade
+➕ IgA total — junto da antitransglutaminase
+➕ Colesterol total e frações — doses suprafisiológicas
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — doses suprafisiológicas prolongadas
+
+
+════════════════════════════════════════
+#25 · PÓS-BARIÁTRICA
+🏷️ CID-10: Z98.8 | outros: Z98.0 bypass (derivação intestinal) · K91.2 má absorção pós-cirúrgica
+════════════════════════════════════════
+
+1️⃣ AVALIAÇÃO — 1ª consulta (qualquer tempo de cirurgia)
+📝 Indicação: Pós-cirurgia bariátrica — rastreio de deficiências nutricionais e metabólicas
+🧪 LABORATÓRIO
+• Hemograma completo
+• Ferritina
+• Ferro sérico
+• Saturação de transferrina
+• Vitamina B12
+• Ácido fólico
+• 25-OH vitamina D
+• Cálcio total
+• PTH intacto
+• Fósforo
+• Magnésio
+• Zinco
+• Albumina
+• Pré-albumina
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• Fosfatase alcalina
+• Ureia
+• Creatinina
+• Sódio
+• Potássio
+• Ácido úrico
+• TSH
+➕ Cobre sérico — bypass/derivação, anemia/neutropenia sem causa, neuropatia, zinco alto suplementado
+➕ Ceruloplasmina — junto do cobre
+➕ Tiamina (vitamina B1) — vômitos, ingesta pobre, perda rápida, sintomas neurológicos (repor sem esperar) 💰
+➕ Vitamina A (retinol) — derivação biliopancreática (anual) ou cegueira noturna 💰
+➕ Vitamina E — derivação biliopancreática ou sintomas 💰
+➕ Tempo de protrombina (TAP/INR) — vitamina K (derivação biliopancreática)
+➕ Ácido metilmalônico — B12 limítrofe 💰
+➕ Selênio — derivação biliopancreática, diarreia crônica 💰
+➕ Cálcio urinário de 24 h + creatinina urinária de 24 h — litíase após bypass
+➕ Oxalato urinário de 24 h — litíase após bypass (hiperoxalúria entérica) 💰
+🩻 IMAGEM / COMPLEMENTARES
+• Densitometria óssea (DXA) de coluna lombar e fêmur — basal e a cada 2 a
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — massa magra 💰
+➕ Ultrassonografia de abdome total — colelitíase, esteatose
+➕ Endoscopia digestiva alta — refluxo (pós-sleeve), úlcera marginal, estenose, anemia
+📨 ENCAMINHAR
+• Nutrição
+• Educação física
+➕ Psicologia/Psiquiatria — reganho, compulsão, álcool (risco ↑ após bypass), depressão
+➕ Cirurgião bariátrico — complicações, reganho, refluxo grave
+➕ Gastroenterologia — diarreia, supercrescimento bacteriano, anemia refratária
+🩺 Técnica e data · suplementos em uso (polivitamínico bariátrico, citrato de cálcio, B12, ferro, vit D) · peso nadir e reganho · vômitos, dumping, hipoglicemia (ver #26), álcool
+
+────────────────────────────────────────
+2️⃣ RETORNO — 3 meses após reposição (repetir o que estava alterado)
+📝 Indicação: Pós-bariátrica — controle de reposição
+🧪 LABORATÓRIO
+➕ Hemograma completo — anemia
+➕ Ferritina — reposição de ferro
+➕ Saturação de transferrina — reposição de ferro
+➕ Vitamina B12 — reposição
+➕ 25-OH vitamina D — reposição
+➕ Cálcio total — reposição
+➕ PTH intacto — estava alto
+➕ Zinco — reposição
+➕ Cobre sérico — reposição
+➕ Albumina — estava baixa
+
+────────────────────────────────────────
+3️⃣ ROTINA — 1º ano: 3, 6 e 12 meses · depois anual (ASMBS)
+📝 Indicação: Pós-bariátrica — monitorização nutricional e metabólica
+🧪 LABORATÓRIO
+• Hemograma completo
+• Ferritina
+• Saturação de transferrina
+• Vitamina B12
+• Ácido fólico
+• 25-OH vitamina D
+• Cálcio total
+• PTH intacto
+• Albumina
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• Creatinina
+➕ Zinco — bypass/derivação (anual)
+➕ Cobre sérico — bypass/derivação (anual)
+➕ Vitamina A (retinol) — derivação biliopancreática (anual) 💰
+➕ Magnésio — diarreia, IBP
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — a cada 2 a
+
+
+════════════════════════════════════════
+#26 · HIPOGLICEMIA (não diabético)
+🏷️ CID-10: E16.2 | outros: E16.1 outras hipoglicemias · K91.1 dumping/pós-gastrectomia
+════════════════════════════════════════
+⚠️ Coletar NO episódio (glicemia <55 mg/dL). Não usar TOTG para investigar hipoglicemia pós-prandial (ES 2009): usar refeição mista ou CGM.
+
+1️⃣ INVESTIGAÇÃO — tríade de Whipple
+📝 Indicação: Investigação de hipoglicemia em não diabético
+🧪 LABORATÓRIO
+• Glicemia (no episódio)
+• Insulina (no episódio) — ≥3 µU/mL com glicemia <55 = hiperinsulinismo
+• Peptídeo C (no episódio) — ≥0,6 ng/mL
+• Pró-insulina (no episódio) — ≥5 pmol/L 💰
+• Beta-hidroxibutirato (no episódio) — ≤2,7 mmol/L no hiperinsulinismo
+• Cortisol sérico 8 h — insuficiência adrenal
+• Creatinina
+• TGO (AST)
+• TGP (ALT)
+• Albumina
+• TSH
+• Hemoglobina glicada (HbA1c) — baixa nas hipoglicemias frequentes
+➕ Pesquisa de sulfonilureias/glinidas — suspeita factícia/acidental 💰
+➕ Anticorpo anti-insulina — insulina muito alta (hipoglicemia autoimune) 💰
+➕ IGF-1 — tumor não-ilhota (com IGF-2)
+➕ IGF-2 — tumor não-ilhota 💰
+🩻 IMAGEM / COMPLEMENTARES
+➕ Monitorização contínua de glicose (CGM 14 dias) — documentar episódios (pós-bariátrica/pós-prandial)
+➕ Tomografia ou RM de pâncreas — insulinoma confirmado bioquimicamente
+📨 ENCAMINHAR
+➕ Endocrinologia de referência — jejum prolongado de 72 h (internação) ou teste de refeição mista
+➕ Nutrição — pós-bariátrica (dumping tardio)
+🩺 Medicações (sulfonilureia, insulina de familiar, quinolona, betabloqueador, tramadol), álcool, jejum, exercício · pós-bariátrica: 1–3 h após refeição
+
+
+════════════════════════════════════════
+#27 · IDOSO / SARCOPENIA
+🏷️ CID-10: M62.5 | outros: R54 (fragilidade/senilidade)
+════════════════════════════════════════
+
+1️⃣ AVALIAÇÃO — EWGSOP2 (força → massa → desempenho)
+📝 Indicação: Idoso — avaliação metabólica e de sarcopenia
+🧪 LABORATÓRIO
+• Hemograma completo
+• Albumina
+• Pré-albumina
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Creatinina
+• Cistatina C — eTFG cr+cis (massa muscular baixa superestima a eTFG)
+• Ureia
+• Sódio
+• Potássio
+• Cálcio total
+• Fósforo
+• Magnésio
+• 25-OH vitamina D — grupo de risco (meta 30–60)
+• PTH intacto
+• Vitamina B12
+• Ácido fólico
+• Ferritina
+• TSH
+• T4 livre
+• Colesterol total e frações
+• Triglicerídeos
+• TGO (AST)
+• TGP (ALT)
+• PCR ultrassensível
+• Urina tipo 1 (EAS)
+➕ Testosterona total — homem com fraqueza/libido baixa
+➕ SHBG — junto da testosterona
+➕ Eletroforese de proteínas séricas — anemia, dor óssea, VHS alta
+➕ VHS — idem
+➕ Relação albumina/creatinina urinária — HAS/DM
+➕ NT-proBNP — dispneia, edema 💰
+🩻 IMAGEM / COMPLEMENTARES
+• Densitometria óssea (DXA) de coluna lombar e fêmur
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — massa muscular apendicular (ASM) 💰
+➕ Eletrocardiograma de repouso — antes de treino, fatores de risco
+📨 ENCAMINHAR
+• Educação física — força 2–3x/semana + equilíbrio
+• Nutrição — proteína 1,0–1,2 g/kg/dia (mais se sarcopenia/doença)
+➕ Fisioterapia — quedas
+➕ Oftalmologia — quedas por baixa visão
+➕ Fonoaudiologia — disfagia
+🩺 SARC-F · preensão (♂ <27 kg · ♀ <16 kg) · sentar-levantar 5x (>15 s) · velocidade de marcha (≤0,8 m/s) · SPPB · TUG · quedas · cognição · humor · polifarmácia
+
+────────────────────────────────────────
+3️⃣ ROTINA ANUAL
+📝 Indicação: Idoso — acompanhamento metabólico anual
+🧪 LABORATÓRIO
+• Hemograma completo
+• Albumina
+• Glicemia de jejum
+• Hemoglobina glicada (HbA1c)
+• Creatinina
+• Cistatina C
+• Sódio
+• Potássio
+• 25-OH vitamina D
+• Vitamina B12
+• TSH
+• Colesterol total e frações
+• Triglicerídeos
+🩻 IMAGEM / COMPLEMENTARES
+➕ Densitometria óssea (DXA) de coluna lombar e fêmur — a cada 2 a se osteopenia/tratamento
+➕ Densitometria (DXA) de corpo inteiro com composição corporal — acompanhar massa muscular 💰
+
+
+════════════════════════════════════════
+📚 FONTES (versões vigentes em nov/2026)
+════════════════════════════════════════
+• ADA — Standards of Care in Diabetes 2026 (Diabetes Care, jan/2026) · consenso ADA de MASLD 2025
+• SBD — Diretriz 2024/2025 (diagnóstico com TOTG de 1 h, rastreio universal a partir de 35 a)
+• SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose 2025 (Lp(a) 1x na vida, ApoB, PREVENT, risco extremo)
+• ABESO/SBD/SBC/SBEM/ABS — Diretriz de obesidade e prevenção cardiovascular 2025
+• Endocrine Society — Hiperaldosteronismo primário 2025 · Vitamina D 2024 · Testosterona 2018 (+ statement 2026) · Insuficiência adrenal 2016 · Hipoglicemia 2009 · Incidentaloma hipofisário 2011
+• ESE/ENSAT — Incidentaloma adrenal 2023
+• Pituitary Society — Prolactinoma 2023 · Cushing 2021
+• ATA — Câncer diferenciado de tireoide 2025 · Hipertireoidismo 2016 · Hipotireoidismo 2014 · Gestação 2017 · Nódulos 2015 · ACR TI-RADS 2017
+• ETA — Doença de Graves 2018
+• 5º Workshop Internacional de Hiperparatireoidismo Primário 2022
+• EASL–EASD–EASO — MASLD 2024
+• International PCOS Guideline 2023
+• ABRASSO/FRAX Brasil · PCDT Osteoporose MS 2025 · IOF (marcadores ósseos)
+• SBEM/SBPC-ML — Valores de referência da 25-OH-vitamina D
+• KDIGO — DRC 2024 (cistatina C)
+• ACR 2020 / EULAR — Gota
+• ASMBS — Micronutrientes pós-bariátrica
+• EWGSOP2 — Sarcopenia 2019
+• MS/INCA 2025 — Mamografia 40–74 a e rastreio do colo com DNA-HPV · USPSTF (colorretal, pulmão, aorta)
+• CFM — Res. 2.333/2023 (EAA)
