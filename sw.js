@@ -1,7 +1,7 @@
 /* Endócrino Fácil: guarda o app no aparelho para abrir sem internet.
    A lista em si é guardada pela página (localStorage) a cada atualização. */
 const PREFIXO = 'ef-';
-const VERSAO = PREFIXO + 'v1';
+const VERSAO = PREFIXO + 'v2';
 const FONTES = PREFIXO + 'fontes';
 const CASCA = ['./', 'index.html', 'manifest.webmanifest', 'texto.txt',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png'];
@@ -33,7 +33,8 @@ self.addEventListener('fetch', e => {
 
   // Abrir o app: tenta a rede (versão nova); se demorar ou estiver sem internet, usa a cópia guardada.
   if (r.mode === 'navigate' && u.origin === location.origin) {
-    const rede = fetch(r);
+    // pergunta ao servidor se há versão nova (sem esperar o cache de 10 min do GitHub Pages)
+    const rede = fetch(r.url, { cache: 'no-cache', credentials: 'same-origin' });
     e.waitUntil(rede.then(resp => {
       if (ehPagina(resp, u)) { const cp = resp.clone(); return caches.open(VERSAO).then(c => c.put('index.html', cp)); }
     }).catch(() => {}));
