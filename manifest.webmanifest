@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Endócrino Fácil — pedidos de exames",
+  "name": "Endócrino Fácil — exames e condutas",
   "short_name": "Endo Fácil",
-  "description": "Pedidos de exames por doença endócrino-metabólica: rastreio, retorno e rotina, com encaminhamentos.",
+  "description": "Exames e condutas endócrino-metabólicas: pedidos de exames, tratamento por steps, receita e modo consulta.",
   "lang": "pt-BR",
   "dir": "ltr",
   "start_url": "./",
@@ -49,18 +49,6 @@
       ]
     },
     {
-      "name": "#02 Pós-GLP-1",
-      "short_name": "Pós-GLP-1",
-      "url": "./#s02",
-      "icons": [
-        {
-          "src": "icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
       "name": "#04 Diabetes tipo 2",
       "short_name": "DM2",
       "url": "./#s04",
@@ -73,8 +61,20 @@
       ]
     },
     {
-      "name": "#00 Base / check-up",
-      "short_name": "Base",
+      "name": "#07 Hipotireoidismo",
+      "short_name": "Hipotireoidismo",
+      "url": "./#s07",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "#00 Check-up",
+      "short_name": "Check-up",
       "url": "./#s00",
       "icons": [
         {

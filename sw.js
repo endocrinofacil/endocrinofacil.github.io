@@ -1,9 +1,9 @@
 /* Endócrino Fácil: guarda o app no aparelho para abrir sem internet.
-   A lista em si é guardada pela página (localStorage) a cada atualização. */
+   A lista de exames é guardada pela página (localStorage) a cada atualização; as condutas vêm com o app. */
 const PREFIXO = 'ef-';
-const VERSAO = PREFIXO + 'v2';
+const VERSAO = PREFIXO + '601c4363';
 const FONTES = PREFIXO + 'fontes';
-const CASCA = ['./', 'index.html', 'manifest.webmanifest', 'texto.txt',
+const CASCA = ['./', 'index.html', 'manifest.webmanifest', 'texto.txt', 'condutas.json',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png'];
 
 self.addEventListener('install', e => {
@@ -33,7 +33,6 @@ self.addEventListener('fetch', e => {
 
   // Abrir o app: tenta a rede (versão nova); se demorar ou estiver sem internet, usa a cópia guardada.
   if (r.mode === 'navigate' && u.origin === location.origin) {
-    // pergunta ao servidor se há versão nova (sem esperar o cache de 10 min do GitHub Pages)
     const rede = fetch(r.url, { cache: 'no-cache', credentials: 'same-origin' });
     e.waitUntil(rede.then(resp => {
       if (ehPagina(resp, u)) { const cp = resp.clone(); return caches.open(VERSAO).then(c => c.put('index.html', cp)); }
@@ -45,7 +44,20 @@ self.addEventListener('fetch', e => {
     return;
   }
 
-  // Arquivos do próprio app: responde com a cópia guardada e atualiza em segundo plano.
+  // condutas.json: tenta a rede primeiro (conteúdo novo logo após publicar); sem internet, a cópia guardada.
+  if (u.origin === location.origin && u.pathname.endsWith('/condutas.json')) {
+    const rede = fetch(r, { cache: 'no-cache' });
+    e.waitUntil(rede.then(resp => {
+      if (resp && resp.ok) { const cp = resp.clone(); return caches.open(VERSAO).then(c => c.put('condutas.json', cp)); }
+    }).catch(() => {}));
+    e.respondWith(comTempo(rede, 4000).catch(async () => {
+      const c = await caches.open(VERSAO);
+      return (await c.match('condutas.json')) || rede;
+    }));
+    return;
+  }
+
+  // Demais arquivos do próprio app: responde com a cópia guardada e atualiza em segundo plano.
   if (u.origin === location.origin) {
     const rede = fetch(r);
     e.waitUntil(rede.then(resp => {

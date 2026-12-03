@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Endócrino Fácil — pedidos de exames</title>
-<meta name="description" content="Endócrino Fácil: pedidos de exames por doença endócrino-metabólica — rastreio, retorno e rotina, com encaminhamentos.">
+<title>Endócrino Fácil — exames e condutas</title>
+<meta name="description" content="Endócrino Fácil: exames e condutas endócrino-metabólicas — pedidos de exames, critérios, tratamento por steps, receita e modo consulta.">
 <meta name="theme-color" content="#26235F">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -18,19 +18,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Endócrino Fácil — pedidos de exames */
+/* Endócrino Fácil — exames e condutas */
 :root{color-scheme:light dark;
  --bg:light-dark(#F3F4FA,#0C0E1D);--paper:light-dark(#FFFFFF,#14172E);--ink:light-dark(#1D2033,#E8E9F4);
  --mut:light-dark(#5D6178,#A3A7C2);--line:light-dark(#E2E4F0,#272B4C);--navy:#26235F;--cream:#FFFFFF;
  --teal:light-dark(#4F46E5,#8E88FF);--tealbg:light-dark(#ECEBFE,#24224D);--amb:light-dark(#8A5A00,#E8B45A);--ambbg:light-dark(#FBF1DC,#33280F);
- --chip:light-dark(#ECEDF6,#1D2142);--sel:light-dark(#26235F,#4F46E5);--err:light-dark(#A12B2B,#F08A8A);--pri:light-dark(#4F46E5,#5B54F0)}
+ --chip:light-dark(#ECEDF6,#1D2142);--sel:light-dark(#26235F,#4F46E5);--err:light-dark(#A12B2B,#F08A8A);--pri:light-dark(#4F46E5,#5B54F0);
+ --hd:light-dark(#26235F,#CFCCFF)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-button,input,select{font:inherit;color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 a{color:var(--teal)}
+[hidden]{display:none!important}
 .top{background:var(--navy);color:var(--cream);padding:14px max(4vw,16px);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
 .lg{display:flex;align-items:center;gap:12px}
 .f1{width:40px;height:40px;border:1.5px solid var(--cream);display:grid;place-items:center}.f2{width:34px;height:34px;border:1px solid var(--cream);display:grid;place-items:center;font:700 21px/1 "Bodoni Moda",serif}
@@ -38,26 +40,155 @@ a{color:var(--teal)}
 .nm{font:500 17px/1 "Bodoni Moda",serif;letter-spacing:.14em}.nm b{font-weight:600}.tl{height:2px;background:#1F8A7A;margin-top:7px}
 .tt{font-weight:600;font-size:15px}.tt span{display:block;font-weight:400;font-size:13px;opacity:.75}
 .btn{border:1px solid var(--line);background:var(--paper);border-radius:8px;min-height:40px;padding:8px 14px;cursor:pointer;font-weight:500;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center}
-.btn:hover{border-color:var(--teal)}.btn.pri{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn:hover{border-color:var(--teal)}.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+.btn.sm{min-height:30px;padding:3px 10px;font-size:13px}
 .top .btn{background:transparent;color:var(--cream);border-color:rgba(243,238,230,.45)}
 .fonte{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px max(4vw,16px);background:var(--paper);border-bottom:1px solid var(--line);font-size:13.5px;color:var(--mut)}
 .fonte b{color:var(--ink);font-weight:600}.fonte .dot{width:9px;height:9px;border-radius:50%;background:var(--mut);flex:none}
 .fonte.ok .dot{background:var(--teal)}.fonte.wait .dot{background:var(--amb)}.fonte.err .dot{background:var(--err)}
+#fonteTxt{flex:1 1 220px}
 .fonte .act2{display:flex;gap:10px;margin-left:auto;flex-wrap:wrap}.fonte .act2 a,.fonte .act2 button{all:unset;cursor:pointer;color:var(--teal);font-weight:600;padding:4px 2px}
-.wrap{display:grid;grid-template-columns:270px minmax(0,1fr) 300px;gap:18px;padding:18px max(2vw,12px);max-width:1500px;margin:0 auto;align-items:start}
+.wrap{display:grid;grid-template-columns:270px minmax(0,1fr) 310px;gap:18px;padding:18px max(2vw,12px);max-width:1540px;margin:0 auto;align-items:start}
 .side,.cesta{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:12px}
 .side{padding:12px}.srch{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
 .idx{list-style:none;margin:10px 0 0;padding:0}.idx button{all:unset;box-sizing:border-box;display:flex;gap:8px;width:100%;padding:8px 9px;border-radius:7px;cursor:pointer;font-size:14px;line-height:1.3}
 .idx button:hover{background:var(--chip)}.idx button[aria-current=true]{background:var(--sel);color:#fff}
 .idx .c{font-weight:700;color:var(--teal);flex:none;width:28px}.idx button[aria-current=true] .c{color:#C9C6FF}
 .idx small{display:block;color:var(--mut);font-size:12px}.idx button[aria-current=true] small{color:#d8e0ee}
+.cd{display:inline-block;font-size:10.5px;font-weight:600;padding:0 6px;border-radius:5px;background:var(--tealbg);color:var(--teal);margin-left:5px;vertical-align:1px;white-space:nowrap}
+.idx button[aria-current=true] .cd{background:rgba(255,255,255,.16);color:#fff}
 .mob{display:none}
-.sheet{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.sh{padding:18px 20px 12px;border-bottom:1px solid var(--line)}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:clip}
+.sh{padding:18px 20px 14px}
 .sh h1{margin:0;font-size:24px;line-height:1.15;text-wrap:balance}.sh h1 .c{color:var(--teal);margin-right:8px}
 .cid{margin-top:8px;font-size:13px;color:var(--mut)}.cid b{color:var(--ink);background:var(--chip);padding:2px 8px;border-radius:6px;margin-right:6px}
 .avs{margin:10px 0 0;padding:9px 12px;background:var(--ambbg);color:var(--amb);border-radius:8px;font-size:13.5px}
-.tabs{display:flex;gap:6px;padding:12px 20px 0;flex-wrap:wrap}
+/* seções recolhíveis */
+.sec{border-top:1px solid var(--line)}
+.sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:14px 20px;font-weight:700;font-size:15.5px;user-select:none}
+.sec>summary::-webkit-details-marker{display:none}
+.sec>summary::before{content:'';width:8px;height:8px;border-right:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg);transition:transform .15s;flex:none;margin-right:2px}
+.sec[open]>summary::before{transform:rotate(45deg)}
+.sec>summary:hover{background:var(--chip)}
+.sec>summary .sm{margin-left:auto;font-weight:500;font-size:12.5px;color:var(--mut)}
+.sb{padding:0 20px 18px}.sb>p{margin:0 0 8px}
+.lst{margin:0;padding-left:20px}.lst li{margin:5px 0}.lst li.h{list-style:none;margin-left:-20px;font-weight:600}
+.prep{padding:12px 20px;color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
+.fontes{padding:12px 20px 16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mut)}
+/* tratamento */
+.meta{background:var(--tealbg);border-radius:8px;padding:9px 12px;font-size:14px;margin:0 0 12px}.meta p{margin:2px 0}
+table.mt{border-collapse:collapse;font-size:13.5px;margin:0 0 12px;width:100%;max-width:520px}
+table.mt caption{text-align:left;font-weight:600;font-size:13px;color:var(--mut);padding-bottom:4px}
+table.mt th,table.mt td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left}
+table.mt thead th{font-size:12px;color:var(--mut);font-weight:600}
+.step{border:1px solid var(--line);border-radius:10px;margin:12px 0;overflow:hidden}
+.sth{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:10px 12px;background:var(--bg);border-bottom:1px solid var(--line)}
+.stn{font-weight:800;color:var(--teal);font-size:12.5px;letter-spacing:.05em}.stt{font-weight:700}
+.stq{flex-basis:100%;color:var(--mut);font-size:13px}
+.tag{font-size:11px;font-weight:600;padding:1px 7px;border-radius:5px;background:var(--chip);white-space:nowrap}
+.tag.soma{background:var(--tealbg);color:var(--teal)}.tag.substitui{background:var(--ambbg);color:var(--amb)}
+.stnote{margin:10px 12px 0;font-size:13.5px;color:var(--mut)}
+.cls{padding:4px 12px 8px}
+.clh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:10px 0 2px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--hd)}
+.clh .esc{text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:600;color:var(--amb);background:var(--ambbg);padding:0 6px;border-radius:5px}
+.clh .cn{text-transform:none;letter-spacing:0;font-weight:500;font-size:12.5px;color:var(--mut)}
+.med{padding:10px 0;border-bottom:1px dashed var(--line)}.med:last-child{border-bottom:0}
+.mrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.mrow input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--teal);flex:none}
+.mrow label{font-weight:600;cursor:pointer}.mk{color:var(--mut);font-weight:400}
+.mrow select{border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:3px 6px;font-weight:600}
+.m1{font-weight:600}.mfx{color:var(--mut);font-size:12.5px}
+.ft{font-size:11px;font-weight:600;padding:1px 6px;border-radius:5px;background:var(--ambbg);color:var(--amb);white-space:nowrap}
+.mpos{display:block;width:calc(100% - 28px);margin:7px 0 0 28px;border:1px solid var(--line);border-radius:7px;background:var(--bg);padding:6px 9px;font-size:14px;line-height:1.4;resize:vertical;min-height:38px;overflow:hidden}
+.med.off .mpos{color:var(--mut)}
+.med.on .mpos{border-color:var(--teal)}
+.mq{display:flex;gap:6px;align-items:center;margin:6px 0 0 28px;font-size:13px;color:var(--mut)}.mq input{width:120px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:3px 6px}
+.mobs{margin:6px 0 0 28px;font-size:12.5px;line-height:1.4;color:var(--mut)}.mobs b{color:var(--amb)}
+.calc{margin:7px 0 0 28px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:13px;background:var(--tealbg);border-radius:7px;padding:6px 9px}
+.calc label{display:flex;gap:5px;align-items:center}.calc input{width:84px;border:1px solid var(--line);border-radius:6px;background:var(--paper);padding:3px 6px}
+.calc .cr{font-weight:600}.calc select{border:1px solid var(--line);border-radius:6px;background:var(--paper);padding:3px 6px}
+.step>.calc{margin:10px 12px 4px}
+.exc{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:7px 0 0 28px;font-size:12px}.exc .exl{color:var(--mut);font-weight:600;margin-right:2px}
+.ex{all:unset;box-sizing:border-box;cursor:pointer;padding:2px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--mut);font-size:12px;line-height:1.5}
+.ex:hover{border-color:var(--teal);color:var(--ink)}.ex:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
+.ex.on{background:var(--sel);border-color:var(--sel);color:#fff}
+.exa{margin:6px 0 0 28px;font-size:13px;line-height:1.4;padding:6px 9px;border-radius:7px}
+.exa.ajuste{background:var(--ambbg)}.exa.info{background:var(--tealbg)}.exa.nao{background:color-mix(in srgb,var(--err) 13%,transparent);color:var(--err)}.exa.nao b,.exa.ajuste b{font-weight:700}
+.med.nao{box-shadow:inset 3px 0 0 var(--err);padding-left:6px}.mfx.alt{color:var(--amb);font-weight:600}
+.pac{display:flex;flex-direction:column;gap:7px;margin-bottom:4px}.pacg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.pacg>span{font-size:12px;font-weight:700;color:var(--mut);margin-right:2px}
+.pac .ex{font-size:13px;padding:4px 10px;min-height:30px}
+.lnk{all:unset;cursor:pointer;color:var(--teal);font-size:13px;align-self:flex-start}.lnk:hover{text-decoration:underline}
+.xn{color:var(--err);font-weight:700}
+/* modo consulta */
+.modo{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:8px 22px;background:var(--paper);border-bottom:1px solid var(--line);font-size:14px}
+.modo.on{background:var(--tealbg)}.modo .mi small{display:block;color:var(--mut);font-size:12px}.modo .mbts{display:flex;flex-wrap:wrap;gap:6px}
+.ov{position:fixed;inset:0;background:rgba(5,10,20,.55);display:none;justify-content:center;align-items:flex-start;overflow:auto;padding:28px 12px;z-index:30}.ov.on{display:flex}
+.ovb{background:var(--paper);border-radius:14px;max-width:780px;width:100%;padding:20px 22px;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.ovb h2{margin:0 0 12px;font-size:20px}.ovb h3{margin:18px 0 8px;font-size:15px;color:var(--hd)}
+.ovh{display:flex;justify-content:space-between;align-items:center;gap:10px}.x{all:unset;cursor:pointer;font-size:18px;color:var(--mut);padding:4px 8px}.x:hover{color:var(--err)}
+.ini2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 14px}
+.big{all:unset;box-sizing:border-box;cursor:pointer;border:1.5px solid var(--line);border-radius:12px;padding:16px;background:var(--bg);display:flex;flex-direction:column;gap:6px}
+.big b{font-size:18px;color:var(--hd)}.big span{font-size:13.5px;color:var(--mut);line-height:1.4}.big:hover,.big:focus-visible{border-color:var(--teal);background:var(--tealbg)}
+.cont{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:10px;background:var(--ambbg);margin-bottom:10px}
+.fnota{font-size:12.5px;color:var(--mut);margin:10px 0 0}
+.ff{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mut)}.ff>span{font-weight:600}
+.ff input,.ff select{border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 10px;font-size:15px;color:var(--ink);min-height:40px;box-sizing:border-box;width:100%}
+.ff output{font-size:15px;color:var(--ink);font-weight:700;padding:8px 0}.ff.wide{margin-bottom:10px}
+.fin{display:flex;align-items:center;gap:6px}.fin small{color:var(--mut)}
+.frow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.fflags,.fds .fg{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px}
+.fc{display:flex;gap:7px;align-items:flex-start;font-size:13.5px;cursor:pointer;padding:3px 0}.fc input{width:17px;height:17px;margin:1px 0 0;accent-color:var(--teal);flex:none}
+.fds .fg{flex-direction:column;gap:2px;margin:0 0 10px}.fgt{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--hd)}
+.fds{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
+.fq{border:1px solid var(--line);border-radius:10px;padding:10px 14px 12px;margin:0 0 10px;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.fq legend{font-weight:700;font-size:13.5px;padding:0 6px;color:var(--hd)}
+.fsn,.fmul{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--mut)}.fsn>span,.fmul>span{font-weight:600}.fmul{grid-column:1/-1}.fmul>div{display:flex;flex-wrap:wrap;gap:2px 16px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;align-self:flex-start}
+.seg button{all:unset;cursor:pointer;padding:7px 16px;font-size:14px;color:var(--ink);background:var(--bg)}.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-checked=true]{background:var(--sel);color:#fff}
+.fact{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;position:sticky;bottom:-20px;background:var(--paper);padding:10px 0}
+.lcons{list-style:none;margin:0;padding:0}.lcons li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.lcons small{color:var(--mut)}.lcons .and{color:var(--amb);font-weight:600}.lds{font-size:12.5px;color:var(--mut)}.lb{display:flex;gap:6px;flex:none}
+.cbox{margin:0 0 0;padding:12px 20px;border-top:1px solid var(--line);background:var(--tealbg);font-size:14px}
+.cbox.fora{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:var(--bg)}
+.cbh{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}.cbh .cr2{color:var(--mut)}
+.cav{margin-top:7px;padding:6px 10px;border-radius:8px;background:var(--paper)}.cav.alerta{background:var(--ambbg)}
+.csg{margin-top:7px;color:var(--ink)}.csg b{color:var(--teal)}
+.cvj{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.step.sug{border-color:var(--teal);box-shadow:0 0 0 2px var(--tealbg)}
+.sgt{margin:8px 12px 0;font-size:13px;font-weight:600;color:var(--teal)}
+.med.sug{background:linear-gradient(90deg,var(--tealbg),transparent 70%);border-radius:8px;padding-left:6px}
+.sgm{margin:5px 0 0 28px;font-size:12.5px;font-weight:600;color:var(--teal)}
+.sgm .alt,.cul .alt{color:var(--amb);font-weight:600}.sgm.cob{color:var(--mut)}.sgm.cob b{color:var(--ink)}.sgm small{font-weight:400;color:var(--mut)}
+.cul{list-style:none;margin:4px 0 0;padding:0}.cul li{padding:3px 0;line-height:1.45}.cul small{color:var(--mut)}
+.cul .cml{display:block;font-size:12.5px;color:var(--mut);margin-left:2px}.cul .ok{color:var(--teal);font-weight:600}.cul .cob{color:var(--mut);font-weight:600}
+.lnk2{all:unset;cursor:pointer;color:var(--teal);font-weight:700;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--teal) 35%,transparent);text-underline-offset:2px}
+.lnk2:hover{text-decoration-color:var(--teal)}.lnk2:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:3px}
+.step,.med{scroll-margin-top:12px}.consulta .step,.consulta .med{scroll-margin-top:calc(var(--barh,60px) + 12px)}
+.flash{animation:flash 1.6s ease-out}@keyframes flash{0%,35%{box-shadow:0 0 0 3px var(--teal)}100%{box-shadow:0 0 0 0 transparent}}
+.mconf{margin:6px 0 0 28px;font-size:12.5px;padding:5px 9px;border-radius:7px;background:var(--ambbg);font-weight:600}
+.b-sug{background:var(--tealbg);color:var(--teal)}
+.modo.on{position:sticky;top:0;z-index:15;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+.mcount{display:inline-flex;gap:6px;flex-wrap:wrap}
+details.sec,#rxTit,#exPac{scroll-margin-top:12px}.consulta details.sec,.consulta #rxTit,.consulta #exPac{scroll-margin-top:calc(var(--barh,60px) + 12px)}
+@media(min-width:1101px){.consulta .side,.consulta .cesta{top:calc(var(--barh,60px) + 10px);max-height:calc(100vh - var(--barh,60px) - 20px)}}
+.rxix details{margin-top:4px}.rxix summary{cursor:pointer;color:var(--mut);font-size:12.5px}
+.ixp{display:block;font-size:11.5px;color:var(--mut);margin-top:2px;font-weight:400}.ixp.pend{color:var(--amb);font-weight:600}
+.mja{margin:6px 0 0 28px;font-size:12.5px;color:var(--teal);font-weight:600}.med.off .mja{display:none}
+.ixl:empty{display:none}.exa.ix small{color:var(--mut);font-weight:400}
+.rxix{margin:2px 0 10px;font-size:13px}.rxix>b{display:block;margin-bottom:2px}.rxix .exa{margin-left:0}
+.expl{list-style:none;margin:0 0 8px;padding:0}.expl li{display:flex;justify-content:space-between;gap:8px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.expl button{all:unset;cursor:pointer;color:var(--teal);font-weight:600}.expl small{color:var(--mut);text-align:right}
+.act .ts{flex-basis:100%;font-size:12.5px;color:var(--mut)}
+.ixh{padding:4px 6px 8px;font-size:12.5px;color:var(--mut)}.ixh button{all:unset;cursor:pointer;color:var(--teal);font-weight:600}
+.veja{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.veja button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:8px;align-items:baseline;padding:8px 12px;border:1px dashed var(--teal);border-radius:8px;font-size:13.5px;line-height:1.35}
+.veja button:hover{background:var(--tealbg)}.veja button b{color:var(--teal);flex:none}
+.ref{padding:4px 12px 12px}
+.tact{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0 4px;margin-top:8px;background:var(--paper);border-top:1px solid var(--line);z-index:2}
+.tact .ts,.rxb .ts{font-size:13px;color:var(--mut);margin-right:auto}
+/* exames */
+.tabs{display:flex;gap:6px;padding:4px 20px 0;flex-wrap:wrap}
 .tab{all:unset;cursor:pointer;padding:9px 14px;border-radius:8px 8px 0 0;border:1px solid var(--line);border-bottom:0;background:var(--bg);font-weight:600;font-size:14px;min-height:24px}
 .tab[aria-selected=true]{background:var(--sel);color:#fff;border-color:var(--sel)}
 .blk{border-top:3px solid var(--sel);padding:14px 20px 18px}
@@ -66,8 +197,7 @@ a{color:var(--teal)}
 .opts label{display:flex;gap:6px;align-items:center;cursor:pointer;min-height:32px}
 .opts select{border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:3px 6px}
 .grp{margin-top:14px}.gh{display:flex;align-items:baseline;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:5px}
-.gh h3{margin:0;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--navy)}:root[data-theme=dark] .gh h3{color:#CFCCFF}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .gh h3{color:#CFCCFF}}
+.gh h3{margin:0;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--hd)}
 .gh span{font-size:12.5px;color:var(--mut)}.gh a{color:var(--teal);cursor:pointer;text-decoration:none;margin-left:8px}
 .its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px}
 .it label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;padding:7px 2px;border-bottom:1px dashed var(--line);cursor:pointer}
@@ -77,26 +207,33 @@ a{color:var(--teal)}
 .bd{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:5px;margin-left:6px;vertical-align:1px;white-space:nowrap}
 .b-cond{background:var(--ambbg);color:var(--amb)}.b-once{background:var(--tealbg);color:var(--teal)}.b-anual{background:var(--chip);color:var(--ink)}.b-caro{background:var(--chip);color:var(--mut)}
 .nts{margin-top:14px;padding:10px 12px;background:var(--bg);border-radius:8px;font-size:13.5px;color:var(--mut)}.nts p{margin:3px 0}
-.act{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:8px;padding:12px 20px;background:var(--paper);border-top:1px solid var(--line)}
+.act{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:8px;padding:12px 20px;background:var(--paper);border-top:1px solid var(--line);z-index:2}
+/* coluna direita */
 .cesta{padding:14px}.cesta h2{margin:0 0 4px;font-size:16px}.cesta p{margin:0 0 10px;color:var(--mut);font-size:13px}
-.cl{list-style:none;margin:0 0 10px;padding:0}.cl li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.cl{list-style:none;margin:0 0 10px;padding:0}.cl li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.cl small{color:var(--mut)}
 .cl button{all:unset;cursor:pointer;color:var(--mut);padding:0 4px}.cl button:hover{color:var(--err)}
+.rxb{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .cnt{font-size:13px;color:var(--mut);margin:6px 0 10px}
+.div{border:0;border-top:1px solid var(--line);margin:16px 0}
 .leg{font-size:12.5px;color:var(--mut);margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.leg p{margin:4px 0}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(30px);opacity:0;background:var(--navy);color:#fff;padding:10px 16px;border-radius:9px;transition:.2s;pointer-events:none;z-index:9;font-weight:500}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .modal{position:fixed;inset:0;background:rgba(5,10,20,.55);display:none;place-items:center;padding:16px;z-index:8}.modal.on{display:grid}
 .mb{background:var(--paper);border-radius:12px;max-width:720px;width:100%;padding:16px}.mb textarea{width:100%;height:50vh;font:13px/1.45 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--bg)}
 .empty{padding:40px 20px;color:var(--mut)}
-@media(prefers-reduced-motion:reduce){.toast{transition:none}}
-@media(max-width:1100px){.wrap{grid-template-columns:240px minmax(0,1fr)}.cesta{grid-column:1/-1;position:static;max-height:none}}
-@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);padding:12px}.side{display:none}.mob{display:flex;flex-direction:column;gap:8px}
+@media(prefers-reduced-motion:reduce){.toast,.sec>summary::before{transition:none}}
+@media(max-width:1100px){.wrap{grid-template-columns:240px minmax(0,1fr)}.cesta{grid-column:1/-1;position:static;max-height:none}.side{position:static;max-height:none}}
+@media(max-width:820px){.fact .fnota{display:none}.modo.on .mbts{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px;-webkit-overflow-scrolling:touch}.modo.on .mbts .btn,.modo.on .mcount{flex:none}.frow{grid-template-columns:1fr 1fr}.fds,.fq,.ini2{grid-template-columns:1fr}.modo{padding:8px 12px}.sgm{margin-left:0}
+ .wrap{grid-template-columns:minmax(0,1fr);padding:12px}.side{display:none}.mob{display:flex;flex-direction:column;gap:8px}
  .mob select{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:8px;font-size:16px}
- .its{grid-template-columns:minmax(0,1fr)}.sh h1{font-size:21px}.tabs,.blk,.act,.sh{padding-left:14px;padding-right:14px}.fonte .act2{margin-left:0}}
+ .its{grid-template-columns:minmax(0,1fr)}.sh h1{font-size:21px}.tabs,.blk,.act,.sh,.sb,.sec>summary,.fontes,.prep{padding-left:14px;padding-right:14px}.fonte .act2{margin-left:0}
+ .mpos,.mobs,.calc,.mq,.exc,.exa,.mja,.mconf{margin-left:0;width:100%}}
 @media(max-width:520px){.top{padding:12px}.nm{font-size:14px}.act .btn{flex:1 1 46%}}
-[hidden]{display:none!important}
 body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top);background:var(--navy);z-index:40}
 .top{padding-top:calc(14px + env(safe-area-inset-top))}
+.modo.on{top:env(safe-area-inset-top)}
 .top .acts{display:flex;gap:8px;flex-wrap:wrap}
 .top .btn.inst{background:#5B54F0;border-color:#5B54F0;color:#fff}
 .dica{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px max(4vw,16px);background:var(--tealbg);font-size:14px;border-bottom:1px solid var(--line)}
@@ -104,78 +241,105 @@ body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-ri
 .act{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
 .toast{bottom:calc(22px + env(safe-area-inset-bottom))}
 .empty .btn{margin-top:12px}
-.btn.pri{background:var(--pri);border-color:var(--pri)}
 .lg .ic{width:42px;height:42px;flex:none}
 .wm{font:800 20px/1.1 "Plus Jakarta Sans",Inter,system-ui,sans-serif;letter-spacing:-.01em;color:#fff}.wm b{font-weight:800;color:#C9C6FF}
 #fonteTxt{flex:1 1 220px}
-@supports not (color:light-dark(#000,#fff)){:root{--bg:#F3F4FA;--paper:#FFFFFF;--ink:#1D2033;--mut:#5D6178;--line:#E2E4F0;--teal:#4F46E5;--tealbg:#ECEBFE;--amb:#8A5A00;--ambbg:#FBF1DC;--chip:#ECEDF6;--sel:#26235F;--err:#A12B2B;--pri:#4F46E5}}
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#F3F4FA;--paper:#FFFFFF;--ink:#1D2033;--mut:#5D6178;--line:#E2E4F0;--teal:#4F46E5;--tealbg:#ECEBFE;--amb:#8A5A00;--ambbg:#FBF1DC;--chip:#ECEDF6;--sel:#26235F;--err:#A12B2B;--pri:#4F46E5;--hd:#26235F}}
 </style>
 </head>
 <body>
 <header class="top">
  <div class="lg"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="efg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B35A0"/><stop offset="1" stop-color="#5B54F0"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#efg)"/><g transform="translate(12 12) scale(.76)" fill="#fff"><ellipse cx="35" cy="47" rx="13" ry="29" transform="rotate(-14 35 47)"/><ellipse cx="65" cy="47" rx="13" ry="29" transform="rotate(14 65 47)"/><rect x="38" y="56" width="24" height="12" rx="6"/></g></svg><div class="wm">Endócrino <b>Fácil</b></div></div>
- <div class="tt">Pedidos de exames — endócrino/metabólico<span>Rastreio · retorno · rotina · encaminhamentos</span></div>
- <div class="acts"><button class="btn inst" id="btnInstall" type="button" hidden>Instalar app</button><button class="btn" id="cpAll" type="button" title="Copia a lista inteira em texto">Copiar lista completa</button></div>
+ <div class="tt">Exames e condutas — endócrino/metabólico<span>Resumo · critérios · tratamento · exames</span></div>
+ <div class="acts"><button class="btn inst" id="btnInstall" type="button" hidden>Instalar app</button><button class="btn" id="cpAll" type="button" title="Copia a lista inteira de exames em texto">Copiar lista completa</button></div>
 </header>
 <div class="fonte wait" id="fonte" role="status"><span class="dot"></span><span id="fonteTxt">Carregando a lista…</span>
  <span class="act2"><button id="btnReload" type="button">Atualizar lista</button></span></div>
 <div class="dica" id="dicaIOS" hidden><span>Para instalar no iPhone/iPad: toque em <b>Compartilhar</b> <svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M8 1v10M4.5 4.5 8 1l3.5 3.5M5 7.5H2v9.5h12V7.5h-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> e depois em <b>Adicionar à Tela de Início</b>.</span><button type="button" id="dicaX" aria-label="Fechar dica">✕</button></div>
 
+<div class="modo" id="modo" aria-live="polite"></div>
 <main class="wrap">
  <aside class="side" aria-label="Índice">
-  <input class="srch" id="q" type="search" placeholder="Buscar: TSH, DM2, #04…" autocomplete="off">
+  <input class="srch" id="q" type="search" placeholder="Buscar: TSH, DM2, metformina…" autocomplete="off">
   <ul class="idx" id="idx"></ul>
  </aside>
  <section>
   <div class="mob" id="mob">
-   <input class="srch" id="q2" type="search" placeholder="Buscar: TSH, DM2, #04…" autocomplete="off">
+   <input class="srch" id="q2" type="search" placeholder="Buscar: TSH, DM2, metformina…" autocomplete="off">
    <select id="selSec" aria-label="Escolher doença"></select>
   </div>
   <article class="sheet" id="sheet"><div class="empty">Carregando…</div></article>
  </section>
- <aside class="cesta" aria-label="Cesta">
-  <h2>Cesta do paciente</h2>
+ <aside class="cesta" aria-label="Receita e cesta">
+  <h2>Paciente</h2>
+  <p>Marque o que vale para este paciente: faixas, doses e avisos mudam em todas as medicações.</p>
+  <div class="pac" id="pac"></div>
+  <hr class="div">
+  <h2 id="rxTit">Receita do paciente</h2>
+  <p id="rxTxt">Marque as medicações no Tratamento de cada doença; dose e posologia você ajusta lá. A receita junta todas as doenças e cada remédio sai uma vez só. A Obs não entra na cópia.</p>
+  <ul class="cl" id="rxl"></ul>
+  <div id="rxix"></div>
+  <div class="rxb" id="rxb"></div>
+  <hr class="div">
+  <div id="cestaBox">
+  <h2>Cesta de exames</h2>
   <p>Junte blocos de várias doenças: os exames repetidos saem uma vez só.</p>
   <ul class="cl" id="cl"></ul>
   <div class="cnt" id="cnt">Vazia.</div>
   <div style="display:flex;gap:8px;flex-wrap:wrap">
-   <button class="btn pri" id="cpCesta">Copiar cesta</button>
-   <button class="btn" id="cpCestaEnc">Copiar encaminhamentos</button>
-   <button class="btn" id="clr">Limpar</button>
+   <button class="btn pri" id="cpCesta" type="button">Copiar cesta</button>
+   <button class="btn" id="cpCestaEnc" type="button">Copiar encaminhamentos</button>
+   <button class="btn" id="clr" type="button">Limpar</button>
   </div>
+  </div>
+  <div id="exPac" hidden></div>
   <div class="leg">
    <p><span class="bd b-cond">➕ se indicado</span> vem desmarcado — o motivo aparece embaixo.</p>
    <p><span class="bd b-once">🔂 1x na vida</span> marcado; desmarque se já fez.</p>
    <p><span class="bd b-anual">📅 anual</span> entra só com "incluir anuais".</p>
    <p><span class="bd b-caro">💰</span> caro ou pouco disponível.</p>
-   <p>A lista é atualizada pela internet sempre que o app abre (ou em “Atualizar lista”) e fica guardada para usar sem internet. As marcações ficam só nesta tela.</p>
+   <p>A lista de exames é atualizada pela internet ao abrir o app e fica guardada para usar sem internet. No treino, marcações e receita somem ao recarregar; na consulta ficam salvas só neste aparelho.</p>
   </div>
  </aside>
 </main>
 
 <div class="toast" id="toast" aria-live="polite"></div>
+<div class="ov" id="ovIni" role="dialog" aria-modal="true" aria-labelledby="ovIniT"><div class="ovb" id="ovIniB"></div></div>
+<div class="ov" id="ovLista" role="dialog" aria-modal="true" aria-label="Consultas salvas"><div class="ovb" id="ovListaB"></div></div>
+<div class="ov" id="ovForm" role="dialog" aria-modal="true" aria-labelledby="ovFormT"><div class="ovb" id="ovFormB"></div></div>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Copiar manualmente">
  <div class="mb"><p style="margin:0 0 8px"><b>O navegador bloqueou a cópia automática.</b> O texto já está selecionado: use Ctrl+C (ou Copiar no celular).</p>
  <textarea id="mt" readonly></textarea>
- <div style="text-align:right;margin-top:10px"><button class="btn" id="mclose">Fechar</button></div></div>
+ <div style="text-align:right;margin-top:10px"><button class="btn" id="mclose" type="button">Fechar</button></div></div>
 </div>
 
 <script>
 {
 const GAS=typeof google!=='undefined'&&google.script&&google.script.run;
 const API='https://script.google.com/macros/s/AKfycbxlRPJApnmyZLOAWrUgBV37zWA3znggyaq7Jr76l-tT-fhsWwuQJhkcxaPo76LeS5_-LQ/exec?formato=json';
+const CONDUTAS=GAS?'https://endocrinofacil.github.io/condutas.json':'condutas.json';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const LBL={lab:'LABORATÓRIO',img:'IMAGEM / COMPLEMENTARES',prev:'PREVENÇÃO POR IDADE',enc:'ENCAMINHAMENTOS'};
 const BADGE={cond:'<span class="bd b-cond">➕ se indicado</span>',once:'<span class="bd b-once">🔂 1x na vida</span>',anual:'<span class="bd b-anual">📅 anual</span>'};
 const STAGE={'1':'1 · Rastreio','2':'2 · Retorno','3':'3 · Rotina'};
-let D=null,cur=null,stage={},chk={},cesta=[],bound=false;
+const TAG={soma:'soma ao anterior',substitui:'substitui o anterior',indep:'independente'};
+const FOLHA={farmacia:{t:'Receita',b:'Copiar receita',ok:'Receita copiada ✓'},glp1:{t:'GLP-1 · 2 vias',b:'Copiar GLP-1 (2 vias)',ok:'Receita do GLP-1 copiada ✓'},
+ c1:{t:'Controle especial · 2 vias',b:'Copiar controle especial',ok:'Receita de controle especial copiada ✓'},b2:{t:'Notificação B2',b:'Copiar B2',ok:'Texto da B2 copiado ✓'},
+ manip:{t:'Manipulado',b:'Copiar manipulado',ok:'Manipulado copiado ✓'}};
+const VIA={oral:'Uso oral:',sl:'Uso sublingual:',sc:'Uso subcutâneo:',im:'Uso intramuscular:',iv:'Uso endovenoso:',td:'Uso transdérmico:',top:'Uso tópico:',vag:'Uso vaginal:'};
+let D=null,C=null,cur=null,stage={},chk={},cesta=[],bound=false;
 let opt={anual:false,dica:false,ind:true,mk:''};
-try{const o=JSON.parse(localStorage.getItem('ef_opt')||'null');if(o)opt={...opt,...o};cesta=JSON.parse(localStorage.getItem('ef_cesta')||'[]')}catch(e){}
-const save=()=>{try{localStorage.setItem('ef_opt',JSON.stringify(opt));localStorage.setItem('ef_cesta',JSON.stringify(cesta))}catch(e){}};
+/* seções: toda doença abre com tudo fechado; dentro da mesma doença o que foi aberto continua aberto */
+const fechadas=()=>({resumo:false,sinais:false,crit:false,trat:false,exames:false});
+let secOpen=fechadas();
+let RX={},ordem=[],OCC=[],PAC={},CALCV={};
+try{const o=JSON.parse(localStorage.getItem('ef_opt')||'null');if(o)opt={...opt,...o};cesta=JSON.parse(localStorage.getItem('ef_cesta')||'[]');localStorage.removeItem('ef_secs')}catch(e){}
+const save=()=>{try{localStorage.setItem('ef_opt',JSON.stringify(opt));if(!CONS)localStorage.setItem('ef_cesta',JSON.stringify(cesta))}catch(e){}salvarConsulta()};
 
-/* ---------- leitura do texto-mestre (texto da lista) ---------- */
+/* ---------- leitura do texto-mestre dos exames ---------- */
 function parseTexto(txt){
  const MARK=[['•','base'],['➕','cond'],['🔂','once'],['📅','anual'],['* ','base'],['- ','base'],['●','base']];
  const GROUPS=[['🧪','lab'],['🩻','img'],['🛡','prev'],['📨','enc']];
@@ -204,8 +368,8 @@ function parseTexto(txt){
  }
  return secoes.filter(x=>x.blocos.length);
 }
-const marca=s=>{let L=s.split('\n');const f=L.findIndex(l=>l.trim().startsWith('╚'));if(f>=0&&f<8)L=[...['╔══════════════════════════════════════╗','  🧪 ENDÓCRINO FÁCIL · PEDIDOS DE EXAMES','     Endócrino / Metabólico — copiar e colar','╚══════════════════════════════════════╝'],...L.slice(f+1)];return L.filter(l=>!/^\s*•\s*Protocolos internos/i.test(l)).join('\n').replace(/\(o [^()]* junta e tira repetidos sozinho\)/,'(o app junta e tira repetidos sozinho)')};
-const limpa=t=>marca(String(t).replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n')).replace(/\n{3,}/g,'\n\n');
+const marca=s=>{let L=s.split('\n');const f=L.findIndex(l=>l.trim().startsWith('╚'));if(f>=0&&f<8)L=[...["╔══════════════════════════════════════╗", "  🧪 ENDÓCRINO FÁCIL · PEDIDOS DE EXAMES", "     Endócrino / Metabólico — copiar e colar", "╚══════════════════════════════════════╝"],...L.slice(f+1)];return L.filter(l=>!/^\s*•\s*Protocolos internos/i.test(l)).join('\n').replace(/\(o [^()]* junta e tira repetidos sozinho\)/,'(o app junta e tira repetidos sozinho)')};
+const limpa=t=>marca(String(t).replace(/^\ufeff/,'').replace(/\r\n?/g,'\n')).replace(/\n{3,}/g,'\n\n');
 
 /* ---------- fonte de dados ---------- */
 function fonte(tipo,html){const f=$('#fonte');f.className='fonte '+tipo;$('#fonteTxt').innerHTML=html}
@@ -213,11 +377,12 @@ const quando=iso=>{try{const d=new Date(iso);return d.toLocaleDateString('pt-BR'
 function boot(texto){
  const t=limpa(texto),sec=parseTexto(t);
  if(!sec.length)throw new Error('formato não reconhecido');
- D={texto:t,secoes:sec};chk={};
+ D={texto:t,secoes:sec};if(!CONS)chk={};else aplicaAuto();
  if(!bound){bind();bound=true}
- renderCesta();
+ renderCesta();renderPac();
  const m=location.hash.match(/^#s(\d{2})$/);let last=null;try{last=localStorage.getItem('ef_last')}catch(e){}
  open(cur?cur.id:(m?m[1]:(last||'00')),false);
+ renderModo();if(!inicioFeito){inicioFeito=true;mostrarInicio()}
 }
 let ultimaBusca=0;
 const lerSalva=()=>{try{return JSON.parse(localStorage.getItem('ef_lista')||'null')}catch(e){return null}};
@@ -226,7 +391,7 @@ function semLista(msg){$('#sheet').innerHTML=`<div class="empty">${esc(msg)}<br>
  $('#btnTenta').onclick=()=>GAS?carregarGAS():baixarLista(true)}
 /* Apps Script */
 function carregarGAS(){fonte('wait','Carregando a lista…');
- google.script.run.withSuccessHandler(r=>{try{boot(r.texto);fonte('ok',`<b>Lista atualizada</b> · editada ${esc(quando(r.atualizado))}`)}catch(e){fonte('err','O documento não está no formato esperado: '+esc(e.message))}})
+ google.script.run.withSuccessHandler(r=>{try{boot(r.texto);fonte('ok',`<b>Lista de exames atualizada</b> · editado ${esc(quando(r.atualizado))}`)}catch(e){fonte('err','O documento não está no formato esperado: '+esc(e.message))}})
   .withFailureHandler(e=>{fonte('err','Não consegui ler a lista: '+esc(e&&e.message||e));if(!D)semLista('Não consegui ler a lista.')}).getTexto()}
 /* App/site: busca a lista pelo endereço do Apps Script e guarda no aparelho */
 async function baixarLista(manual){
@@ -241,7 +406,7 @@ async function baixarLista(manual){
   const mudou=!D||limpa(j.texto)!==D.texto;
   if(mudou)boot(j.texto);
   guardar({texto:j.texto,atualizado:j.atualizado||'',baixado:new Date().toISOString()});
-  fonte('ok',`<b>Lista atualizada</b>${j.atualizado?' · editada '+esc(quando(j.atualizado)):''}`);
+  fonte('ok',`<b>Lista de exames atualizada</b>${j.atualizado?' · editado '+esc(quando(j.atualizado)):''}`);
   if(manual)toast(mudou?'Lista atualizada ✓':'A lista já está atualizada');
  }catch(e){
   const s=lerSalva(),ed=s&&s.atualizado?` (editada ${esc(quando(s.atualizado))})`:'';
@@ -251,6 +416,7 @@ async function baixarLista(manual){
  }finally{clearTimeout(to)}
 }
 async function carregar(){
+ try{C=await fetch(CONDUTAS,{credentials:'omit'}).then(r=>r.ok?r.json():null)}catch(e){C=null}
  if(GAS){carregarGAS();return}
  const s=lerSalva();
  if(s&&s.texto){try{boot(s.texto);fonte('wait','Lista salva neste aparelho · buscando a versão mais recente…')}catch(e){}}
@@ -259,7 +425,7 @@ async function carregar(){
 }
 
 /* ---------- cópia ---------- */
-function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1700)}
 async function copy(txt,msg){
  try{await navigator.clipboard.writeText(txt);toast(msg||'Copiado ✓');return}catch(e){}
  const ta=document.createElement('textarea');ta.value=txt;ta.style.cssText='position:fixed;opacity:0;top:0';document.body.appendChild(ta);ta.select();
@@ -282,31 +448,408 @@ function fmt(items,withHead){
 function indTxt(sec,b){return opt.ind&&b.indicacao?`Indicação clínica: ${b.indicacao}${sec.cid?' — CID-10: '+sec.cid:''}`:''}
 const join=(a,b)=>[a,b].filter(Boolean).join('\n\n');
 
+/* ---------- condutas: medicações e receita ---------- */
+const cond=id=>C&&C.doencas&&C.doencas[id]||null;
+const MED=id=>C.meds[id];
+const num=s=>parseFloat(String(s).replace(/\./g,'').replace(',','.'));
+const numIn=s=>parseFloat(String(s).replace(',','.').replace(/[−–]/g,'-'));
+const fmtN=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:1});
+function presTxt(a){const m=a.map(x=>String(x).match(/^([\d.,]+)\s*([^\d\s].*)$/));if(m.every(x=>x&&x[2]===m[0][2]))return m.map(x=>x[1]).join('/')+' '+m[0][2];return a.join(' / ')}
+const CONDS=()=>C&&C.cond||[];
+const condLbl=c=>{const x=CONDS().find(k=>k.id===c);return x?x.curto:c};
+const ativas=id=>((MED(id)||{}).regras||[]).filter(r=>PAC[r.c]);
+const naoUsar=id=>ativas(id).some(r=>r.t==='nao');
+function posFor(o,dose){const m=MED(o.id),d0=o.dose||m.apres[0]||'';
+ if(o.posd&&o.posd[dose])return o.posd[dose];
+ if(dose===d0)return o.pos||(m.posd&&m.posd[dose])||m.pos||'';
+ if(m.posd&&m.posd[dose])return m.posd[dose];
+ return null}
+function defs(o){const m=MED(o.id);let dose=o.dose||m.apres[0]||'',pos=posFor(o,dose);
+ ativas(o.id).forEach(r=>{if(r.dose&&r.dose!==dose){dose=r.dose;const p=posFor(o,dose);if(p!=null)pos=p}if(r.pos)pos=r.pos});
+ return {dose,pos:pos==null?(o.pos||m.pos||''):pos,nome:(m.nomes||[m.rx])[0],qtd:m.qtd||''}}
+function chipHTML(c){return `<button type="button" class="ex ${PAC[c.id]?'on':''}" data-exc="${esc(c.id)}" aria-pressed="${!!PAC[c.id]}" title="${esc(c.lbl)}">${esc(c.curto)}</button>`}
+function renderPac(){const el=$('#pac');if(!el||!C)return;const cs=CONDS(),tfg=cs.filter(c=>c.g==='tfg');
+ el.innerHTML=`<div class="pacg"><span>TFG</span><button type="button" class="ex ${tfg.some(c=>PAC[c.id])?'':'on'}" data-exc="tfgok" aria-pressed="${!tfg.some(c=>PAC[c.id])}">≥60</button>${tfg.map(chipHTML).join('')}</div><div class="pacg">${cs.filter(c=>c.g!=='tfg').map(chipHTML).join('')}</div>${Object.keys(PAC).length?'<button class="lnk" type="button" data-exc="limpar">limpar situações</button>':''}`}
+function togglePac(c){const tfg=CONDS().filter(k=>k.g==='tfg').map(k=>k.id);
+ if(c==='limpar')PAC={};else if(c==='tfgok')tfg.forEach(k=>delete PAC[k]);
+ else if(PAC[c])delete PAC[c];else{if(tfg.includes(c))tfg.forEach(k=>delete PAC[k]);PAC[c]=true}
+ Object.values(RX).forEach(s=>{if(s.on&&!s.ed&&s.o){const d=defs(s.o);s.dose=d.dose;s.pos=d.pos}});
+ if(CONS){const p=CONS.p;['cardio','ic','hepato','gestante','tev','aura','mama'].forEach(k=>{p[k]=!!PAC[k]});
+  const idd=numIn(p.idade);p.fragil=!!PAC.idoso&&!(idd>=65);
+  const f=pacDe({tfg:p.tfg});if(p.tfg!==''&&p.tfg!=null&&!tfg.every(k=>!!f[k]===!!PAC[k]))p.tfg='';renderModo()}
+ renderPac();renderSheet()}
+function vals(o){const s=RX[o.id];return s&&s.on?s:defs(o)}
+function medsDe(id){const d=cond(id);if(!d)return[];const s=new Set();(d.steps||[]).forEach(st=>(st.grupos||[]).forEach(g=>g.itens.forEach(o=>s.add(o.id))));return[...s]}
+function calcHTML(tipo,id,oi,ck){const cv=CALCV[ck]||(CONS&&CONS.p&&CONS.p.peso?{w:String(CONS.p.peso).replace(',','.'),h:String(CONS.p.altura||'').replace(',','.')}:{}),vv=k=>cv[k]?` value="${esc(cv[k])}"`:'';
+ const w=`<label>peso <input type="number" inputmode="decimal" step="0.1" min="20" max="350" class="cw" placeholder="kg" aria-label="Peso em kg"${vv('w')}></label>`;
+ if(tipo==='levo')return `<div class="calc" data-calc="levo" data-ck="${esc(ck)}" data-med="${esc(id)}" data-occ="${oi}"><span>dose plena 1,6 mcg/kg</span>${w}<label>altura <input type="number" inputmode="decimal" step="0.01" min="1.2" max="2.3" class="ch" placeholder="m" aria-label="Altura em metros (opcional)"${vv('h')}></label><span class="cr">—</span><button class="btn sm" type="button" data-usar="" hidden>usar</button></div>`;
+ if(tipo==='insulina')return `<div class="calc" data-calc="insulina" data-ck="${esc(ck)}" data-med="${esc(id)}" data-occ="${oi}"><span>0,1–0,2 UI/kg</span>${w}<span class="cr">—</span></div>`;
+ if(tipo==='dm1')return `<div class="calc" data-calc="dm1" data-ck="${esc(ck)}"><span>Calculadora DM1</span>${w}<label>dose total <select class="cf" aria-label="Dose total diária em UI/kg"><option value="0.4" ${cv.f==='0.4'?'selected':''}>0,4 UI/kg</option><option value="0.5" ${cv.f==='0.4'?'':'selected'}>0,5 UI/kg</option></select></label><span class="cr">—</span></div>`;
+ return '';
+}
+function medHTML(o){
+ const m=MED(o.id);if(!m)return '';
+ const oi=OCC.push(o)-1,v=vals(o),on=!!(RX[o.id]&&RX[o.id].on),uid='m'+oi,dm=`data-med="${esc(o.id)}" data-occ="${oi}"`;
+ const marca=m.marca&&!m.rx.includes(m.marca)?` <span class="mk">${esc(m.marca)}</span>`:'';
+ const nomes=m.nomes&&m.nomes.length>1?`<select class="mnome" ${dm} aria-label="Nome na receita">${m.nomes.map(n=>`<option ${n===v.nome?'selected':''}>${esc(n)}</option>`).join('')}</select>`:'';
+ const dose=m.apres.length>1?`<select class="mdose" ${dm} aria-label="Dose">${m.apres.map(a=>`<option ${a===v.dose?'selected':''}>${esc(a)}</option>`).join('')}</select>`:(m.apres[0]?`<span class="m1">${esc(m.apres[0])}</span>`:'');
+ const rg=m.regras||[],at=rg.filter(r=>PAC[r.c]),usa=new Set(rg.map(r=>r.c)),fr=at.find(r=>r.faixa);
+ const fa=fr?fr.faixa:(o.faixa||m.faixa),fx=(m.apres.length>1?presTxt(m.apres)+' ':'')+(fa?`(${fa})`:'');
+ const exc=usa.size?`<div class="exc"><span class="exl">Paciente:</span>${CONDS().filter(c=>usa.has(c.id)).map(chipHTML).join('')}</div>`:'';
+ const ICO={nao:'⛔',ajuste:'⚠️',info:'ℹ️'};
+ const lab=r=>(r.c.startsWith('tfg')&&/^(Se )?(TFG|ClCr)\b/.test(r.msg))?'':`<b>${esc(condLbl(r.c))}:</b> `;
+ const avs=at.map(r=>`<div class="exa ${r.t}">${ICO[r.t]} ${lab(r)}${md(r.msg)}</div>`).join('');
+ const ft=m.folha!=='farmacia'?`<span class="ft">${esc(FOLHA[m.folha].t)}</span>`:'';
+ const obs=o.obs||m.obs;
+ const sm=SUG.meds[o.id],rs=RX[o.id],osid=o.key?String(o.key).split('|')[0]:'';
+ const ms=on&&rs&&rs.sid&&rs.sid!==osid?D.secoes.find(x=>x.id===rs.sid):null;
+ const mja=ms?`<div class="mja">✓ Já está na receita — marcada em #${esc(ms.id)} ${esc(ms.titulo.split(' — ')[0])}</div>`:'';
+ return `<div class="med ${on?'on':'off'}${at.some(r=>r.t==='nao')?' nao':''}${sm?' sug':''}" ${dm}><div class="mrow"><input type="checkbox" class="mchk" id="${uid}" ${dm} ${on?'checked':''}><label for="${uid}">${esc(m.nome)}${marca}</label>${nomes}${dose}${fx?`<span class="mfx${fr?' alt':''}">${esc(fx)}</span>`:''}${ft}</div><div class="sgl" data-sg="${esc(o.id)}">${sgHTML(o.id,on)}</div>${mja}${exc}${avs}<div class="ixl" data-ix="${esc(o.id)}">${ixHTML(o.id)}</div>
+<textarea class="mpos" rows="2" ${dm} aria-label="Posologia — ${esc(m.nome)}">${esc(v.pos)}</textarea><div class="mconf" ${on&&rs&&rs.conf?'':'hidden'}>⚠️ A dose mudou e esta posologia não foi ajustada sozinha — confira o texto.</div>${m.folha==='manip'?`<label class="mq">quantidade <input class="mqtd" ${dm} value="${esc(v.qtd)}"></label>`:''}${obs?`<div class="mobs"><b>Obs:</b> ${esc(obs)}</div>`:''}${(('calc' in o)?o.calc:m.calc)?calcHTML(('calc' in o)?o.calc:m.calc,o.id,oi,o.key):''}</div>`;
+}
+const DUPN=id=>clsDe(id).filter(c=>C.classes&&C.classes[c]&&C.classes[c].dup==='nao');
+function rivais(id){const cs=DUPN(id);if(!cs.length)return {rx:[],sug:[]};const mesma=x=>x!==id&&clsDe(x).some(c=>cs.includes(c));
+ return {rx:rxOn().filter(mesma),sug:Object.keys(SUGP).filter(mesma)}}
+const ondeSug=x=>(SUGP[x]||[]).map(s=>'#'+s.sid).join(', ');
+function sgHTML(id,on){const sm=SUG.meds[id];if(!sm)return '';const rv=rivais(id);
+ if(!on&&rv.rx.length){const x=rv.rx[0];return `<div class="sgm cob">✓ Mesma classe já na receita: <b>${esc(MED(x).nome)}</b> (#${esc(RX[x].sid)}) — não somar. <small>Sugestão aqui: ${sm.map(esc).join(' · ')}</small></div>`}
+ const alt=!on&&rv.sug.length?` <span class="alt">· escolher 1 — também sugerido: ${rv.sug.map(x=>esc(MED(x).nome)+' ('+esc(ondeSug(x))+')').join(' · ')}</span>`:'';
+ return `<div class="sgm">★ ${sm.map(esc).join(' · ')}${alt}</div>`}
+function renderSg(){document.querySelectorAll('#sheet .sgl').forEach(e=>{const id=e.dataset.sg;e.innerHTML=sgHTML(id,!!(RX[id]&&RX[id].on))});
+ const cs=document.querySelector('#sheet .cbox .csug');if(cs&&cur)cs.innerHTML=cbSugHTML(cur)}
+function trHTML(sec,d){
+ const metas=(d.metas||[]).length?`<div class="meta">${d.metas.map(x=>`<p>🎯 ${md(x)}</p>`).join('')}</div>`:'';
+ const tb=d.tabela?`<table class="mt"><caption>${esc(d.tabela.t)}</caption><thead><tr>${d.tabela.cab.map(c=>`<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${d.tabela.linhas.map(l=>`<tr>${l.map((c,k)=>k?`<td>${esc(c)}</td>`:`<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table>`:'';
+ const st=(d.steps||[]).map((s,si)=>{
+  const gr=(s.grupos||[]).map((g,gi)=>`<div class="cls"><div class="clh">${esc(g.classe)}${g.escolha==='1'?'<span class="esc">escolher 1</span>':''}${g.nota?`<span class="cn">${esc(g.nota)}</span>`:''}</div>${g.itens.map((o,ii)=>medHTML({...o,key:`${sec.id}|${si}|${gi}|${ii}`})).join('')}</div>`).join('');
+  const rf=s.ref&&D.secoes.find(x=>x.id===s.ref);
+  const sg=SUG.steps[si];
+  return `<div class="step${sg?' sug':''}"><div class="sth"><span class="stn">${esc(s.n)}</span><span class="stt">${esc(s.t)}</span>${TAG[s.tipo]?`<span class="tag ${s.tipo}">${TAG[s.tipo]}</span>`:''}${s.q?`<span class="stq">${md(s.q)}</span>`:''}</div>${sg?`<div class="sgt">★ Sugerido: ${sg.map(esc).join(' · ')}</div>`:''}${s.nota?`<p class="stnote">${md(s.nota)}</p>`:''}${s.calc?calcHTML(s.calc,'','',`${s.calc}|${sec.id}|${si}`):''}${gr}${rf?`<div class="ref"><button class="btn sm" type="button" data-ref="${esc(rf.id)}">Abrir #${esc(rf.id)} ${esc(rf.titulo.split(' (')[0])}</button></div>`:''}</div>`}).join('');
+ return metas+tb+st+'<div class="tact"></div>';
+}
+const rxIds=f=>ordem.filter(id=>RX[id]&&RX[id].on&&(!f||MED(id).folha===f));
+function titulo(id){const m=MED(id),s=RX[id];return (m.nomes?s.nome:m.rx)+(s.dose?' '+s.dose:'')}
+function receita(f){
+ const ids=rxIds(f);if(!ids.length)return '';
+ const out=[];let n=0;
+ for(const v of Object.keys(VIA)){const g=ids.filter(id=>(MED(id).via||'oral')===v);if(!g.length)continue;
+  if(out.length)out.push('');out.push(VIA[v]);
+  g.forEach((id,k)=>{n++;const s=RX[id];if(k)out.push('');out.push(`${n}) ${titulo(id)}${s.qtd?' — '+s.qtd:''}`);out.push(String(s.pos||'').trim())})}
+ return out.join('\n');
+}
+function barHTML(){
+ const tot=rxIds().length;
+ if(!tot)return `<span class="ts">${CONS?'Receita de '+esc(CONS.nome)+': marque as medicações de qualquer doença — sai tudo junto.':'Marque as medicações para montar a receita.'}</span>`;
+ const nd=new Set(rxIds().map(id=>RX[id].sid)).size;
+ return `<span class="ts">${CONS?`Receita de ${esc(CONS.nome)} · ${tot} remédio(s) de ${nd} doença(s) — copia tudo`:`${tot} na receita`}</span>`+Object.keys(FOLHA).map(f=>{const n=rxIds(f).length;return n?`<button class="btn ${f==='farmacia'?'pri':''}" type="button" data-rx="${f}">${FOLHA[f].b} (${n})</button>`:''}).join('')+'<button class="btn" type="button" data-rx="limpar">Limpar</button>';
+}
+function renderRx(){
+ const b=barHTML();document.querySelectorAll('.tact').forEach(e=>e.innerHTML=b);$('#rxb').innerHTML=b;
+ $('#rxl').innerHTML=rxIds().map(id=>`<li><span>${naoUsar(id)?'<b class="xn" title="Não recomendado para a situação marcada do paciente">⛔</b> ':''}${RX[id].conf?'<b title="Dose trocada: confira a posologia">⚠️</b> ':''}${esc(titulo(id))} <small>#${esc(RX[id].sid)}${MED(id).folha!=='farmacia'?' · '+esc(FOLHA[MED(id).folha].t):''}</small></span><button type="button" data-rxrm="${esc(id)}" aria-label="Tirar da receita">✕</button></li>`).join('');
+ const sm=document.querySelector('#sheet details[data-sec=trat] .sm');
+ if(sm&&cur){const n=medsDe(cur.id).filter(id=>RX[id]&&RX[id].on).length;sm.textContent=n?`${n} marcada(s)`:''}
+ const rt=$('#rxTit');if(rt)rt.textContent=CONS?'Receita de '+CONS.nome:'Receita do paciente';
+ renderIx();renderSg();contagem();salvarConsulta();
+}
+function autoH(t){if(!t||!t.offsetParent)return;t.style.height='auto';t.style.height=(t.scrollHeight+2)+'px'}
+function syncMed(id){
+ const s=RX[id],on=!!(s&&s.on);
+ document.querySelectorAll('#sheet .med').forEach(box=>{if(box.dataset.med!==id)return;
+  const v=on?s:defs(OCC[+box.dataset.occ]);
+  box.classList.toggle('on',on);box.classList.toggle('off',!on);
+  const c=box.querySelector('.mchk');if(c)c.checked=on;
+  const mj=box.querySelector('.mja');if(mj&&(!on||(cur&&s.sid===cur.id)))mj.remove();
+  const mc=box.querySelector('.mconf');if(mc)mc.hidden=!(on&&s.conf);
+  const set=(sel,val)=>{const e=box.querySelector(sel);if(e&&e!==document.activeElement&&e.value!==val)e.value=val};
+  set('.mdose',v.dose);set('.mnome',v.nome);set('.mpos',v.pos);set('.mqtd',v.qtd);autoH(box.querySelector('.mpos'))});
+}
+function ligar(id,o){let s=RX[id];
+ if(!s||(!s.on&&s.occ!==o.key))s=RX[id]={...defs(o),occ:o.key,sid:cur.id,o};
+ if(!s.on){s.on=true;s.sid=cur.id}if(!ordem.includes(id))ordem.push(id);return s}
+function setOn(id,oi,on){const o=OCC[oi];
+ if(on)ligar(id,o);else{if(RX[id])RX[id].on=false;ordem=ordem.filter(x=>x!==id)}
+ syncMed(id);renderRx()}
+function setField(id,oi,f,val){const o=OCC[oi],s=ligar(id,o),ant=s.dose;s[f]=val;
+ if(f==='pos'){s.edPos=true;s.conf=false}
+ if(f==='dose'&&val!==ant){const p=s.edPos?null:posFor(o,val);if(p!=null){s.pos=p;s.conf=false}else s.conf=!!MED(id).dsens}
+ if(f==='pos'||f==='dose')s.ed=true;syncMed(id);renderRx()}
+function perto(apres,alvo){let best=apres[0],d=1e9;apres.forEach(a=>{const x=num(a),dd=Math.abs(x-alvo);if(dd<d-1e-9){d=dd;best=a}});return best}
+function calcUpd(el){
+ const w=numIn(el.querySelector('.cw').value),he=el.querySelector('.ch'),h=he?numIn(he.value):NaN,out=el.querySelector('.cr'),bt=el.querySelector('[data-usar]');
+ const ok=w>=20&&w<=350,m=el.dataset.med?MED(el.dataset.med):null;
+ if(el.dataset.calc==='levo'&&(PAC.idoso||PAC.cardio)){
+  out.textContent=`${PAC.cardio?'Coronariopata/arritmia: iniciar 12,5–25':'Idoso: iniciar 25–50'} mcg/dia (não a dose plena) e subir 12,5–25 mcg a cada 6–8 semanas pelo TSH${ok?` · a dose plena seria ${perto(m.apres,1.6*w)}`:''}`;
+  bt.hidden=false;bt.dataset.usar='25mcg';bt.textContent='usar 25mcg';return}
+ if(!ok){out.textContent='—';if(bt)bt.hidden=true;return}
+ if(el.dataset.calc==='insulina'){const lo=Math.round(w*0.1),hi=Math.round(w*0.2);
+  out.textContent=(PAC.idoso||PAC.tfg30||PAC.tfg15||PAC.hepato)?`${fmtN(lo)} UI/dia (0,1 UI/kg — idoso, DRC ou cirrose: começar pelo menor valor)`:`${fmtN(lo)}–${fmtN(hi)} UI/dia (protocolo: 10–12 UI)`;return}
+ if(el.dataset.calc==='dm1'){const f=numIn(el.querySelector('.cf').value)||0.5,dt=Math.round(w*f);
+  out.textContent=`dose total ${dt} UI/dia → basal ${Math.round(dt/2)} UI · rápida ~${Math.round(dt/6)} UI antes de cada refeição · 1 UI : ${Math.round(500/dt)} g de carboidrato · 1 UI baixa ~${Math.round(1800/dt)} mg/dL${PAC.tfg30?' · TFG <30: começar ~25% abaixo':''}${PAC.tfg15?' · diálise: começar ~50% abaixo':''}${PAC.idoso?' · idoso: metas mais frouxas, evitar hipoglicemia':''}`;return}
+ let base=w,lbl=`${fmtN(w)} kg`,extra='';
+ if(h>=1.2&&h<=2.3){const imc=w/(h*h);if(imc>=30){base=25*h*h;lbl=`peso ideal ${fmtN(base)} kg`;extra=` · peso real (IMC ${fmtN(imc)}) daria ${perto(m.apres,1.6*w)}`}}
+ const alvo=1.6*base,s=perto(m.apres,alvo);
+ out.textContent=`1,6 × ${lbl} = ${fmtN(alvo)} mcg → ${s}${extra}`;
+ bt.hidden=false;bt.dataset.usar=s;bt.textContent='usar '+s;
+}
+
+/* ---------- modo consulta ---------- */
+let MODO='treino',CONS=null,VERTUDO=false,AUTOEX={},inicioFeito=false,FORM=null,SUG=null,SUGP={},tSalva=null,ultimoSalvo='',ultAss='',ultCur='';
+const LS_CONS='ef_consultas',MAXC=100;
+const VAZIO=()=>({steps:{},meds:{},exames:[],avisos:[],veja:[],etapa:null});SUG=VAZIO();
+const FLAGS=[['fragil','Frágil (mesmo abaixo de 65 anos)'],['cardio','Doença coronariana, AVC ou arritmia'],['ic','Insuficiência cardíaca'],['hepato','Cirrose ou insuficiência hepática'],['gestante','Gestante ou amamentando'],['tev','TEV ou trombofilia'],['aura','Enxaqueca com aura ou fumante ≥35 anos'],['mama','Câncer de mama ou endométrio']];
+const lerCons=()=>{try{return JSON.parse(localStorage.getItem(LS_CONS)||'[]')}catch(e){return []}};
+function gravarCons(a){for(let i=0;i<60;i++){try{localStorage.setItem(LS_CONS,JSON.stringify(a));return true}catch(e){
+  let k=-1;for(let j=a.length-1;j>=0;j--)if(a[j].fim&&(!CONS||a[j].id!==CONS.id)){k=j;break}if(k<0)return false;a.splice(k,1)}}return false}
+const agora=()=>new Date().toISOString();
+const hora=iso=>{try{const d=new Date(iso);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}catch(e){return ''}};
+const IXI={nao:'⛔',ajuste:'⚠️',info:'ℹ️'},SEV={nao:3,ajuste:2,info:1};
+const clsDe=id=>(MED(id)&&MED(id).cls)||[];
+const casa=(lista,id)=>lista.some(x=>x===id||(x.startsWith('classe:')&&clsDe(id).includes(x.slice(7))));
+const rxOn=()=>ordem.filter(id=>RX[id]&&RX[id].on);
+function ixPar(a,b){const out=[];if(!C)return out;
+ (C.interacoes||[]).forEach(r=>{if((casa(r.a,a)&&casa(r.b,b))||(casa(r.a,b)&&casa(r.b,a)))out.push({t:r.t,msg:r.msg,fonte:r.fonte})});
+ const cs=clsDe(a).filter(c=>C.classes&&C.classes[c]&&clsDe(b).includes(c)).map(c=>C.classes[c]).sort((x,y)=>SEV[y.dup]-SEV[x.dup]);
+ if(cs.length)out.unshift({t:cs[0].dup,msg:cs[0].msg,dup:true});
+ return out}
+const eLista=a=>a.length>1?a.slice(0,-1).join(', ')+' e '+a[a.length-1]:(a[0]||'');
+function ixHTML(id){const on=!!(RX[id]&&RX[id].on),G={};
+ rxOn().filter(o=>o!==id).flatMap(o=>ixPar(id,o).map(x=>({...x,com:o}))).filter(x=>on||x.t!=='info')
+  .forEach(x=>{const k=x.t+'|'+(x.dup?1:0)+'|'+x.msg;(G[k]=G[k]||{...x,coms:[]}).coms.push(x.com)});
+ return Object.values(G).sort((a,b)=>SEV[b.t]-SEV[a.t]).map(x=>{const sids=[...new Set(x.coms.map(c=>RX[c]&&RX[c].sid).filter(Boolean))];
+  return `<div class="exa ${x.t} ix">${IXI[x.t]} <b>${x.dup?'Duplicidade':'Interação'} com ${eLista(x.coms.map(c=>esc(MED(c).nome)))}</b>${sids.length?` <small>(na receita, ${sids.map(z=>'#'+esc(z)).join(', ')})</small>`:''}: ${esc(x.msg)}${x.fonte?` <small>— ${esc(x.fonte)}</small>`:''}</div>`}).join('')}
+function renderIx(){document.querySelectorAll('#sheet .ixl').forEach(e=>{e.innerHTML=ixHTML(e.dataset.ix)});
+ const ons=rxOn(),L=[];for(let i=0;i<ons.length;i++)for(let j=i+1;j<ons.length;j++)ixPar(ons[i],ons[j]).forEach(x=>L.push({...x,a:ons[i],b:ons[j]}));
+ const el=$('#rxix');if(!el)return;const GG={};
+ L.forEach(x=>{const k=x.t+'|'+x.msg;(GG[k]=GG[k]||{t:x.t,msg:x.msg,pares:[]}).pares.push([x.a,x.b])});
+ const nm=id=>esc(MED(id).nome),Q=Object.values(GG).sort((a,b)=>SEV[b.t]-SEV[a.t]);
+ const tit=g=>{if(g.pares.length===1)return nm(g.pares[0][0])+' × '+nm(g.pares[0][1]);const n={};g.pares.forEach(([a,b])=>{n[a]=(n[a]||0)+1;n[b]=(n[b]||0)+1});
+  const h=Object.keys(n).find(k=>n[k]===g.pares.length);return h?nm(h)+' × '+eLista(g.pares.map(([a,b])=>nm(a===h?b:a))):g.pares.map(([a,b])=>nm(a)+' × '+nm(b)).join('; ')};
+ const li=g=>`<div class="exa ${g.t}">${IXI[g.t]} <b>${tit(g)}</b>: ${esc(g.msg)}</div>`,G=Q.filter(x=>x.t!=='info'),I=Q.filter(x=>x.t==='info');
+ el.innerHTML=Q.length?`<div class="rxix"><b>Interações na receita (${Q.length})</b>${G.map(li).join('')}${I.length?`<details${G.length?'':' open'}><summary>Orientações (${I.length})</summary>${I.map(li).join('')}</details>`:''}</div>`:''}
+function examesPaciente(){const out={itens:[],por:[],inds:[],cids:[]};if(!CONS||!D)return out;const seen=new Set();
+ CONS.ds.forEach(sid=>{const sec=D.secoes.find(s=>s.id===sid);if(!sec||!sec.blocos.length)return;
+  const bi=Math.min(stage[sid]??0,sec.blocos.length-1),b=sec.blocos[bi],it=pick(sec,bi,['lab','img','prev','enc']);
+  sec.blocos.forEach((b2,b2i)=>{if(b2i===bi)return;b2.grupos.forEach((g,gi)=>g.itens.forEach((x,ii)=>{const kk=key(sid,b2i,gi,ii);if(AUTOEX[kk]&&isOn(sid,b2i,gi,ii,x))it.push({g:g.tipo,nome:x.nome,dica:x.dica})}))});
+  it.forEach(i=>{const k=(i.g==='prev'?'img':i.g)+'|'+norm(i.nome);if(seen.has(k))return;seen.add(k);out.itens.push({...i,sid})});
+  out.por.push({sid,tit:sec.titulo,etapa:String(STAGE[b.n]||b.nome||'').replace(/^\d · /,''),tot:it.filter(i=>i.g!=='enc').length});
+  if(b.indicacao&&!out.inds.includes(b.indicacao))out.inds.push(b.indicacao);if(sec.cid&&!out.cids.includes(sec.cid))out.cids.push(sec.cid)});
+ return out}
+function copiaPac(tipo){const E=examesPaciente(),m={tudo:['lab','img','prev'],lab:['lab'],img:['img','prev'],enc:['enc']}[tipo]||['lab','img','prev'];
+ const it=E.itens.filter(i=>m.includes(i.g));if(!it.length){toast('Nada marcado');return}
+ const body=fmt(it,tipo==='tudo'),ind=opt.ind&&E.inds.length?`Indicação clínica: ${E.inds.join('; ')}${E.cids.length?' — CID-10: '+E.cids.join(', '):''}`:'';
+ copy(tipo==='enc'?body:join(ind,body),'Pedido do paciente copiado ✓')}
+function renderExPac(){const ep=$('#exPac'),cb=$('#cestaBox');if(!ep||!cb)return;
+ if(!(MODO==='consulta'&&CONS)){ep.hidden=true;cb.hidden=false;return}
+ cb.hidden=true;ep.hidden=false;const E=examesPaciente(),ne=E.itens.filter(i=>i.g!=='enc').length,nn=E.itens.length-ne;
+ ep.innerHTML=`<h2>Exames de ${esc(CONS.nome)}</h2><p>Juntam os exames marcados em todas as doenças da consulta, sem repetir. De cada doença entra a etapa escolhida na aba de exames.</p>
+ ${E.por.length?`<ul class="expl">${E.por.map(x=>`<li><button type="button" data-exsec="${esc(x.sid)}">#${esc(x.sid)} ${esc(x.tit.split(' — ')[0])}</button><small>${esc(x.etapa)} · ${x.tot}</small></li>`).join('')}</ul>`:'<p>Nenhuma doença marcada na consulta.</p>'}
+ <div class="cnt">${ne} exame(s) · ${nn} encaminhamento(s)</div>
+ <div class="rxb"><button class="btn pri" type="button" data-cpp="tudo">Copiar pedido (${ne})</button><button class="btn" type="button" data-cpp="lab">Só laboratório</button><button class="btn" type="button" data-cpp="img">Só imagem</button><button class="btn" type="button" data-cpp="enc">Encaminhamentos (${nn})</button></div>`}
+function contHTML(){const n=rxIds().length,ne=examesPaciente().itens.filter(i=>i.g!=='enc').length;
+ return `<button class="btn sm" type="button" data-md="irrx">💊 Receita (${n})</button><button class="btn sm" type="button" data-md="irex">🧪 Exames (${ne})</button>`}
+function contagem(){renderExPac();if(!(MODO==='consulta'&&CONS))return;const mc=$('#modo .mcount');if(mc)mc.innerHTML=contHTML();if(D)renderIdx($('#q').value||$('#q2').value)}
+function progHTML(s){if(!(MODO==='consulta'&&CONS&&CONS.ds.includes(s.id)))return '';
+ if(!(CONS.vistos||[]).includes(s.id))return '<small class="ixp pend">a ver</small>';
+ const nm=medsDe(s.id).filter(id=>RX[id]&&RX[id].on).length,bi=Math.min(stage[s.id]??0,s.blocos.length-1),ne=s.blocos.length?pick(s,bi,['lab','img','prev']).length:0;
+ return `<small class="ixp">${nm} remédio(s) · ${ne} exame(s)</small>`}
+function salvarConsulta(){if(!CONS)return;clearTimeout(tSalva);tSalva=setTimeout(salvarAgora,500)}
+const assinatura=()=>JSON.stringify([CONS.nome,CONS.p,CONS.ds,CONS.r,CONS.fim,RX,ordem,PAC,chk,stage,CALCV,cesta,AUTOEX]);
+function salvarAgora(){if(!CONS)return;clearTimeout(tSalva);
+ const as=assinatura(),cc=cur?cur.id:'';if(as===ultAss&&cc===ultCur)return;
+ if(as!==ultAss)CONS.upd=agora();ultAss=as;ultCur=cc;CONS.st=JSON.parse(JSON.stringify({RX,ordem,PAC,chk,stage,CALCV,cesta,AUTOEX,cur:cc}));
+ const a=lerCons().filter(c=>c.id!==CONS.id);a.unshift(JSON.parse(JSON.stringify(CONS)));
+ while(a.length>MAXC){let i=-1;for(let k=a.length-1;k>=0;k--)if(a[k].fim){i=k;break}a.splice(i<0?a.length-1:i,1)}
+ ultimoSalvo=gravarCons(a)?agora():'erro';renderModo()}
+function ctxP(p){const x={...p},pe=numIn(p.peso),al=numIn(p.altura);x.peso=pe;x.altura=al;x.idade=numIn(p.idade);
+ x.tfg=(p.tfg===''||p.tfg==null)?NaN:numIn(p.tfg);x.imc=(pe>0&&al>0)?pe/(al*al)+1e-9:NaN;x.idoso=x.idade>=65||!!p.fragil;return x}
+function pacDe(p){const o={},x=ctxP(p);
+ if(!isNaN(x.tfg)){if(x.tfg<15)o.tfg15=true;else if(x.tfg<30)o.tfg30=true;else if(x.tfg<45)o.tfg45=true;else if(x.tfg<60)o.tfg60=true}
+ if(x.idoso)o.idoso=true;['cardio','ic','hepato','gestante','tev','aura','mama'].forEach(k=>{if(p[k])o[k]=true});return o}
+function ver(c,ctx){if(!c)return true;
+ if(c.any)return c.any.some(x=>ver(x,ctx));if(c.all)return c.all.every(x=>ver(x,ctx));if(c.not)return !ver(c.not,ctx);
+ if(c.pac)return !!PAC[c.pac];
+ const v=('r' in c)?ctx.r[c.r]:ctx.p[c.p];
+ if(c.sim)return v===true;if(c.nao)return v===false;if(c.cheio)return Array.isArray(v)&&v.length>0;
+ if(c.has!==undefined)return Array.isArray(v)&&v.includes(c.has);if(c.in)return c.in.includes(v);if(c.eq!==undefined)return v===c.eq;
+ const n=typeof v==='number'?v:numIn(v);if(v===undefined||v===null||v===''||isNaN(n))return false;
+ if(c.ge!==undefined&&!(n>=c.ge))return false;if(c.gt!==undefined&&!(n>c.gt))return false;
+ if(c.le!==undefined&&!(n<=c.le))return false;if(c.lt!==undefined&&!(n<c.lt))return false;return true}
+function tpl(s,ctx,cfg){return String(s||'').replace(/\{(\w+)\}/g,(m,k)=>{
+ if(k==='imc')return isNaN(ctx.p.imc)?'?':fmtN(Math.round(ctx.p.imc*10)/10);
+ const q=(cfg.perguntas||[]).find(x=>x.id===k);let v=ctx.r[k];if(v===undefined)v=ctx.p[k];if(v===undefined||v===''||v===null)return '?';
+ if(q&&q.tipo==='sel'){const o=q.op.find(o=>o[0]===v);return o?o[1].toLowerCase():v}
+ const n=numIn(v);return isNaN(n)?String(v):fmtN(n)})}
+function sugestoes(sid){const out=VAZIO(),cfg=C&&C.consulta&&C.consulta.doencas[sid];if(!cfg||!CONS)return out;
+ const pp=ctxP(CONS.p);['idoso','cardio','ic','hepato','gestante','tev','aura','mama'].forEach(k=>pp[k]=!!PAC[k]);const ctx={p:pp,r:(CONS.r||{})[sid]||{}};
+ cfg.acoes.forEach(a=>{if(!ver(a.se,ctx))return;const t=tpl(a.txt||a.aviso||'',ctx,cfg);
+  if(a.step!==undefined)(out.steps[a.step]=out.steps[a.step]||[]).push(t);
+  if(a.med)(out.meds[a.med]=out.meds[a.med]||[]).push(t);
+  if(a.exame)out.exames.push({f:a.exame,t});if(a.aviso)out.avisos.push({t,n:a.nivel||'info'});
+  if(a.veja&&!out.veja.some(v=>v.id===a.veja))out.veja.push({id:a.veja,t});if(a.etapa!==undefined)out.etapa=a.etapa});
+ Object.keys(out.meds).forEach(id=>{const r=ativas(id).find(x=>x.t==='nao');if(!r)return;
+  out.avisos.push({t:`${MED(id).nome}: sugestão retirada — ${condLbl(r.c)}: ${r.msg}`,n:'alerta'});delete out.meds[id]});
+ return out}
+function aplicaAuto(){if(!CONS||!D)return;
+ CONS.ds.forEach(sid=>{const sec=D.secoes.find(s=>s.id===sid);if(!sec)return;const s=sugestoes(sid),novos={};
+  s.exames.forEach(e=>{const ex=e.f.startsWith('='),f=norm(e.f.replace(/^=/,''));
+   sec.blocos.forEach((b,bi)=>b.grupos.forEach((g,gi)=>g.itens.forEach((it,ii)=>{const nm=norm(it.nome);if(ex?nm===f:nm.includes(f))novos[key(sid,bi,gi,ii)]=e.t})))});
+  Object.keys(AUTOEX).filter(k=>k.startsWith(sid+'|')&&!(k in novos)).forEach(k=>{if(chk[k]===true)delete chk[k];delete AUTOEX[k]});
+  Object.entries(novos).forEach(([k,t])=>{if(!(k in AUTOEX&&chk[k]===false))chk[k]=true;AUTOEX[k]=t});
+  if(s.etapa!==null&&s.etapa!==undefined)stage[sid]=Math.min(s.etapa,sec.blocos.length-1)})}
+function resumoResp(sid){const cfg=C.consulta.doencas[sid];if(!cfg)return '';const rr=(CONS.r||{})[sid]||{};
+ return cfg.perguntas.map(q=>{const v=rr[q.id];if(v===undefined||v===''||(Array.isArray(v)&&!v.length))return '';
+  const c=q.c||q.t.replace(/\?$/,'');
+  if(q.tipo==='sn')return `${c}: ${v?'sim':'não'}`;
+  if(q.tipo==='sel'){const o=q.op.find(o=>o[0]===v);return `${c}: ${(o?o[1]:v).toLowerCase()}`}
+  if(q.tipo==='multi')return `${c}: ${v.map(x=>(q.op.find(o=>o[0]===x)||[x,x])[1]).join(', ')}`;
+  return `${c} ${v}${q.un?(q.un==='%'?'%':' '+q.un):''}`}).filter(Boolean).join(' · ')}
+function consultaBox(sec){if(MODO!=='consulta'||!CONS)return '';
+ if(!CONS.ds.includes(sec.id))return `<div class="cbox fora"><span>Esta doença não está marcada nesta consulta.</span><button class="btn sm" type="button" data-md="addds" data-sid="${esc(sec.id)}">Incluir na consulta</button></div>`;
+ const cfg=C.consulta.doencas[sec.id],d=cond(sec.id),S=SUG;
+ if(!cfg)return `<div class="cbox"><div class="cbh"><b>Consulta · ${esc(CONS.nome)}</b><span class="cr2">Perguntas-chave desta doença: em preparação.</span></div></div>`;
+ const rs=resumoResp(sec.id),exs={};
+ Object.keys(AUTOEX).filter(k=>k.startsWith(sec.id+'|')).forEach(k=>{const [,bi,gi,ii]=k.split('|').map(Number),bl=sec.blocos[bi],it=bl&&bl.grupos[gi]&&bl.grupos[gi].itens[ii];if(it&&chk[k]!==false&&!(it.nome in exs))exs[it.nome]=AUTOEX[k]});
+ const exl=Object.entries(exs).map(([n,m])=>`<b>${esc(n)}</b>${m?` <small>(${esc(m)})</small>`:''}`);
+ return `<div class="cbox"><div class="cbh"><b>Consulta · ${esc(CONS.nome)}</b><span class="cr2">${rs?esc(rs):'sem respostas ainda'}</span><button class="btn sm" type="button" data-md="editar" data-sid="${esc(sec.id)}">${rs?'editar respostas':'responder'}</button></div>
+  ${S.avisos.map(a=>`<div class="cav ${a.n}">${a.n==='alerta'?'⚠️':'ℹ️'} ${esc(a.t)}</div>`).join('')}
+  <div class="csug">${cbSugHTML(sec)}</div>
+  ${exl.length?`<div class="csg">🧪 Exames marcados pela consulta: ${exl.join(' · ')}</div>`:''}
+  ${S.veja.length?`<div class="cvj">${S.veja.map(v=>`<button class="btn sm" type="button" data-ref="${esc(v.id)}">#${esc(v.id)} → ${esc(v.t)}</button>`).join('')}</div>`:''}</div>`}
+const doseTxt=o=>{const m=MED(o.id);return (naoUsar(o.id)?'⛔ ':'')+m.nome+(o.dose&&m.apres.length>1?' '+o.dose:'')};
+function cbSugHTML(sec){const d=cond(sec.id),S=SUG;if(!d)return '';
+ const st=Object.keys(S.steps).map(Number).filter(si=>d.steps[si]).map(si=>{const s=d.steps[si],ms=[];
+  (s.grupos||[]).forEach(g=>g.itens.forEach(o=>{const t=doseTxt(o);if(!ms.includes(t))ms.push(t)}));
+  const lista=ms.length?`<span class="cml">${esc(ms.slice(0,5).join(' · '))}${ms.length>5?` +${ms.length-5}`:''}</span>`:'';
+  return `<li><button type="button" class="lnk2" data-gostep="${si}">${esc(s.n)} ${esc(s.t)}</button> <small>— ${esc(S.steps[si].join(' · '))}</small>${lista}</li>`});
+ const md=Object.keys(S.meds).map(id=>{const on=RX[id]&&RX[id].on,rv=rivais(id);let stt='';
+  if(on)stt=`<span class="ok">✓ na receita${RX[id].sid!==sec.id?' (#'+esc(RX[id].sid)+')':''}</span>`;
+  else if(rv.rx.length)stt=`<span class="cob">— coberto por ${esc(MED(rv.rx[0]).nome)} (#${esc(RX[rv.rx[0]].sid)})</span>`;
+  else if(rv.sug.length)stt=`<span class="alt">— escolher 1: ou ${rv.sug.map(x=>esc(MED(x).nome)+((SUGP[x]||[]).every(z=>z.sid===sec.id)?'':' ('+esc(ondeSug(x))+')')).join(' / ')}</span>`;
+  return `<li>★ <button type="button" class="lnk2" data-gomed="${esc(id)}">${esc(MED(id).nome)}</button> <small>— ${esc(S.meds[id].join(' · '))}</small> ${stt}</li>`});
+ if(!st.length&&!md.length)return '';
+ return `<div class="csg"><b>★ Tratamento sugerido</b> <small>(toque para ir ao step/remédio)</small><ul class="cul">${st.join('')}${md.join('')}</ul></div>`}
+function irPara(si,id){const dd=document.querySelector('#sheet details[data-sec=trat]');if(!dd)return;
+ if(!dd.open){document.querySelectorAll('#sheet details.sec[open]').forEach(x=>{if(x!==dd&&!x.dataset.force)x.open=false});dd.open=true;secOpen.trat=true;dd.querySelectorAll('.mpos').forEach(autoH)}
+ let el=null;if(si!==undefined&&si!==null&&si!=='')el=dd.querySelectorAll('.step')[+si];
+ else if(id){const bs=[...dd.querySelectorAll('.med')].filter(b=>b.dataset.med===id);el=bs.find(b=>b.closest('.step.sug'))||bs[0]}
+ if(el){requestAnimationFrame(()=>{el.scrollIntoView({block:'start',behavior:'smooth'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')})}}
+function barH(){const el=$('#modo');document.body.classList.toggle('consulta',!!(MODO==='consulta'&&CONS));if(el)document.documentElement.style.setProperty('--barh',el.offsetHeight+'px')}
+addEventListener('resize',()=>barH());
+function renderModo(){const el=$('#modo');if(!el)return;setTimeout(barH,0);
+ if(MODO==='consulta'&&CONS){const x=ctxP(CONS.p),b=[];if(!isNaN(x.idade))b.push(fmtN(x.idade)+' anos');if(x.sexo)b.push(x.sexo);if(!isNaN(x.imc))b.push('IMC '+fmtN(Math.round(x.imc*10)/10));if(!isNaN(x.tfg))b.push('TFG '+fmtN(x.tfg));
+  const st=CONS.fim?`encerrada ${hora(CONS.fim)} · revisando`:(ultimoSalvo==='erro'?'⚠️ este navegador não está salvando':(ultimoSalvo?'salvo às '+hora(ultimoSalvo).slice(6):'consulta aberta'));
+  el.className='modo on';el.innerHTML=`<span class="mi"><b>${esc(CONS.nome)}</b>${b.length?' · '+esc(b.join(' · ')):''}<small>${st}</small></span><span class="mbts"><span class="mcount">${contHTML()}</span><button class="btn sm" type="button" data-md="editar">Editar dados</button>${CONS.ds.length?`<button class="btn sm" type="button" data-md="vertudo">${VERTUDO?'Só as da consulta':'Todas as doenças'}</button>`:''}<button class="btn sm" type="button" data-md="lista">Consultas</button><button class="btn sm" type="button" data-md="novo">Novo paciente</button><button class="btn sm pri" type="button" data-md="encerrar">${CONS.fim?'Fechar':'Encerrar consulta'}</button></span>`}
+ else{el.className='modo';el.innerHTML=`<span class="mi"><b>Modo treino</b><small>nada fica salvo</small></span><span class="mbts"><button class="btn sm pri" type="button" data-md="novo">Iniciar consulta</button><button class="btn sm" type="button" data-md="lista">Consultas salvas</button></span>`}}
+function mostrarInicio(){const a=lerCons(),and=a.find(c=>!c.fim);
+ $('#ovIniB').innerHTML=`<h2 id="ovIniT">Como vai usar agora?</h2>
+ <div class="ini2"><button class="big" type="button" data-ini="consulta"><b>Consulta</b><span>Paciente na sua frente: marque as doenças e os dados. O app mostra só o que interessa, sugere conduta e exames e guarda a consulta.</span></button>
+ <button class="big" type="button" data-ini="treino"><b>Treino</b><span>Explorar e aprender a usar: tudo aberto, nada fica salvo.</span></button></div>
+ ${and?`<div class="cont"><span>Consulta em andamento: <b>${esc(and.nome)}</b> · ${hora(and.ini)}</span><button class="btn pri" type="button" data-abrir="${esc(and.id)}">Continuar</button></div>`:''}
+ ${a.length?`<button class="lnk" type="button" data-ini="lista">Consultas salvas (${a.length})</button>`:''}
+ <p class="fnota">As consultas ficam salvas só neste aparelho e navegador (as últimas ${MAXC}). Prefira usar iniciais.</p>`;
+ $('#ovIni').classList.add('on');const f=$('#ovIniB .big');if(f)f.focus()}
+function mostrarLista(){const a=lerCons();
+ $('#ovListaB').innerHTML=`<div class="ovh"><h2>Consultas salvas</h2><button class="x" type="button" data-lx="1" aria-label="Fechar">✕</button></div>
+ ${a.length?`<ul class="lcons">${a.map(c=>`<li><div><b>${esc(c.nome)}</b> <small>${hora(c.ini)}${c.fim?' · encerrada '+hora(c.fim):' · <span class="and">em andamento</span>'}${c.fim&&c.upd>c.fim?' · editada depois':''}</small><div class="lds">${(c.ds||[]).map(id=>{const s=D&&D.secoes.find(x=>x.id===id);return '#'+esc(id)+(s?' '+esc(s.titulo.split(' — ')[0]):'')}).join(' · ')}</div></div><div class="lb"><button class="btn sm pri" type="button" data-abrir="${esc(c.id)}">Abrir</button><button class="btn sm" type="button" data-del="${esc(c.id)}">Excluir</button></div></li>`).join('')}</ul>`:'<p>Nenhuma consulta salva ainda.</p>'}
+ <p class="fnota">Guardadas só neste aparelho (as últimas ${MAXC}). Ao abrir, dá para revisar e editar — as mudanças são salvas sozinhas.</p>`;
+ $('#ovLista').classList.add('on')}
+function excluirConsulta(id){gravarCons(lerCons().filter(c=>c.id!==id));if(CONS&&CONS.id===id){CONS=null;MODO='treino';limparTrabalho()}mostrarLista();toast('Consulta excluída')}
+function limparTrabalho(){RX={};ordem=[];PAC={};chk={};stage={};CALCV={};cesta=[];AUTOEX={};VERTUDO=false;secOpen=fechadas();
+ try{localStorage.setItem('ef_cesta','[]')}catch(e){}renderCesta();renderPac();renderModo();if(D){cur=null;open('00',false)}}
+function abrirSalva(id){const c=lerCons().find(x=>x.id===id);if(!c)return;if(CONS&&CONS.id!==id)salvarAgora();
+ CONS=c;MODO='consulta';const s=c.st||{};
+ RX=s.RX||{};ordem=s.ordem||[];PAC=s.PAC||pacDe(c.p);chk=s.chk||{};stage=s.stage||{};CALCV=s.CALCV||{};cesta=s.cesta||[];AUTOEX=s.AUTOEX||{};VERTUDO=!c.ds.length;
+ ['ovIni','ovLista','ovForm'].forEach(i=>$('#'+i).classList.remove('on'));ultimoSalvo='';ultAss=assinatura();ultCur=s.cur||'';
+ renderCesta();renderPac();renderModo();cur=null;open(s.cur||c.ds[0]||'00',true)}
+function encerrar(){if(!CONS)return;const ja=!!CONS.fim;if(!ja)CONS.fim=agora();salvarAgora();CONS=null;MODO='treino';limparTrabalho();toast(ja?'Consulta fechada':'Consulta encerrada e salva');mostrarInicio()}
+function novoPaciente(){if(CONS){if(!CONS.fim)CONS.fim=agora();salvarAgora();CONS=null;MODO='treino';limparTrabalho()}abrirForm(false)}
+function abrirForm(editar,focoSid){const c=editar&&CONS?CONS:null;
+ FORM={editando:!!c,p:c?{...c.p}:{},ds:c?[...c.ds]:[],r:c?JSON.parse(JSON.stringify(c.r||{})):{},nome:c?c.nome:''};
+ if(c){['cardio','ic','hepato','gestante','tev','aura','mama'].forEach(k=>{FORM.p[k]=!!PAC[k]});const idd=numIn(FORM.p.idade);FORM.p.fragil=!!PAC.idoso&&!(idd>=65)}
+ renderForm();$('#ovForm').classList.add('on');
+ const el=focoSid&&document.getElementById('fq'+focoSid);if(el){el.scrollIntoView({block:'start'});const i=el.querySelector('input,select,button');if(i)i.focus({preventScroll:true})}else{const n=$('#fNome');if(n)n.focus()}}
+function fecharForm(){$('#ovForm').classList.remove('on');FORM=null;renderModo()}
+function qHTML(sid,q,v){const nm=`${sid}|${q.id}`;
+ if(q.tipo==='num')return `<label class="ff"><span>${esc(q.t)}</span><span class="fin"><input data-q="${nm}" inputmode="${q.neg?'text':'decimal'}" ${q.neg?'placeholder="pode ser negativo"':''} value="${esc(v??'')}" autocomplete="off">${q.un?`<small>${esc(q.un)}</small>`:''}</span></label>`;
+ if(q.tipo==='sn')return `<div class="fsn"><span>${esc(q.t)}</span><span class="seg" role="radiogroup" aria-label="${esc(q.t)}">${[[true,'Sim'],[false,'Não']].map(([x,l])=>`<button type="button" role="radio" aria-checked="${v===x}" data-q="${nm}" data-v="${x}">${l}</button>`).join('')}</span></div>`;
+ if(q.tipo==='sel')return `<label class="ff"><span>${esc(q.t)}</span><select data-q="${nm}"><option value="">—</option>${q.op.map(o=>`<option value="${esc(o[0])}" ${v===o[0]?'selected':''}>${esc(o[1])}</option>`).join('')}</select></label>`;
+ if(q.tipo==='multi')return `<div class="fmul"><span>${esc(q.t)}</span><div>${q.op.map(o=>`<label class="fc"><input type="checkbox" data-q="${nm}" data-v="${esc(o[0])}" ${Array.isArray(v)&&v.includes(o[0])?'checked':''}> ${esc(o[1])}</label>`).join('')}</div></div>`;
+ return ''}
+function imcTxt(){const x=ctxP(FORM.p).imc;return isNaN(x)?'—':fmtN(Math.round(x*10)/10)}
+function flagsHTML(){return FLAGS.filter(([k])=>k!=='gestante'||FORM.p.sexo!=='M').map(([k,l])=>`<label class="fc"><input type="checkbox" data-flag="${k}" ${FORM.p[k]?'checked':''}> ${esc(l)}</label>`).join('')}
+function pergsHTML(){const cc=C.consulta;const ids=FORM.ds.filter(id=>cc.doencas[id]);
+ return ids.length?`<h3>Perguntas-chave</h3>`+ids.map(id=>{const s=D.secoes.find(x=>x.id===id),r=FORM.r[id]||{};
+  return `<fieldset class="fq" id="fq${id}"><legend>#${id} ${esc(s?s.titulo:'')}</legend>${cc.doencas[id].perguntas.map(q=>qHTML(id,q,r[q.id])).join('')}</fieldset>`}).join(''):''}
+function renderForm(){const p=FORM.p,cc=C.consulta;
+ const fld=(k,l,ph)=>`<label class="ff"><span>${l}</span><input data-f="${k}" value="${esc(p[k]??'')}" placeholder="${esc(ph)}" inputmode="decimal" autocomplete="off"></label>`;
+ const grupos=cc.grupos.map(g=>`<div class="fg"><div class="fgt">${esc(g.t)}</div>${g.ids.map(id=>{const s=D.secoes.find(x=>x.id===id);if(!s)return '';return `<label class="fc"><input type="checkbox" data-ds="${id}" ${FORM.ds.includes(id)?'checked':''}> <span><b>#${id}</b> ${esc(s.titulo)}</span></label>`}).join('')}</div>`).join('');
+ $('#ovFormB').innerHTML=`<div class="ovh"><h2 id="ovFormT">${FORM.editando?'Editar consulta':'Novo paciente'}</h2><button class="x" type="button" data-fx="fechar" aria-label="Fechar">✕</button></div>
+ <label class="ff wide"><span>Identificação (nome ou iniciais)</span><input id="fNome" data-nome="1" value="${esc(FORM.nome)}" placeholder="ex.: M.S.A." autocomplete="off"></label>
+ <div class="frow">${fld('idade','Idade','anos')}<label class="ff"><span>Sexo</span><select data-f="sexo"><option value="" ${!p.sexo?'selected':''}>—</option><option value="F" ${p.sexo==='F'?'selected':''}>Feminino</option><option value="M" ${p.sexo==='M'?'selected':''}>Masculino</option></select></label>${fld('peso','Peso (kg)','kg')}${fld('altura','Altura (m)','ex.: 1,70')}<div class="ff"><span>IMC</span><output id="fImc">${imcTxt()}</output></div>${fld('tfg','TFG','mL/min')}</div>
+ <div class="fflags" id="fFlags">${flagsHTML()}</div>
+ <p class="fnota">Idade ≥65 anos ou frágil marca “Idoso / frágil”; a TFG marca a faixa renal. Essas situações ajustam as doses e podem ser trocadas depois nos chips de Paciente.</p>
+ <h3>Doenças do paciente</h3><div class="fds">${grupos}</div>
+ <div id="fPerg">${pergsHTML()}</div>
+ <div class="fact"><button class="btn pri" type="button" data-fx="ok">${FORM.editando?'Salvar alterações':'Abrir consulta'}</button><button class="btn" type="button" data-fx="fechar">Cancelar</button><span class="fnota">Preencha só o que souber — dá para completar depois.</span></div>`}
+function formCampo(t,mudou){if(!FORM)return;
+ if(t.dataset.nome){FORM.nome=t.value;return}
+ if(t.dataset.f){FORM.p[t.dataset.f]=t.value;if(t.dataset.f==='peso'||t.dataset.f==='altura')$('#fImc').textContent=imcTxt();
+  if(t.dataset.f==='sexo'&&mudou){if(t.value==='M')delete FORM.p.gestante;$('#fFlags').innerHTML=flagsHTML()}return}
+ if(t.dataset.flag&&mudou){FORM.p[t.dataset.flag]=t.checked;return}
+ if(t.dataset.ds&&mudou){const id=t.dataset.ds;FORM.ds=t.checked?[...new Set([...FORM.ds,id])]:FORM.ds.filter(x=>x!==id);
+  FORM.ds.sort();$('#fPerg').innerHTML=pergsHTML();return}
+ if(t.dataset.q){const [sid,qid]=t.dataset.q.split('|');const r=FORM.r[sid]=FORM.r[sid]||{};
+  if(t.type==='checkbox'){if(!mudou)return;const a=new Set(r[qid]||[]);t.checked?a.add(t.dataset.v):a.delete(t.dataset.v);r[qid]=[...a]}
+  else if(t.tagName==='SELECT'){if(t.value)r[qid]=t.value;else delete r[qid]}
+  else{const v=t.value.trim();if(v)r[qid]=v;else delete r[qid]}}}
+function enviarForm(){const f=FORM;if(!f)return;const r={};f.ds.forEach(id=>{if(f.r[id])r[id]=f.r[id]});
+ if(f.editando&&CONS){CONS.nome=f.nome.trim()||CONS.nome;CONS.p={...f.p};CONS.ds=[...f.ds];CONS.r=r;const np=pacDe(CONS.p);
+  if(isNaN(ctxP(CONS.p).tfg))['tfg60','tfg45','tfg30','tfg15'].forEach(k=>{if(PAC[k])np[k]=true});PAC=np;if(!CONS.ds.length)VERTUDO=true}
+ else{const ab=lerCons();if(ab.some(c=>!c.fim)){ab.forEach(c=>{if(!c.fim)c.fim=c.upd||agora()});gravarCons(ab)}
+  ultAss='';ultCur='';CONS={id:'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),nome:f.nome.trim()||'Sem identificação',ini:agora(),upd:agora(),fim:null,p:{...f.p},ds:[...f.ds],r,st:null};
+  RX={};ordem=[];chk={};stage={};CALCV={};cesta=[];AUTOEX={};PAC=pacDe(CONS.p);VERTUDO=!CONS.ds.length;secOpen=fechadas();cur=null}
+ MODO='consulta';aplicaAuto();
+ Object.values(RX).forEach(s=>{if(s.on&&!s.ed&&s.o){const d=defs(s.o);s.dose=d.dose;s.pos=d.pos}});
+ $('#ovForm').classList.remove('on');$('#ovIni').classList.remove('on');FORM=null;
+ renderCesta();renderPac();salvarAgora();
+ const alvo=(cur&&(CONS.ds.includes(cur.id)||VERTUDO))?cur.id:(CONS.ds[0]||'00');open(alvo,true);window.scrollTo({top:0})}
+function acaoModo(a,t){
+ if(a==='editar'){abrirForm(true,t&&t.dataset.sid);return}
+ if(a==='vertudo'){VERTUDO=!VERTUDO;renderModo();renderIdx($('#q').value||$('#q2').value);return}
+ if(a==='lista'){mostrarLista();return}
+ if(a==='novo'){novoPaciente();return}
+ if(a==='encerrar'){encerrar();return}
+ if(a==='irrx'){const r=$('#rxTit');if(r)r.scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(a==='irex'){const r=$('#exPac');if(r)r.scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(a==='addds'){const id=t.dataset.sid;if(CONS&&!CONS.ds.includes(id)){CONS.ds=[...CONS.ds,id].sort();aplicaAuto();salvarAgora();renderIdx($('#q').value||$('#q2').value);renderSheet();if(C.consulta.doencas[id])abrirForm(true,id)}}}
+
 /* ---------- telas ---------- */
 function renderIdx(filter){
  const f=norm(filter||'').replace(/^#/,'');
- const list=D.secoes.filter(s=>{if(!f)return true;if(/^\d+$/.test(f)&&s.id===f.padStart(2,'0').slice(-2))return true;
-  if(norm(s.titulo).includes(f)||norm(s.cid).includes(f))return true;
-  return s.blocos.some(b=>b.grupos.some(g=>g.itens.some(i=>norm(i.nome).includes(f))))});
- const hits=s=>{if(!f)return'';let n=0;s.blocos.forEach(b=>b.grupos.forEach(g=>g.itens.forEach(i=>{if(norm(i.nome).includes(f))n++})));return n?`<small>${n} item(ns) com “${esc(filter)}”</small>`:''};
- $('#idx').innerHTML=list.map(s=>`<li><button data-s="${esc(s.id)}" aria-current="${cur&&cur.id===s.id}"><span class="c">${esc(s.id)}</span><span>${esc(s.titulo)}${hits(s)}</span></button></li>`).join('')||'<li class="empty">Nada encontrado.</li>';
+ const medHit=s=>f?medsDe(s.id).filter(id=>{const m=MED(id);return norm(`${m.nome} ${m.marca||''} ${m.rx}`).includes(f)}).length:0;
+ const aliasHit=s=>{const d=cond(s.id);return !!(f&&d&&(d.alias||[]).some(a=>norm(a).includes(f)))};
+ const exHit=s=>{let n=0;s.blocos.forEach(b=>b.grupos.forEach(g=>g.itens.forEach(i=>{if(norm(i.nome).includes(f))n++})));return n};
+ const so=MODO==='consulta'&&CONS&&!VERTUDO&&CONS.ds.length>0;
+ const list=D.secoes.filter(s=>{if(!f)return !so||CONS.ds.includes(s.id);if(/^\d+$/.test(f)&&s.id===f.padStart(2,'0').slice(-2))return true;
+  if(norm(s.titulo).includes(f)||norm(s.cid).includes(f)||aliasHit(s))return true;return exHit(s)>0||medHit(s)>0});
+ const tag=s=>cond(s.id)&&!D.secoes.every(x=>cond(x.id));
+ const hits=s=>{if(!f)return'';const e=exHit(s),m=medHit(s);const p=[];if(e)p.push(`${e} exame(s)`);if(m)p.push(`${m} medicação(ões)`);return p.length?`<small>${p.join(' · ')} com “${esc(filter)}”</small>`:''};
+ $('#idx').innerHTML=(MODO==='consulta'&&CONS&&CONS.ds.length&&!f?`<li class="ixh">${so?`Doenças da consulta (${CONS.ds.length}) · <button type="button" data-md="vertudo">mostrar todas</button>`:`Todas as doenças · <button type="button" data-md="vertudo">só as da consulta</button>`}</li>`:'')+list.map(s=>`<li><button data-s="${esc(s.id)}" aria-current="${cur&&cur.id===s.id}"><span class="c">${esc(s.id)}</span><span>${esc(s.titulo)}${tag(s)?'<span class="cd">condutas</span>':''}${hits(s)}${progHTML(s)}</span></button></li>`).join('')||'<li class="empty">Nada encontrado.</li>';
  const inList=cur&&list.some(s=>s.id===cur.id);
- $('#selSec').innerHTML=(inList?'':`<option value="" disabled selected>${list.length} resultado(s) — escolha</option>`)+list.map(s=>`<option value="${esc(s.id)}" ${cur&&cur.id===s.id?'selected':''}>#${esc(s.id)} ${esc(s.titulo)}</option>`).join('');
+ $('#selSec').innerHTML=(inList?'':`<option value="" disabled selected>${list.length} resultado(s) — escolha</option>`)+list.map(s=>`<option value="${esc(s.id)}" ${cur&&cur.id===s.id?'selected':''}>#${esc(s.id)} ${esc(s.titulo)}${tag(s)?' · condutas':''}</option>`).join('');
 }
-function renderSheet(){
- const sec=cur;if(!sec){$('#sheet').innerHTML='<div class="empty">Escolha uma doença.</div>';return}
+function exHTML(sec){
+ const pac=MODO==='consulta'&&CONS&&CONS.ds.includes(sec.id);
  const bi=Math.min(stage[sec.id]??0,sec.blocos.length-1),b=sec.blocos[bi];
  const hasAnual=b.grupos.some(g=>g.itens.some(i=>i.m==='anual'));
- const av=sec.avisos.map(a=>`<div class="avs">${esc(a)}</div>`).join('');
- const tabs=sec.blocos.map((x,i)=>`<button class="tab" role="tab" data-b="${i}" aria-selected="${i===bi}">${esc(STAGE[x.n]||x.n)}</button>`).join('');
+ const tabs=sec.blocos.map((x,i)=>`<button class="tab" type="button" role="tab" data-b="${i}" aria-selected="${i===bi}">${esc(STAGE[x.n]||x.n)}</button>`).join('');
  const grps=b.grupos.map((g,gi)=>{
   const its=g.itens.map((it,ii)=>{const on=isOn(sec.id,bi,gi,ii,it);const id=`c${sec.id}_${bi}_${gi}_${ii}`;
-   return `<li class="it ${on?'':'off'}"><label for="${id}"><input type="checkbox" id="${id}" data-k="${key(sec.id,bi,gi,ii)}" ${on?'checked':''}><span><span class="n">${esc(it.nome)}</span>${BADGE[it.m]||''}${it.caro?'<span class="bd b-caro">💰</span>':''}${it.dica?`<span class="d">${esc(it.dica)}</span>`:''}</span></label></li>`}).join('');
+   return `<li class="it ${on?'':'off'}"><label for="${id}"><input type="checkbox" id="${id}" data-k="${key(sec.id,bi,gi,ii)}" ${on?'checked':''}><span><span class="n">${esc(it.nome)}</span>${BADGE[it.m]||''}${AUTOEX[key(sec.id,bi,gi,ii)]?`<span class="bd b-sug" title="${esc(AUTOEX[key(sec.id,bi,gi,ii)])}">consulta</span>`:''}${it.caro?'<span class="bd b-caro">💰</span>':''}${it.dica?`<span class="d">${esc(it.dica)}</span>`:''}</span></label></li>`}).join('');
   return `<div class="grp"><div class="gh"><h3>${LBL[g.tipo]||esc(g.titulo)}</h3><span>${g.itens.length} itens<a data-all="${gi}">todos</a><a data-none="${gi}">nenhum</a></span></div><ul class="its">${its}</ul></div>`}).join('');
- const nts=b.notas.length?`<div class="nts">${b.notas.map(n=>`<p>${esc(n)}</p>`).join('')}</div>`:'';
- $('#sheet').innerHTML=`<div class="sh"><h1><span class="c">#${esc(sec.id)}</span>${esc(sec.titulo)}</h1>
-  <div class="cid"><b>CID-10 ${esc(sec.cid)}</b>${sec.cidOutros?esc('outros: '+sec.cidOutros):''}</div>${av}</div>
-  <div class="tabs" role="tablist">${tabs}</div>
+ const fora=pac?[...new Set(sec.blocos.flatMap((b2,b2i)=>b2i===bi?[]:b2.grupos.flatMap((g,gi)=>g.itens.filter((x,ii)=>AUTOEX[key(sec.id,b2i,gi,ii)]&&isOn(sec.id,b2i,gi,ii,x)).map(x=>x.nome))))].filter(n=>!b.grupos.some(g=>g.itens.some(x=>norm(x.nome)===norm(n)))):[];
+ const nts=(fora.length?`<p class="ind"><b>Também entram no pedido do paciente</b> (marcados pela consulta em outra etapa): ${fora.map(esc).join(' · ')}</p>`:'')+(b.notas.length?`<div class="nts">${b.notas.map(n=>`<p>${esc(n)}</p>`).join('')}</div>`:'');
+ return `<div class="tabs" role="tablist">${tabs}</div>
   <div class="blk"><div class="when"><b style="color:var(--ink)">${esc(b.nome)}</b>${b.quando?' — '+esc(b.quando):''}</div>
   ${b.indicacao?`<p class="ind"><b>Indicação:</b> ${esc(b.indicacao)}</p>`:''}
   <div class="opts">${hasAnual?`<label><input type="checkbox" id="oAn" ${opt.anual?'checked':''}> incluir anuais (📅)</label>`:''}
@@ -314,43 +857,122 @@ function renderSheet(){
    <label><input type="checkbox" id="oDica" ${opt.dica?'checked':''}> copiar motivos dos exames</label>
    <label>marcador <select id="oMk"><option value="">nenhum</option><option value="•" ${opt.mk==='•'?'selected':''}>•</option><option value="-" ${opt.mk==='-'?'selected':''}>-</option></select></label></div>
   ${grps}${nts}</div>
-  <div class="act"><button class="btn pri" data-cp="tudo">Copiar pedido</button><button class="btn" data-cp="lab">Só laboratório</button><button class="btn" data-cp="img">Só imagem</button><button class="btn" data-cp="enc">Encaminhamentos</button><button class="btn" data-add="1">+ Cesta</button></div>`;
+  <div class="act">${pac?`<span class="ts">Pedido de ${esc(CONS.nome)}: junta ${CONS.ds.map(x=>'#'+esc(x)).join(' · ')} sem repetir (de cada doença, a etapa escolhida).</span>`:''}<button class="btn pri" type="button" data-cp="tudo">${pac?'Copiar pedido do paciente':'Copiar pedido'}</button><button class="btn" type="button" data-cp="lab">Só laboratório</button><button class="btn" type="button" data-cp="img">Só imagem</button><button class="btn" type="button" data-cp="enc">Encaminhamentos</button>${pac?'':'<button class="btn" type="button" data-add="1">+ Cesta</button>'}</div>`;
+}
+function secHTML(k,t,body,force){const op=force||secOpen[k];
+ return `<details class="sec" data-sec="${k}" ${force?'data-force="1"':''} ${op?'open':''}><summary>${esc(t)}<span class="sm"></span></summary>${k==='exames'?body:`<div class="sb">${body}</div>`}</details>`}
+function renderSheet(){
+ const sec=cur;if(!sec){$('#sheet').innerHTML='<div class="empty">Escolha uma doença.</div>';return}
+ OCC=[];const d=cond(sec.id);SUG=(CONS&&CONS.ds.includes(sec.id))?sugestoes(sec.id):VAZIO();
+ SUGP={};if(MODO==='consulta'&&CONS)CONS.ds.forEach(sid=>{const s=sid===sec.id?SUG:sugestoes(sid);Object.entries(s.meds).forEach(([id,ts])=>(SUGP[id]=SUGP[id]||[]).push({sid,t:ts}))});
+ const av=sec.avisos.map(a=>`<div class="avs">${esc(a)}</div>`).join('');
+ let h=`<div class="sh"><h1><span class="c">#${esc(sec.id)}</span>${esc(sec.titulo)}</h1><div class="cid"><b>CID-10 ${esc(sec.cid)}</b>${sec.cidOutros?esc('outros: '+sec.cidOutros):''}</div>${av}</div>`;
+ if(d){
+  const R=d.rotulos||{},tem=a=>Array.isArray(a)&&a.length>0;
+  const lst=a=>`<ul class="lst">${a.map(x=>/:\s*$/.test(x)?`<li class="h">${md(x)}</li>`:`<li>${md(x)}</li>`).join('')}</ul>`;
+  if(tem(d.veja))h=h.replace(/<\/div>$/,`<div class="veja">${d.veja.map(v=>`<button type="button" data-ref="${esc(v.id)}"><b>#${esc(v.id)} →</b><span>${md(v.t)}</span></button>`).join('')}</div></div>`);
+  h+=consultaBox(sec);
+  if(tem(d.resumo))h+=secHTML('resumo',R.resumo||'Resumo e fisiopatologia',d.resumo.map(p=>`<p>${md(p)}</p>`).join(''));
+  if(tem(d.sinais))h+=secHTML('sinais',R.sinais||'Sinais e sintomas',lst(d.sinais));
+  if(tem(d.criterios))h+=secHTML('crit',R.crit||'Critérios diagnósticos',lst(d.criterios));
+  if(tem(d.steps)||tem(d.metas)||d.tabela)h+=secHTML('trat',R.trat||'Tratamento',trHTML(sec,d));
+  h+=secHTML('exames','Exames',exHTML(sec));
+  if(d.fontes)h+=`<div class="fontes"><b>Fontes:</b> ${d.fontes.map(esc).join(' · ')}</div>`;
+ }else h+='<div class="prep">Resumo, critérios e tratamento desta doença: em preparação.</div>'+secHTML('exames','Exames',exHTML(sec),true);
+ $('#sheet').innerHTML=h;
+ renderRx();document.querySelectorAll('#sheet .mpos').forEach(autoH);
+ document.querySelectorAll('#sheet .calc').forEach(c=>{if(c.dataset.calc==='levo'||c.querySelector('.cw').value)calcUpd(c)});
 }
 function uniq(){const seen=new Set(),out=[];cesta.forEach(c=>c.items.forEach(i=>{const k=(i.g==='prev'?'img':i.g)+'|'+norm(i.nome);if(!seen.has(k)){seen.add(k);out.push(i)}}));return out}
 function renderCesta(){
- $('#cl').innerHTML=cesta.map((c,i)=>`<li><span>#${esc(c.sid)} ${esc(c.rot)}</span><button data-rm="${i}" aria-label="Remover">✕</button></li>`).join('');
+ $('#cl').innerHTML=cesta.map((c,i)=>`<li><span>#${esc(c.sid)} ${esc(c.rot)}</span><button type="button" data-rm="${i}" aria-label="Remover">✕</button></li>`).join('');
  const u=uniq();const n=u.filter(i=>i.g!=='enc').length,e=u.filter(i=>i.g==='enc').length;
  $('#cnt').textContent=cesta.length?`${n} exames únicos · ${e} encaminhamentos`:'Vazia.';
+ renderExPac();
 }
-function open(id,push){const s=D.secoes.find(x=>x.id===id)||D.secoes[0];cur=s;if(push){try{history.replaceState(null,'','#s'+s.id)}catch(e){location.hash='s'+s.id}}
+function open(id,push){const s=D.secoes.find(x=>x.id===id)||D.secoes[0];if(!cur||cur.id!==s.id)secOpen=fechadas();cur=s;
+ if(CONS&&CONS.ds.includes(s.id)){CONS.vistos=CONS.vistos||[];if(!CONS.vistos.includes(s.id))CONS.vistos.push(s.id)}if(push){try{history.replaceState(null,'','#s'+s.id)}catch(e){location.hash='s'+s.id}}
  renderIdx($('#q').value||$('#q2').value);renderSheet();try{localStorage.setItem('ef_last',s.id)}catch(e){}}
 
+function rxAcao(t){
+ if(t.dataset.rxrm){const id=t.dataset.rxrm;delete RX[id];ordem=ordem.filter(x=>x!==id);syncMed(id);renderRx();return true}
+ if(!t.dataset.rx)return false;
+ const f=t.dataset.rx;
+ if(f==='limpar'){const ids=Object.keys(RX);ordem=[];RX={};ids.forEach(syncMed);renderRx();toast('Receita limpa');return true}
+ const txt=receita(f);if(!txt){toast('Nada marcado');return true}copy(txt,FOLHA[f].ok);return true;
+}
 function bind(){
- $('#idx').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){open(b.dataset.s,true);if(innerWidth<=820)window.scrollTo({top:0})}});
+ $('#idx').addEventListener('click',e=>{const xm=e.target.closest('[data-md]');if(xm){acaoModo(xm.dataset.md,xm);return}const b=e.target.closest('[data-s]');if(b){open(b.dataset.s,true);if(innerWidth<=820)window.scrollTo({top:0})}});
  $('#selSec').addEventListener('change',e=>{if(e.target.value)open(e.target.value,true)});
  const qf=e=>{const v=e.target.value;$('#q').value=v;$('#q2').value=v;renderIdx(v);const f=norm(v).replace(/^#/,'');if(/^\d{1,2}$/.test(f))open(f.padStart(2,'0'),true)};
  $('#q').addEventListener('input',qf);$('#q2').addEventListener('input',qf);
- $('#sheet').addEventListener('change',e=>{const t=e.target;
-  if(t.dataset.k){chk[t.dataset.k]=t.checked;t.closest('.it').classList.toggle('off',!t.checked);return}
-  if(t.id==='oAn'){opt.anual=t.checked;Object.keys(chk).forEach(k=>{if(k.startsWith(cur.id+'|'))delete chk[k]});save();renderSheet()}
+ const sh=$('#sheet');
+ sh.addEventListener('toggle',e=>{const d=e.target;if(!d.matches||!d.matches('details.sec'))return;if(!d.dataset.force)secOpen[d.dataset.sec]=d.open;if(d.open)d.querySelectorAll('.mpos').forEach(autoH)},true);
+ sh.addEventListener('change',e=>{const t=e.target;
+  if(t.classList.contains('mchk')){setOn(t.dataset.med,+t.dataset.occ,t.checked);return}
+  if(t.classList.contains('mdose')){setField(t.dataset.med,+t.dataset.occ,'dose',t.value);return}
+  if(t.classList.contains('mnome')){setField(t.dataset.med,+t.dataset.occ,'nome',t.value);return}
+  if(t.dataset.k){chk[t.dataset.k]=t.checked;t.closest('.it').classList.toggle('off',!t.checked);salvarConsulta();contagem();return}
+  if(t.id==='oAn'){opt.anual=t.checked;Object.keys(chk).forEach(k=>{if(k.startsWith(cur.id+'|'))delete chk[k]});if(CONS)aplicaAuto();save();renderSheet()}
   if(t.id==='oInd'){opt.ind=t.checked;save()} if(t.id==='oDica'){opt.dica=t.checked;save()} if(t.id==='oMk'){opt.mk=t.value;save()}});
- $('#sheet').addEventListener('click',e=>{const t=e.target;const sec=cur,bi=Math.min(stage[sec.id]??0,sec.blocos.length-1),b=sec.blocos[bi];
+ sh.addEventListener('input',e=>{const t=e.target;
+  if(t.classList.contains('mpos')){autoH(t);setField(t.dataset.med,+t.dataset.occ,'pos',t.value);return}
+  if(t.classList.contains('mqtd')){setField(t.dataset.med,+t.dataset.occ,'qtd',t.value);return}
+  const c=t.closest('.calc');if(c){if(c.dataset.ck)CALCV[c.dataset.ck]={w:c.querySelector('.cw').value,h:(c.querySelector('.ch')||{}).value||'',f:(c.querySelector('.cf')||{}).value||''};calcUpd(c);salvarConsulta()}});
+ sh.addEventListener('click',e=>{const t=e.target;
+  const smy=t.closest&&t.closest('summary');
+  if(smy&&smy.parentElement&&smy.parentElement.matches('details.sec')){const dd=smy.parentElement;
+   if(!dd.open){sh.querySelectorAll('details.sec[open]').forEach(x=>{if(x!==dd&&!x.dataset.force)x.open=false});
+    requestAnimationFrame(()=>{const r=dd.getBoundingClientRect(),lim=(MODO==='consulta'&&CONS)?64:4;if(r.top<lim||r.top>innerHeight*0.75)dd.scrollIntoView({block:'start',behavior:'smooth'})})}
+   return}
+  const xm=t.closest&&t.closest('[data-md]');if(xm){acaoModo(xm.dataset.md,xm);return}
+  const gs=t.closest&&t.closest('[data-gostep],[data-gomed]');if(gs){irPara(gs.dataset.gostep,gs.dataset.gomed);return}
+  const xc=t.closest&&t.closest('[data-exc]');if(xc){togglePac(xc.dataset.exc);return}
+  if(rxAcao(t))return;
+  const rfb=t.closest&&t.closest('[data-ref]');if(rfb){open(rfb.dataset.ref,true);window.scrollTo({top:0});return}
+  if(t.dataset.usar){const c=t.closest('.calc');setField(c.dataset.med,+c.dataset.occ,'dose',t.dataset.usar);toast('Dose ajustada: '+t.dataset.usar);return}
+  const sec=cur,bi=Math.min(stage[sec.id]??0,sec.blocos.length-1),b=sec.blocos[bi];
   if(t.dataset.b!==undefined){stage[sec.id]=+t.dataset.b;renderSheet();return}
   if(t.dataset.all!==undefined||t.dataset.none!==undefined){const gi=+(t.dataset.all??t.dataset.none),v=t.dataset.all!==undefined;b.grupos[gi].itens.forEach((it,ii)=>chk[key(sec.id,bi,gi,ii)]=v);renderSheet();return}
+  if(t.dataset.cp&&MODO==='consulta'&&CONS&&CONS.ds.includes(sec.id)){copiaPac(t.dataset.cp);return}
   if(t.dataset.cp){const m={tudo:['lab','img','prev'],lab:['lab'],img:['img','prev'],enc:['enc']}[t.dataset.cp];const it=pick(sec,bi,m);
    if(!it.length){toast('Nada marcado nesse grupo');return}
    const body=fmt(it,t.dataset.cp==='tudo');copy(t.dataset.cp==='enc'?body:join(indTxt(sec,b),body));return}
   if(t.dataset.add){const it=pick(sec,bi,['lab','img','prev','enc']);if(!it.length){toast('Nada marcado');return}
    cesta.push({sid:sec.id,rot:`${sec.titulo.split(' (')[0]} · ${(STAGE[b.n]||'').replace(/^\d · /,'')}`,ind:b.indicacao,cid:sec.cid,items:it});save();renderCesta();toast('Adicionado à cesta')}});
+ document.querySelector('.cesta').addEventListener('click',e=>{const x=e.target.closest('[data-exc]');if(x){togglePac(x.dataset.exc);return}const t=e.target.closest('[data-rx],[data-rxrm]');if(t)rxAcao(t)});
  $('#cl').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b){cesta.splice(+b.dataset.rm,1);save();renderCesta()}});
  $('#clr').onclick=()=>{cesta=[];save();renderCesta()};
+ $('#exPac').addEventListener('click',e=>{const b=e.target.closest('[data-cpp],[data-exsec]');if(!b)return;
+  if(b.dataset.cpp){copiaPac(b.dataset.cpp);return}
+  open(b.dataset.exsec,true);secOpen=fechadas();secOpen.exames=true;renderSheet();
+  const d=document.querySelector('#sheet details[data-sec=exames]');if(d)d.scrollIntoView({block:'start'})});
  $('#cpCesta').onclick=()=>{if(!cesta.length){toast('Cesta vazia');return}const u=uniq().filter(i=>i.g!=='enc');
   const inds=[...new Set(cesta.map(c=>c.ind).filter(Boolean))].join('; '),cids=[...new Set(cesta.map(c=>c.cid).filter(Boolean))].join(', ');
   copy(join(opt.ind?`Indicação clínica: ${inds}${cids?' — CID-10: '+cids:''}`:'',fmt(u,true)))};
  $('#cpCestaEnc').onclick=()=>{const u=uniq().filter(i=>i.g==='enc');if(!u.length){toast('Sem encaminhamentos');return}copy(fmt(u,false))};
  $('#cpAll').onclick=()=>copy(D.texto,'Lista completa copiada ✓');
  addEventListener('hashchange',()=>{const m=location.hash.match(/^#s(\d{2})$/);if(m&&(!cur||cur.id!==m[1]))open(m[1],false)});
- addEventListener('keydown',e=>{if(e.key==='Escape')$('#modal').classList.remove('on')});
+ addEventListener('keydown',e=>{if(e.key!=='Escape')return;$('#modal').classList.remove('on');
+  if($('#ovForm').classList.contains('on')){fecharForm();return}if($('#ovLista').classList.contains('on')){$('#ovLista').classList.remove('on');return}
+  if($('#ovIni').classList.contains('on')){$('#ovIni').classList.remove('on');renderModo()}});
+ $('#modo').addEventListener('click',e=>{const b=e.target.closest('[data-md]');if(b)acaoModo(b.dataset.md,b)});
+ $('#ovIniB').addEventListener('click',e=>{const b=e.target.closest('[data-ini],[data-abrir]');if(!b)return;
+  if(b.dataset.abrir){abrirSalva(b.dataset.abrir);return}
+  const a=b.dataset.ini;if(a==='consulta'){abrirForm(false);return}if(a==='lista'){mostrarLista();return}
+  MODO='treino';$('#ovIni').classList.remove('on');renderModo();renderIdx('');renderSheet()});
+ $('#ovListaB').addEventListener('click',e=>{const b=e.target.closest('[data-abrir],[data-del],[data-del2],[data-lx]');if(!b)return;
+  if(b.dataset.lx){$('#ovLista').classList.remove('on');return}
+  if(b.dataset.abrir){abrirSalva(b.dataset.abrir);return}
+  if(b.dataset.del){b.textContent='Confirmar';b.dataset.del2=b.dataset.del;delete b.dataset.del;b.classList.add('pri');return}
+  if(b.dataset.del2){excluirConsulta(b.dataset.del2);return}});
+ const fb=$('#ovFormB');
+ fb.addEventListener('input',e=>formCampo(e.target));fb.addEventListener('change',e=>formCampo(e.target,true));
+ fb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.fx==='ok'){enviarForm();return}if(b.dataset.fx==='fechar'){fecharForm();return}
+  if(b.dataset.q&&b.dataset.v!==undefined){const [sid,qid]=b.dataset.q.split('|'),v=b.dataset.v==='true';FORM.r[sid]=FORM.r[sid]||{};
+   if(FORM.r[sid][qid]===v)delete FORM.r[sid][qid];else FORM.r[sid][qid]=v;
+   b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-checked',String(FORM.r[sid][qid]===(x.dataset.v==='true'))))}});
 }
 $('#mclose').onclick=()=>$('#modal').classList.remove('on');
 $('#btnReload').onclick=()=>GAS?carregarGAS():baixarLista(true);
